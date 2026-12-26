@@ -1,0 +1,93 @@
+B4:d30	Where are you, you old freak?!
+B4:d56	Come on out, you old freak!
+B4:d74	Heh heh heh! What's wrong, Ranma? You seem to be in quite a tizzy.
+B4:dd5	You old freak! What a dirty way to get even!!
+B4:e08	It's this body chart you want, isn't it?
+B4:e2c	Happosai is holding the body chart.
+B4:e58	Hand it over!
+B4:e71	Nyah, nyah! Come and get it, if you can!
+B4:ea2	I'll beat you to a pulp and take that body chart!
+B4:ed3	Ranma took a swing at Happosai.
+B4:f12	With his pipe, Happosai sent Ranma flying without even trying.
+B4:f51	Serves you right!
+B4:f6c	Dammiiit...
+B4:f88	You'll never get the body chart! You'll stay a weakling for the rest of your life!!
+B4:fc4	Ngh...
+B4:fe0	Wa-ha-ha-ha-ha-ha!!
+B4:ffb	Happosai bounded away.
+B4:102d	Damn... Ain't there anything I can do?
+B4:105d	So the rumors were true.
+B4:1083	Cologne appeared.
+B4:10a9	Old ghoul...
+B4:10cb	I heard that you had grown weak, Son-in-law.
+B4:10f8	It's that lousy old freak's fault!
+B4:1117	What in the world did Happi do to you?
+B4:1150	He burned somethin' called the Weakness Moxibustion on me.
+B4:1181	What?!|The Weakness Moxibustion, you say?!
+B4:11ab	Huh? You know about it, old ghoul?
+B4:11e0	I know of an old mountain temple. There should be a chart there that shows the point to undo it.
+B4:1232	Then I can be cured?!
+B4:125a	Probably...|But mind you, that was about a hundred years ago.
+B4:12a5	A h-hundred years...
+B4:12c7	Well? Will you come with me?
+B4:12ee	You bet I will!
+B4:1306	Then we leave as soon as you are ready.
+B4:133b	Once I'm cured, I'm gonna pound that old freak flat.
+B4:136d	Weakened by Happosai's legendary Weakness Moxibustion, Ranma set off with Cologne for an old temple deep in the mountains, to find the body chart that shows the point to undo it.|<F4>    .<F4> .<F4> .
+B4:20bd	Awooo...
+B4:21ef	Wait a minute, Ranma!
+B4:22f8	We're in front of the Ono Clinic.
+B4:25a7	I wonder if anybody saw what happened.
+B4:25cf	Hmm, a witness, huh...
+B4:25ff	Anyway, let's try looking all over.
+B4:262d	Guess that's all we can do.
+B4:2652	Ranma, wipe that sappy grin off your face.
+B4:267a	What kinda dumb thing is that to say?
+B4:26ba	A-anyway, we gotta find that puppy.
+B4:2715	It's quiet. Mr. Saotome isn't here, either.
+B4:2752	Hey, Ranma, are you taking this search seriously?
+B4:277e	Of course I am.
+B4:279a	Well, all right, then.
+B4:27c6	Doesn't look like they're here.
+B4:27e9	Yeah.
+B4:2804	Ukyo, what's that supposed to mean?
+B4:282f	Why do I have to be the one who goes alone?!
+B4:288e	Absolutely not!
+B4:28bb	I absolutely refuse!
+B4:28da	Okay, okay! Don't get so mad.
+B4:2911	Whew... This is wearin' me out...
+B4:2933	Did you say something?!
+B4:294e	N-no, nothin'.
+B4:298e	Come on, let's look somewhere else.
+B4:29eb	You know, Ranma, Shirokuro has never met that old man.
+B4:2a54	She doesn't know the old man's scent.
+B4:2a99	That's it! That's why she can't pick up the scent.
+B4:2ad5	If we let Shirokuro have a sniff of the old man's scent, I'm sure she'd...
+B4:2c50	Maybe he's not around here.
+B4:2c9f	Where'd that old man run off to?
+B4:2d15	Who could've taken it?
+B4:2d3d	Runnin' off with a puppy... What a creep.
+B4:2d76	I just love that sweet side of yours, Ran-chan.
+B4:2daa	Huh...?
+B4:2dd7	C'mon, let's hurry up and find that puppy.
+B4:2e04	Ucchan, listen...
+B4:2e27	Aw, no need to be shy, honey.
+B4:2e6a	Doesn't look like it's here, either.
+B4:2e9f	Say, Ran-chan.
+B4:2eba	Hm? What is it?
+B4:2ed2	Isn't it kinda pointless, all three of us wanderin' around together?
+B4:2f16	Whaddaya mean?
+B4:2f56	How about we split up? You and me on one team, Akane on the other, and we search separately.
+B4:2fb7	Huh?! W-well, uh...
+B4:2ff2	See? Good idea, right?
+B4:3019	Aw, but Akane...
+B4:304b	Oh, fine, have it your way.
+B4:3076	Well, let's try another place.
+B4:30c6	Say, could it be Shirokuro doesn't know the old man?
+B4:3130	So that's why she can't find him.
+B4:3162	Then what are we supposed to do?
+B4:31a5	I know! We just need something that belongs to the old man.
+B4:340a	Shirokuro, you smell anything?
+B4:3441	Looks like she can't tell.
+B4:34bd	Arf? Awooo...
+B4:34da	Sheesh, Shirokuro's playin' dumb.

@@ -1,0 +1,178 @@
+42:cb6	This is the Sarada-yu bathhouse.
+42:cd6	The Sarada-yu bathhouse.
+42:e1c	Happosai's in here. Where do you think you're going?
+42:e52	Uh, no, nowhere...
+42:e7e	Where are you going?|Happosai's in the women's bath!
+42:ec9	I ain't leavin' till I've had it out with the old freak.
+42:f05	I ain't goin' anywhere till I've fought the old freak.
+42:f41	Right now, it's me against the old freak!
+42:f6f	That old freak!!|I ain't budgin' from here!
+42:fb0	I can't leave with things like this.
+42:fe2	I ain't goin' anywhere till I've made the old freak mad.
+42:1053	The bathhouse is open.
+42:1083	Doesn't look like there are many customers yet.
+42:10bd	I can't go in the women's bath.
+42:10f5	Akane's not out yet.
+42:1129	Huh? It's gettin' noisy in the bathhouse!
+42:1178	Hey, it's the old freak!
+42:11a0	Happosai's all tied up with rope.
+42:11d4	The old freak's torn off the rope, and he's furious.
+42:1218	Hey, look at that!
+42:125c	Eeeeeeek!
+42:12b2	Hey there, young laaady!|Aren't you a pretty one!
+42:12f8	Happosai is bothering a woman who came out of the bathhouse.
+42:135e	How come the old freak knows about the Hiryu Shoten Ha?
+42:13ae	The old freak's gloatin' like he's already won.
+42:1645	So this is where Happosai is.
+42:167f	It's finally time to face that old man.
+42:16b7	Are you ready, Ranma?
+42:16d9	Okay, here I go!
+42:16fe	WHAM!!
+42:171c	Hey, that hurt...
+42:1740	Where do you think you're going?!
+42:1778	Happosai's in the women's bath, remember?
+42:17ce	I'll go in.
+42:17ec	Won't you be embarrassed?
+42:181c	Who said I was going in naked?
+42:187e	I can chase that old man out just fine with my clothes on.
+42:18c6	It's good to have you with me, Cologne.
+42:1909	Ranma, don't be rude!!
+42:1933	Ranma, you and Mr. Saotome wait here.
+42:195f	Let's go, Cologne.
+42:198f	Akane and Cologne went into the women's bath.
+42:1a34	Ranma! Grab that old man!
+42:1a64	Right.
+42:1a84	Oh, you're hopeless.
+42:1aa4	I couldn't help it!
+42:1ad0	Leave it to me.
+42:1aea	Oh, Happosai!|There's a pair of panties at your feet!
+42:1b1f	Like he'd fall for a dumb trick like that...
+42:1b5a	Happosai, it's right there on the ground.
+42:1b90	See? He fell for it.
+42:1bd8	There! Got you!
+42:1c2d	I got him!
+42:1c5b	We've finally caught that old man.
+42:1cae	Well, we've certainly made him mad.
+42:1cf0	There's a battle aura coming off that old man.
+42:1d28	Now we've got everything we need for the Hiryu Shoten Ha!
+42:1d68	That's it! Keep going, Ranma!!!
+42:1da0	You've reached the center of the spiral!
+42:1dda	Happosai's gone!
+42:1e0a	That old man is just impossible!
+42:1e84	How does Happosai know about it?
+42:1ec0	Oh, Cologne...!
+42:1eee	And after all that training...
+42:1f2a	Ranma, you've got to make him mad somehow!
+42:1fea	I saw the Master go in here.
+42:201e	You're sure about that?
+42:204a	And right into the women's bath, bold as brass...
+42:206e	That old freak never learns.
+42:20a4	If the old freak's already runnin' wild in there...
+42:20d4	It will be hell itself...
+42:210a	I do hope nothing has happened.
+42:212c	Fat chance.
+42:2154	Ranma, turn into a girl and go take a look, too!
+42:2186	Y-you gotta be kiddin'!
+42:21a6	Of course I'm kidding.|What are you getting so worked up about?
+42:21e1	Quit makin' fun of me!
+42:220f	So there were bathhouses even in such ancient times...
+42:224b	Let's leave the rest to Akane.
+42:22bc	I wonder if Akane and Cologne are all right.
+42:22f2	There's some sort of commotion inside.
+42:232a	Ah! Ranma, look at that!
+42:2347	Eeeeeek!
+42:235b	Screams came from the women's bath.
+42:23a1	It's the Master!
+42:240d	Seize the Master!!
+42:2447	He fell for it!!
+42:2479	Master, prepare yourself!
+42:24b3	The Master seems to be angry.
+42:24e5	The Master is giving off a battle aura.
+42:2521	How frightful.
+42:2549	I do hope he won't put a curse on us...
+42:2589	The Master has vanished?!
+42:25b7	To vanish like that...|That's the Master for you.
+42:25e8	Quit admirin' him!
+42:2618	Master, what amazing composure!
+42:2690	As always, Master, you know everything.
+42:26d2	Ah-ha-ha-ha.
+42:26ea	What are you suckin' up to him for?!
+42:271a	Splendid as always, Master.
+42:2738	Do you even get what's goin' on?
+42:277f	Ohh!|The air is thick with the presence of an evil goblin!
+42:27d2	Happi is here, without a doubt!
+42:280c	I hope nothing has happened.
+42:283c	I'll help you chase Happi out.
+42:2889	Ah, but a bathhouse does bring back memories.
+42:28b9	They had bathhouses hundreds of years ago?
+42:290c	WHACK!
+42:293e	Ranma, that was rude!
+42:2980	Of course they had bathhouses in the old days.
+42:29a4	Hundreds of years ago...
+42:29f3	Enough already!
+42:2a2a	I'm only a hundred years old.
+42:2a7e	Now, Son-in-law!|Seize him!
+42:2ab7	He'll get away!
+42:2adf	Well done, Akane!
+42:2b15	Give it up, you evil goblin!
+42:2b4b	Ohh! Happi is giving off a battle aura.
+42:2b95	His anger has turned him into one great lump of battle aura.
+42:2bcb	Son-in-law, now's your chance!
+42:2bfd	That's it, Son-in-law!!
+42:2c31	Now!!
+42:2c5d	Where did he vanish to?|That evil goblin!
+42:2c96	Son-in-law! Hurry up and defeat that evil goblin!
+42:2d0b	The Hiryu Shoten Ha is the most secret of the Amazons' secret techniques. How can Happi know...
+42:2d99	I had completely forgotten...
+42:2dcb	My, my. Now we're in a fix.
+42:2e76	Oooh!|Every one of you, always spoiling my fun just when it's getting good!
+42:2ed5	Out of my way! Out of my way!
+42:2eec	Happosai came running toward Ranma.
+42:2f18	Hold it, you old freak!
+42:2f2f	WHAM!!
+42:2f48	Happosai sent Ranma flying without even trying.
+42:2f86	Damn...
+42:2fbe	Hm?|Did I bump into something?
+42:2fe5	You old freak! Don't play dumb!
+42:3017	Hmph! Did you really think I'd fall for that trick?
+42:304e	So he says, but Happosai is searching all around.
+42:3099	Curses!|I knew it was a trap, but my body moved all by itself!
+42:30d2	I dunno what's dumber, the trap or the guy who falls for it...
+42:314b	Grrrrr... Drat it all.
+42:316d	Serves you right!
+42:319b	Ranma!! I'll punish you for this later!!
+42:31d1	Heh. Enjoy your big talk while you can.
+42:321b	Grrrrrr... Even my patience has its limits!|Hiyaaah!!
+42:326d	Happosai tore off the rope with the greatest of ease.
+42:3362	Ranma! Stay right there!|I'm going to punish you!
+42:339f	Like heck I will!
+42:33cb	You'll pay for this!!
+42:33dc	Happosai comes closer, his battle aura blazing.
+42:3410	Come and get me, you old freak!
+42:3461	Why, you...!!
+42:3479	Heh. Hey, old freak!!
+42:3490	Ranma went straight into the spiral step.
+42:34e9	Prepare yourself!!
+42:34fc	Happosai chased Ranma into the whirl of the spiral.
+42:3564	Prepare yourself!!
+42:3592	Take this! Hiryu Shoten Ha!!
+42:35bf	But an instant before it hit, Happosai vanished.
+42:3609	Huh...?
+42:36b6	What is it, Ranma?|Are you still here?
+42:36e5	Don't you "still here" me, you old freak!
+42:3723	Stop spoiling my fun every single time.
+42:3755	If you want me to stop, then fight me for real!!
+42:3799	Fight you for real, Ranma...?
+42:37bd	I could never pick on the weak!
+42:3801	From now on, please call me Happi the Saint.
+42:3879	H-hey!! I don't care, just fight me for real!
+42:38b3	Oh, you're a smooth talker...
+42:38df	You're just planning to hit this poor old man with the <F3>Hiryu Shoten Ha<F2>, aren't you?
+42:391e	Huh!?!?
+42:39be	How do you know about the Hiryu Shoten Ha?
+42:39ee	Just who do you think I am?
+42:3a69	It was back when I was only eighteen...
+42:3a9d	I had ever so gently asked Cologne out on a date.
+42:3ae4	How dare you turn down a date with meee!
+42:3b1f	Hiryu Shoten Ha!!
+42:3b57	Ahh...|What a bittersweet memory...

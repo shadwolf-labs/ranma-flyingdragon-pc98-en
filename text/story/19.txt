@@ -1,0 +1,32 @@
+19:d2b	This is the bathroom.
+19:d48	The bathroom.
+19:dcd	Whoa! Akane?!
+19:dfd	Akane, I can explain!
+19:e20	Eeeeeeek!!
+19:f8a	Ahh, bath time, bath time.
+19:fb9	Splaaash!
+19:fcd	Ranma sank into the tub.
+19:1013	Ahh, now that's a nice hot bath.<F4>Still, why's my timing always gotta be so lousy?<F4>Bet Akane's mad at me.<F4>Seems like every time we see each other, we end up fightin'.
+19:10de	.........<F4>Ah, well. She'll get over it soon enough.<F4>It ain't like I peeked on purpose.
+19:1153	Ranma turned back into a boy.
+19:125a	Huh?
+19:1265	Fwoooosh!
+19:128c	Ack! The shower's on!
+19:12ab	Ranma turns the faucet.
+19:12ca	Damn it! Now I'm soaked!
+19:13ed	Looks like they haven't heated the bath yet.
+19:1435	I can see my face.
+19:145c	The mirror shows Ranma as a girl.
+19:1486	I turned into a girl.
+19:14bd	Huh?<F4>The bath ain't hot yet.
+19:1513	Huh? The shower's leakin'.
+19:1553	I'll just leave it alone.
+19:1581	Ranma tried to shut the faucet.
+19:15a6	Fwoooosh!
+19:15be	Bwah!!|I turned it the wrong way!
+19:15fd	The shower stopped.
+19:1623	Great, now I'm all wet.
+19:171a	Hmm... What am I supposed to do with this in here?
+19:1769	It's too embarrassin' to be holdin' a thing like this.
+19:17b2	I gotta take this over soon.
+19:1abb	Ranma dumped the newspaper in the bathroom.

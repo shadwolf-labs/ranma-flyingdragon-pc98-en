@@ -1,0 +1,171 @@
+4D:cb2	This is the school field.
+4D:cd2	The school field.
+4D:e72	Huh? Is somebody there?
+4D:eaa	This is where I face the old freak. I ain't goin' anywhere.
+4D:ef0	Well, you old freak? How do you like this?!
+4D:f22	All right! The old freak's mad!
+4D:f9d	Kinda lonely here with nobody around.
+4D:fd7	If only the old freak would fight me for real...
+4D:1021	It's a big field, but...
+4D:103f	It sure is lonely.
+4D:106d	If only the old freak would get serious and fight...
+4D:10b7	Who's that?
+4D:10c8	Ranma turned around.
+4D:1100	Yikes! The Principal!
+4D:1118	HA HA HA HA HA!! If it ain't Ranma Saotome, da walking violation of da school rules!
+4D:1166	Who's a walking violation?!
+4D:1188	What a nice place for us to meet, keiki!
+4D:11b6	Nothin' nice about it for me.
+4D:11d6	I hear you get punished by heaven, and now you very, very weak!
+4D:1212	Urk...
+4D:122a	HA HA HA HA HA!!
+4D:124e	Hey...
+4D:1266	So now you be good keiki, follow da school rules and let me cut da hair!
+4D:12a7	The Principal pulled out his hair clippers.
+4D:12d1	I sentence you to one buzz cut! Is my present to you!
+4D:12fd	Y-you gotta be kiddin'!
+4D:1331	Can I beat the Principal the way I am now?
+4D:136b	Aw, what the heck! Here goes nothin'!!
+4D:1392	Ranma recklessly charged at the Principal.
+4D:13c2	Like da moth to da flame, keiki!
+4D:13e9	Gyaaaaaaaaaaah!
+4D:1415	Ranma passed out.
+4D:1446	Yep, runnin' away is the best plan here.
+4D:1471	Ranma ran for it as fast as he could.
+4D:14d7	Man, look at all the gawkers!!
+4D:151d	Hey, Ucchan's open for business.
+4D:1559	Two okonomiyaki, please!
+4D:1579	Thank you kindly!
+4D:159d	I think I'll have one, too.
+4D:15c1	Thanks, come again!
+4D:166c	There's the old freak, right in the middle of the field!
+4D:16e7	What the...? He ain't worried one bit!
+4D:1721	Happosai is spellbound by the photo.
+4D:1755	Happosai is giving off a tremendous battle aura!
+4D:1797	The old freak's mad.
+4D:1888	I can't use that now!
+4D:18b2	Keep cool.|It's too early to bring that out.
+4D:18e7	This is the one trick I didn't wanna have to use...
+4D:191f	I'm about to throw away the last of my pride.
+4D:1959	But!|If it'll get my strength back...
+4D:1984	I can put up with anything!
+4D:19ac	Take a look at this, you old freak!!
+4D:19cc	It's a photo of me...
+4D:19e0	...in embarrassing|UNDERWEAR!!
+4D:1a31	Burnin' rage or burnin' lust, it's all the same heat!
+4D:1a6d	Now burn, you old freak!!
+4D:1bdd	This is the final battle, Ranma.
+4D:1c13	Can you really beat him?
+4D:1c6a	What kind of secret plan does Ranma have, anyway?
+4D:1cb6	Oh! That photo...!
+4D:1ce8	Even when he wore a skirt, Ranma always insisted on men's underwear. But now...
+4D:1d3c	...he's finally put on women's underwear!
+4D:1d7d	Ranma's really going all out!!
+4D:1daf	But it doesn't seem to do a thing to Happosai.
+4D:1e46	What incredible lecherous heat!
+4D:1e95	So now you take on the old man, huh?
+4D:1ebd	Go get him, Ran-chan!
+4D:1ef5	I'll just do a little business till the fight starts.
+4D:1f54	He can't use the Hiryu Shoten Ha like this!
+4D:1fa0	So this is Ran-chan's secret plan...
+4D:1fd4	But how's that photo supposed to be a secret plan?
+4D:201b	But didn't that just make the old man quieter?
+4D:2076	The old man's awful quiet.
+4D:209a	You sure this ain't a flop?
+4D:20e3	Whoa, feel that heat!
+4D:2130	I'm impressed that you managed to drag Happi out here.
+4D:2178	Son-in-law must be very sure of himself.
+4D:21d5	That Happi! He isn't showing a scrap of battle aura.
+4D:2219	Oh ho! Well thought out!
+4D:223b	If lust burns hot, it is as good as a battle aura.
+4D:2273	Son-in-law! You bore it well! Your training in casting off all shame has paid off!!
+4D:22d3	However... Happi is just standing there in a daze. There is no battle aura.
+4D:2335	No change in Happi.
+4D:2386	Ohh!! This goes far beyond any battle aura...
+4D:23e5	If I win, I get that moxibustion body chart! Got it?!
+4D:2421	Dear, dear. You are a stubborn one.
+4D:2459	I'm not holdin' back!
+4D:2473	I can hardly wait for my year's worth of Ukyo's okonomiyaki.
+4D:24ba	You old freak, your days of doin' whatever you please are over.
+4D:24f2	Sigh... There's nothing so sad as a loser's howling.
+4D:254c	Come at me any way you like.
+4D:2590	Happosai is dumbfounded.
+4D:25c2	What's the matter, you old freak?!
+4D:25e1	Happosai is dumbfounded.
+4D:2631	Don't ya want it?!
+4D:2679	I want it!!
+4D:26d1	Happosai says nothing.
+4D:2709	Giiiiiiiiiiiive
+4D:2729	iiiiiiiiiiiiit
+4D:2749	toooooooooooo
+4D:2769	meeeeeeeeeeee!!
+4D:2860	Happosai is giving off a tremendous battle aura!
+4D:28dd	What the heck?!
+4D:28f7	Hand it over! This instant!
+4D:2ac2	Knave! Surrender it, I say!
+4D:2ae2	Y-you ain't part of this!!
+4D:2b0e	Enough! Thou art disgraceful, Ranma Saotome! Yield that photograph!
+4D:2b9a	Kuno raised his wooden sword.
+4D:2bc4	Ranma skillfully dodged Kuno with his spiral step.
+4D:2c07	Grrr! Cease thy scurrying about!
+4D:2c3c	Kuno raised his wooden sword.
+4D:2c64	Now!!|Hiryu Shoten...
+4D:2c93	W h a m !!
+4D:2cce	What meanest thou by this, cur?|Such a pitiful punch!
+4D:2d08	D-damn it...|There still wasn't... enough... battle aura...
+4D:2d8d	Suddenly a chain weight came flying!
+4D:2dae	Whoa!!
+4D:2dd4	If you're gonna beat up Ranma, count me in!
+4D:2dfc	Mousse!
+4D:2e22	Wa ha ha ha!|Now Shampoo will be mine!
+4D:2e9d	Mousse swung his chain weight.
+4D:2ec3	Ranma dodged Mousse's chain weight with his spiral step.
+4D:2f02	Quit dodging and take your beating, Ranma!
+4D:2f33	Mousse swung his chain weight.
+4D:2fc0	What do you think you're doing?
+4D:2fe3	D-damn it...|There still wasn't... enough... battle aura...
+4D:3070	L-let me hit him, too...
+4D:30ae	Gosunkugi!!
+4D:30d6	Saotome, today you're going to get what's coming to you.
+4D:3146	Gosunkugi swung his wooden mallet.
+4D:316c	Ranma dodged Gosunkugi's mallet.
+4D:319d	R-running away isn't fair, Saotome!
+4D:31dc	Gosunkugi swung his wooden mallet.
+4D:3269	Wh-what are you doing?
+4D:3290	D-damn it...
+4D:32ab	There still wasn't... enough... battle aura...
+4D:333b	Gaaaaahd daaaaamn! Ranma Saotomeee!!
+4D:3387	The Principal!!
+4D:339d	No, no, no making ruckus on da school field!
+4D:33c9	Now be good keiki and get da buzz cut!!
+4D:3439	The Principal came at Ranma, brandishing his hair clippers.
+4D:3469	Ranma desperately dodged the Principal's hair clippers.
+4D:34a1	OH!! You run away!|You not sorry one bit, keiki!
+4D:34e1	The Principal came at Ranma, brandishing his hair clippers.
+4D:3575	Ranma was hit by a coconut the Principal threw.
+4D:35ad	HA HA HA HA!!|I not so old dat such a wimpy punch can hit me!
+4D:3690	Hand over that photo!!
+4D:36ba	Happosai attacked!
+4D:3727	Happosai came after Ranma.
+4D:3750	Ranma dodged Happosai with his spiral step.
+4D:3782	Running away, Ranmaaa?!
+4D:37d5	Now!!|Hiryu Shoten...
+4D:37fe	T h w a c k !!
+4D:3820	Happosai's punch hit Ranma.
+4D:3866	What good is a punch from you now?!
+4D:3947	Happosai came after Ranma.
+4D:3970	Ranma dodged Happosai with his spiral step.
+4D:3d87	Happosai's heat grew even stronger.
+4D:3daf	Ranma tried to dodge with his spiral step, but...
+4D:3de0	Happo Fire Burst!!!!
+4D:3e00	Crackle crackle crackle!!
+4D:3e1b	Ka-boooom!!
+4D:3e50	Ranma was blown away.
+4D:3e7a	D-damn it... Was I too late...|with my move...?
+4D:3eef	Happosai's heat grew even stronger.
+4D:3f1b	Now!!
+4D:3f35	Ranma thrust his fist up over his head.
+4D:3f5d	HIRYU SHOTEN HA!!
+4D:3f9b	Rrrrrrumble!
+4D:3fb5	Whoooooooosh!!!
+4D:3fd2	The Hiryu Shoten Ha exploded in all its glory.

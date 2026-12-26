@@ -1,0 +1,196 @@
+38:c92	This is the hot spring.
+38:cac	The hot spring.
+38:d86	The water feels just about right.
+38:dd0	Ranma got into the hot spring.
+38:e31	Oops, that's the way to the hot spring.
+38:e55	I better get back to the others.
+38:eab	Hey! There's Kuno!
+38:f3d	I see Kuno.
+38:fad	Kuno's here.
+38:11db	I'll stay in a little longer.
+38:1209	Ucchan's peekin' at me!
+38:1237	I hope Ucchan's gone by now.
+38:1275	I gotta get him to train with me.
+38:12a3	It's worth a try. I'll use this branch!
+38:12e3	I gotta do somethin' right here.
+38:1311	I ain't got time to run away!
+38:133b	Ran-chan, hang on a second!
+38:1375	At this point I'll try anything.
+38:140b	That's a pretty big natural hot spring.
+38:1445	There's a big flat rock in the middle. Big enough to stand on.
+38:148f	That's a pretty big natural hot spring.
+38:14b9	I gotta turn back into a guy in there.
+38:14ed	There's a big flat rock in the middle. Looks like a person could fit on it.
+38:1537	Ahh, this feels great. And what a view.
+38:1594	I feel like I'm bein' watched!
+38:15c6	H-hey, that's Ucchan hidin' over there!
+38:1637	Ucchan better be gone by now...
+38:1666	Haah... I'm worn out before I even start training.
+38:16a2	I guess I better get to Pop, and fast.
+38:16f0	Pop ain't here.
+38:1724	He's lookin' this way, cool as you please.
+38:1772	He's still out of breath.
+38:17b7	Hey, there's a tree branch on the ground, about as big as a cane.
+38:1801	Think it'll come in handy?
+38:1816	Ranma picked up the tree branch.
+38:1852	No point in hangin' on to it.
+38:1882	He's mad, and he's comin' this way!
+38:18bc	Hey, it's Ucchan!
+38:18d7	Clonk!
+38:1908	Ukyo hit Kuno with a hammer and knocked him out.
+38:197d	He's sittin' there holdin' his head.
+38:19b1	Looks like he's still in a daze.
+38:19ed	Hey! There's that branch from before.
+38:1a29	All right, let's try it one more time!
+38:1a94	There's no point in hangin' on to it.
+38:1ac2	Kuno's lookin' this way.
+38:1b00	Now, will he fight me like I want him to?
+38:1b3c	Kuno is hugging Ranma.
+38:1b64	Gyaaaaah!
+38:1b90	Hey, it's Ucchan!
+38:1be6	Ranma jumped into the hot spring.
+38:1c1b	The hot water turned Ranma back into a boy.
+38:1c64	Nobody's here.
+38:1c8e	I'm in no mood for a hot spring right now.
+38:1e7b	I got no choice...
+38:1e9b	Hah! Bonk!
+38:1eb2	Ranma hit Kuno with the tree branch.
+38:1ee9	I show thee kindness, and thou growest insolent!
+38:1f1c	Kuno took up his wooden sword.
+38:1f42	All right!
+38:1f94	Hah! One more time...
+38:1fb3	Ranma went to hit Kuno with the tree branch.
+38:1fe6	Fool! Didst thou think the same trick would work twice?!
+38:200e	With a light stroke of his wooden sword, Kuno knocked the branch away.
+38:211d	When your training is over, you can soak your tired bones in this hot spring.
+38:2155	Pop, you didn't come here just for the hot spring, did you?
+38:2193	D-don't be ridiculous!
+38:21b5	You're actin' awful jumpy.
+38:21f4	We're going back!
+38:221e	Come along, Ranma!
+38:2246	Well then, Ukyo, why don't you go and scrub Ranma's back for him?
+38:2285	Really, Mr. Saotome?! I can go in the hot spring with Ran-chan?
+38:22cc	Hey!
+38:22ee	This is no time to be lounging in a hot spring!
+38:2332	Why don't you take a dip too, Ranma?
+38:2354	I ain't got time for that.
+38:238a	This hot spring has special powers, you know.
+38:23bc	Really?!
+38:23dc	Good for nutrition, vigor, bellyaches, chilblains...
+38:2408	How's that any different from a normal hot spring?!
+38:2440	I thought nutrition and vigor were rather unusual...
+38:247e	There's no use in fretting so much.
+38:24ac	How am I supposed to not fret?!
+38:250e	Wow, what a nice hot spring! Let's go in together, Ran-chan.
+38:2550	Qu-quit foolin' around!
+38:257c	But we used to take baths together when we were little!
+38:25a8	Aw, come on...
+38:25ce	Let's go in together, Ran-chan.
+38:25f8	I said no!
+38:2628	Ran-chan, go turn back into a guy in the hot spring.
+38:2652	C'mon, hurry up and get ready.
+38:2670	H-hey!
+38:2698	Aren't you going in the hot spring, Ran-chan?
+38:26c2	How can I, with you watchin' me?
+38:2754	Ucchan! What're you doin' over there?!
+38:278a	Aw, you found me out.
+38:27bc	And here I came all this way to peek at you, Ran-chan.
+38:27f0	Don't say it like you're proud of it!
+38:2820	It's no fun if you know I'm here. I'll go back to camp and get on with the cooking.
+38:2878	Ukyo went back to the camp.
+38:28a4	Geez, you can't let your guard down for a second.
+38:28f0	Are you all right, Ran-chan?
+38:291a	Yeah, you saved me.
+38:2938	I'd do anything to help you, Ran-chan.
+38:2976	Don't push yourself too hard, Ran-chan.
+38:29a0	This guy's got no intention of fightin' seriously!
+38:29dc	But we've still got to find you an opponent somehow.
+38:2a40	Ukyo is far away.
+38:2a5e	Ucchaaan!!
+38:2a88	Ukyo noticed Ranma.
+38:2aac	Hold on, Ran-chan!
+38:2ad8	Ukyo sneaked up behind Kuno.
+38:2b04	Hyah!!
+38:2b46	Ukyo hit Kuno with a mallet and knocked him out.
+38:2b97	Ran-chan, you shouldn't waste your time on an idiot like this.
+38:2bcd	Yeah, thanks for the help.
+38:2bf9	Why don't you hurry and turn back into a guy?
+38:2c45	Huh? Ran-chan, you went in with your clothes on?
+38:2c75	'Cause otherwise you'd just peek at me again.
+38:2cb1	What are you going to do about a training partner, Ran-chan?
+38:2ce1	Hmmm, that's a tough one.
+38:2d97	Kuno, fight me!
+38:2db9	What is it, Ranma Saotome?!
+38:2de7	I told you, I want a fight!
+38:2e11	I have no need to do battle with a weakling such as thee.
+38:2e57	You couldn't beat me before, so now you're givin' up?
+38:2e99	Hmph! I have no desire to fight a knave who does naught but flee.
+38:2eef	Moron! Idiot! Lecher! Pervert!
+38:2f13	Heh heh, thy struggles are in vain.
+38:2f37	Damn it!
+38:2f5d	I care not to trouble myself with thee any longer.
+38:2f82	Kuno is out of breath.
+38:2ff5	I care not to trouble myself with thee any longer.
+38:3057	What, hast thou come to say that yet again?
+38:309f	I wish no more to fight one who only runs away.
+38:30d5	Shut up and fight me!
+38:30f1	I am weary of being weary!
+38:3137	Have at thee!
+38:314b	Bring it on!
+38:315d	Hiyaaaaah!!
+38:3178	Kuno lunged with his sword.
+38:31a2	All right, time for the spiral step!
+38:31ce	Ranma moved in the spiral step.
+38:31f6	Fleeing again, coward?!
+38:3224	Kuno is being drawn toward the center of the spiral.
+38:3258	Wouldst thou flee, coward?!
+38:326f	Kuno swings his wooden sword, but Ranma dodges every blow perfectly.
+38:32bb	Kuno reached the center of the spiral.
+38:32df	Huff, puff, huff...
+38:3301	Huh?
+38:3325	Kuno suddenly stopped.
+38:3349	Who could do aught so tiresome in earnest?!
+38:339d	Hey, what about our fight?
+38:33ba	Ranma stopped, too.
+38:33dc	Have at thee!
+38:33fd	Bop!
+38:3413	Ow, ow, ow!
+38:3448	Kuno found this amusing and began to hit Ranma.
+38:3488	Bop! Bop!
+38:34a2	Oww!
+38:34c5	Kuno shows not a trace of battle aura.
+38:34f9	Hey! Fight like you mean it!
+38:351b	I cannot be bothered to fight in earnest!
+38:354b	Damn! If he won't let out his battle aura, I can't use the Hiryu Shoten Ha.
+38:358f	What is that to me?!
+38:361f	Ow!
+38:3633	Ha ha ha ha ha!
+38:364a	Kuno is having fun knocking the weak Ranma around.
+38:3694	Bop!
+38:36fb	Kuno is out cold.
+38:3751	Ohhh, how my head doth ache.
+38:376f	What in heaven's name was that just now?
+38:37a1	That was me!
+38:37b5	Hmph! A weakling like thee could never strike me down.
+38:37eb	Was it a bear of the forest, perchance?
+38:3811	Fight me!!
+38:3822	Kuno is holding his head.
+38:3846	I shall spare thee for today. Begone!!
+38:387e	Hmph! I have no desire to fight a knave who runs hither and thither.
+38:38d6	Oh, Kunooo!
+38:38fa	Ohh! If it is not the pigtailed girl!
+38:3932	Hast thou followed me all the way into these remote mountains?
+38:396e	Wh-who'd ever...
+38:3998	Kuno, I have a favor to ask you.
+38:39cb	Pray tell, what manner of favor?
+38:3a09	Kuno, please fight me!
+38:3a35	Fight thee...?
+38:3a5d	If you fight me and win....
+38:3a8b	I'll do anything you say, Kuno.
+38:3ac5	A-a-anything, thou sayest?!!
+38:3b05	There is no need for that! I shall grant thy wish here and now!
+38:3b63	Gyaaaaaah!!
+38:3b83	You idiot! Lemme go! That's disgusting!
+38:3bc1	Ahh! My pigtailed girl!
+38:3be3	Uwaaaaah!
+38:3c61	Kuno is out cold.

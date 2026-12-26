@@ -1,0 +1,32 @@
+2F:d25	This is the town's shopping street.
+2F:d53	There's a fair number of people around.
+2F:d82	Nabiki looks a little surprised to see Ranma and the others.
+2F:dbb	Nabiki isn't here.
+2F:de4	Nabiki is here.
+2F:e75	There are some students from school standing around Nabiki.
+2F:ec9	Once again, there are some students from school around Nabiki.
+2F:f09	This time I'm gonna find out what she's up to.
+2F:f2b	Ranma sneaked up on Nabiki.
+2F:f6e	Nabiki and the others haven't noticed yet.
+2F:fa1	Looks like Nabiki's sellin' somethin'.
+2F:101d	Nabiki seems to be alone.
+2F:103d	Ranma walked up to Nabiki.
+2F:10a0	Nabiki is alone.
+2F:10d5	Ranma looked where Nabiki was pointing.
+2F:10fc	..........But there was nobody there.
+2F:1150	There's nobody there!
+2F:116e	Hey, Nabiki's gone!
+2F:1190	Aw, damn it!|She got away again!
+2F:11da	Akane's mad.
+2F:120a	Where'd she go?
+2F:1222	Ranma looked around the shopping street.
+2F:125b	Under the arcade of the shopping street, Ranma spotted Ukyo talking to Nabiki.
+2F:12ac	Whoa, now these are really somethin'!
+2F:12d8	How about it? Five for 3,000 yen.
+2F:12f9	S-sold!
+2F:1357	Ukyo is talking to Nabiki about something.
+2F:1391	Ukyo is cooking okonomiyaki.
+2F:13c3	Ukyo is getting ready to cook okonomiyaki.
+2F:13fd	Happosai is eating okonomiyaki.
+2F:1491	Just a regular old shopping street.
+2F:14e5	That's one weirdly fancy arcade.

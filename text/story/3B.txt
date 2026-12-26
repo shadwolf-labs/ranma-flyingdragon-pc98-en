@@ -1,0 +1,159 @@
+3B:ddb	Ran-chan, I'll have your okonomiyaki ready in no time, so sit tight.
+3B:e29	Here now, no wandering about during a meal.
+3B:e5d	Hey! D-Don't run away!
+3B:e87	Hey! No running away!
+3B:eb1	We are about to begin your training.
+3B:edf	Your training is about to begin, you know.
+3B:f13	It is time for your training.
+3B:f67	Oh yeah, we were in the middle of eatin'.
+3B:fa9	I had no idea Akane was here.
+3B:1011	Now Akane's cryin'.
+3B:1045	Geez, that Akane, showin' up out of nowhere.
+3B:108a	The old ghoul's standin' there with a serious look on her face.
+3B:1316	So that is the Hiryu Shoten Ha...
+3B:1374	We were interrupted in the middle of our meal. I could do with a bit more.
+3B:13ca	Mm, yes! Food tastes best after training!
+3B:13fe	We haven't done any real training yet.
+3B:1438	It was my quick thinking that brought Ukyo along as our cook.
+3B:1465	You may thank me, Ranma.
+3B:1483	Yeah, I guess.
+3B:14a5	If we had to eat Akane's gross cookin' while we're training...
+3B:14e1	Then before the big fight...
+3B:14fb	We'd be dead.
+3B:1519	Wa ha ha ha ha!
+3B:157c	Akane! So you were here.
+3B:15b6	Awawa... Do something, Ranma!
+3B:15da	Pooop!!
+3B:1606	Ranma! How could you say such a thing?!
+3B:163e	You're the one who said it!
+3B:1694	Pop, let's do it. You know, that.
+3B:16b8	Ah, that!
+3B:16f6	Ready stance!
+3B:1708	Crouch of the Wild Tiger!
+3B:1732	I'm sorry. I'm sorry. I'm sorry.
+3B:1765	Ranma and Genma knelt before Akane and bowed down to the ground.
+3B:17cc	Ranma, just this once, do exactly as I say.
+3B:1802	What're we gonna do?
+3B:182a	The secret technique of the Saotome School of Anything-Goes Martial Arts: Crouch of the Wild Tiger!
+3B:18be	Then, turn to Akane, and...
+3B:18fc	I'm sorry. I'm sorry. I'm sorry.
+3B:1960	Hey, that's just plain old grovelin'...
+3B:198e	Shut up and do as I do!
+3B:19df	Just keep apologizing, Ranma.
+3B:1a44	Did you see that?! The power of the Crouch of the Wild Tiger!
+3B:1a7b	Ah, yes. What about that technique just now?
+3B:1aad	All was going well until the three of us had her cornered...
+3B:1af3	A spiral step, you say... Like a dance?
+3B:1b5b	Ranma, you must learn the Hiryu Shoten Ha!
+3B:1b9b	Heh heh heh...
+3B:1bb9	Hey, you're creepin' me out!
+3B:1be5	Here I come, Ranma!
+3B:1c01	Yeah!
+3B:1c66	Wh-What in the world just happened...?
+3B:1cac	There's plenty of okonomiyaki left.
+3B:1ce6	I'll have some okonomiyaki cooked up in a jiffy, so hang on.
+3B:1d33	Here you go, all done!
+3B:1d51	Heh heh, let's eat!
+3B:1d70	Ranma and the others went back to eating okonomiyaki.
+3B:1dd0	Eat up, there's plenty.
+3B:1dfe	Say, wasn't there somethin' I forgot to tell you?
+3B:1e4c	Oh, right, I forgot to mention...
+3B:1e70	Akane's here.
+3B:1e94	What?!!
+3B:1ea1	Akane is standing right behind Ranma.
+3B:1f3f	Akane.
+3B:1f6f	Uh-oh. That one's your fault, Ran-chan.
+3B:1fad	Akane's mad.
+3B:2005	Oh, boy. Now what?
+3B:2042	Leave me out of it. You go fix this...
+3B:209e	Well, at least now you can start trainin'.
+3B:20e0	That move just now was amazin'.
+3B:2112	That's right, we were chasin' Granny.
+3B:2154	That's right, the moment Granny swung up her hand... somethin' happened.
+3B:21d8	Do your best, Ran-chan!
+3B:2212	I won't go easy on you, Ran-chan.
+3B:2244	Ran-chan, here I come...
+3B:22d1	Well? What do you think of its power?
+3B:2301	That was about 20% of its full force, I'd say.
+3B:2331	That was only...?!
+3B:2357	However weak you may be, the stronger your opponent, the greater its destructive power.
+3B:23a9	So if I use it on the old freak Happosai, I'll get the full 100%.
+3B:23ef	But can you do it, Son-in-law...?
+3B:2428	No way!
+3B:243a	What?
+3B:244c	Waah! No, no! What am I sayin'...?
+3B:2488	Let's start practicin' right now!!
+3B:24a4	I'm gonna master the Hiryu Shoten Ha, no matter what!
+3B:24d9	Well said, Son-in-law. That is the spirit.
+3B:2573	Before you train, you had best eat and get your energy up.
+3B:25c8	You must be worn out after taking the Hiryu Shoten Ha.
+3B:2613	First, fill your bellies and build up some strength.
+3B:2651	We may be a little short of hands for Son-in-law's training.
+3B:26c3	Why, if it isn't Akane.
+3B:26f7	Hmm. And I was hoping Akane would help with the training, too.
+3B:2751	Son-in-law, can't you do something about this?
+3B:27f4	Quite a useful secret technique, that.
+3B:28fc	Good, it seems you two have made up.
+3B:2936	Now then, on to the training.
+3B:2993	Well, Son-in-law, what did you make of the Hiryu Shoten Ha's movements?
+3B:29c9	We had you on the run, but all you did was dodge.
+3B:2a4c	We thought we were cornerin' you, but the whole time you were lurin' us all into one spot.
+3B:2aa6	And then?
+3B:2ac8	Then you threw a single punch, and it blew us all away.
+3B:2b0a	Hmm.
+3B:2b35	The footwork of the Hiryu Shoten Ha is...
+3B:2b6b	A spiral.
+3B:2b7d	Oh? Well done, Son-in-law. You saw that much after just one look.
+3B:2bd9	Just as you guessed: the key to the Hiryu Shoten Ha is to draw your opponent into a spiral.
+3B:2c27	So that's it.
+3B:2c49	I may be weak now, but I'm as fast as ever.
+3B:2c83	I'll have it down in no time.
+3B:2ca5	Now, will it really be that easy to learn?
+3B:2d69	Now, I will have you three be his training partners.
+3B:2d9d	You three may attack Son-in-law any way you like.
+3B:2dd3	But you, Son-in-law, must not step off this spiral.
+3B:2e4d	Whatever happens, you must not step off the spiral!
+3B:2e97	First, you three. I will tell you how this training works. Gather round.
+3B:2ed0	Cologne began to confer with Genma and the others.
+3B:2f14	Hey! Quit whisperin' over there and let's start training!
+3B:2f57	Heh heh heh. No need to rush. You will get more training than you can stomach.
+3B:2fad	There will be no rest until your footprints form a perfect spiral!!
+3B:2fe9	Brace yourself, Son-in-law. This training is hard! It is painful!
+3B:3025	Like that's gonna stop me!! Come on, all of you at once!
+3B:3089	Genma, you know what to do, don't you?
+3B:30d4	Yeah!
+3B:30e8	Here I come!!
+3B:3100	Ran-chan, here I come...
+3B:3173	Ranma began to step along the spiral.
+3B:325b	A-Akane...
+3B:3277	A-And here I was... w-worried about you...
+3B:32f8	Akane, I was just kiddin', okay?!
+3B:3324	How could you? I was worried about you!
+3B:3377	I didn't know you were here, Akane.
+3B:33a7	So you always badmouth me when I'm not around!
+3B:33ef	No, I don't...
+3B:3409	Oh, just forget it!!
+3B:3505	Ranma, you...
+3B:3531	What's that supposed to be?
+3B:354b	Crouch of the Wild Tiger!
+3B:3570	Bow.
+3B:358f	You think that's going to...!
+3B:3625	All right, already! Just stop apologizing in that weird way.
+3B:3693	You forgive me?!
+3B:36b1	If you're really sorry.
+3B:36cf	I am, Mistress Akane.
+3B:36f3	...I suppose I could forgive you.
+3B:3717	Oh, thank you, thank you!
+3B:37b9	Urk, what do I do...?
+3B:37e9	What are you doing?!
+3B:3876	What now...?
+3B:3a08	So you're sorry.
+3B:3afe	She just had to pop up out of nowhere...
+3B:3b22	What was that?!
+3B:3b3c	Oh, nothin'.
+3B:3b64	I'll help, too.
+3B:3b92	Hiryu Shoten Ha?
+3B:3bb8	What's the Hiryu Shoten Ha?
+3B:3c08	So if you learn the Hiryu Shoten Ha, you can beat that old man.
+3B:3c58	We can do it any way we like, right?
+3B:3c88	Here I come!!

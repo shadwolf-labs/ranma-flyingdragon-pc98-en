@@ -1,0 +1,140 @@
+B1:d4a	Huh?|Did I just hear somethin'?
+B1:e18	Arf arf!
+B1:f66	Shirokuro, can you smell Happosai?
+B1:f8c	Shirokuro just stares blankly.
+B1:fcd	Guess she doesn't get it...
+B1:1011	Shirokuro, can you smell Happosai?
+B1:1038	Shirokuro sniffed all around.
+B1:1083	Awooo...
+B1:1096	Okay, so this ain't the place.
+B1:10ff	Hey! I saw the old freak's shadow over by the Sarada-yu!
+B1:1230	What could that be?
+B1:125b	Let's take a look at this dog first.
+B1:1296	Shirokuro's tryin' to tell us something.
+B1:12d6	Awoooooo...
+B1:12f5	Shirokuro's comin' after us, and she looks real sad.
+B1:1329	Let's do something for her.
+B1:1364	Poor Shirokuro!
+B1:13cb	First let's see what's up with Shirokuro.
+B1:140c	Wait a minute.|I'm still thinking.
+B1:1496	Ranma looked around.
+B1:14ba	Sounded like some animal cryin'...
+B1:14f1	Ranma looked around once more.
+B1:1520	Hey, there's a dog.
+B1:1537	Ranma spotted a dog on the other side of the road.
+B1:1564	The three of them walked over to the dog.
+B1:1593	My, what an unusual dog.
+B1:15b3	What's with this dog? It's half black and half white.
+B1:15e7	Hey, it's Shirokuro!
+B1:1628	Arf!
+B1:1668	Shirokuro is rubbing her nose along the ground.
+B1:16ad	I knew it. She's headin' for the bathhouse.
+B1:1751	The old freak ran into the Sarada-yu!
+B1:184f	Don't tell me you thought he'd be hiding in there...
+B1:193a	We've got to catch that old man, and fast.
+B1:1ab2	Did you hear something?
+B1:1ad9	Ranma, do you know this dog?
+B1:1afc	Yeah, that's Ryoga's dog.
+B1:1b1e	Oh, how cute! She's got puppies with her!
+B1:1b58	Puppy:<F2>|Yip!
+B1:1bb8	What a cute little puppy!
+B1:1bf6	What do we do? I don't speak dog.
+B1:1c37	This is a problem.|I'd love to hear what Shirokuro has to say, but...
+B1:1c90	Isn't there anyone who can understand Shirokuro?
+B1:1d11	I know! She's Ryoga's dog, so maybe Ryoga can understand her.
+B1:1d5f	You think it works like that?
+B1:1d7c	Sure it does.
+B1:1d96	Anyway, let's go find Ryoga.
+B1:1e28	It doesn't look like Ryoga's here.
+B1:1ed7	What's the matter with Shirokuro?
+B1:1f0e	Looks like the puppy's scent stops right here.
+B1:1f57	Since when do you understand animals?
+B1:1f90	Anybody can see that just by lookin' at her.
+B1:1fc3	Oh. Right.
+B1:1fe9	Where could the puppy have gone?
+B1:2026	Such a cute little puppy...
+B1:2049	Hmmm...
+B1:206b	Let's see...
+B1:2080	It was so cute, I bet somebody picked it up and took it home.
+B1:20b7	You think so?
+B1:20cc	Yes, that must be it.
+B1:2129	Somebody must have picked up the puppy after all.
+B1:2172	Who in the world took that puppy?
+B1:21bd	If we see anyone suspicious, we'd better check them out!
+B1:2204	Who could it be?|The one who took the puppy, I mean.
+B1:2245	Honestly, what is Mr. Saotome thinking?
+B1:2287	Pop never thinks of anything but trouble...
+B1:22ce	Anyway, let's hurry and find him.
+B1:22f1	Yeah. Doesn't look like he's here.
+B1:234e	What's wrong?|Won't you find that old man for us, Shirokuro?
+B1:2397	Awooo... Arf arf.
+B1:23c3	Maybe she doesn't know the old man's scent.
+B1:2424	Listen, Ranma, Shirokuro doesn't know the old man. It's no use searching like this.
+B1:2499	We have to teach Shirokuro the old man's scent.
+B1:24df	Well, Shirokuro?
+B1:2507	Awooo, awooo...
+B1:2520	She doesn't seem to be sure.
+B1:2551	Come on, let's go.
+B1:25cb	You're right, I heard something, too.
+B1:25fd	Now where'd this dog come from?
+B1:2624	Arf arf arf!!
+B1:2642	Shirokuro's barkin'.
+B1:2663	Hm? What's up?
+B1:2681	Arf arf arf!!
+B1:269f	Looks to me like she's tryin' to tell us something.
+B1:2703	Poor thing, barkin' her heart out like that.
+B1:2740	Nobody can understand what an animal's sayin'.
+B1:2785	This dog looks kinda sad.
+B1:27c0	Where in the world did her owner go?!
+B1:284b	That's right! Let's hurry up and look.
+B1:288d	Not here, either.
+B1:290f	Shirokuro's sniffin' around, all sad.
+B1:2956	You think something happened here?
+B1:29a5	Well, look at all these footprints.
+B1:29de	Ran-chan, there's a whole bunch of footprints here.
+B1:2a31	A puppy that cute, anybody'd want to take it home.
+B1:2a8d	When you and me have a home of our own, Ran-chan, I'd love to have a dog like this.
+B1:2af1	We'll get nowhere just standin' here. Let's look somewhere else.
+B1:2b67	I wonder who took that puppy.
+B1:2bb0	I don't see your dad anywhere.
+B1:2be5	Where could he have gone?
+B1:2c04	Damn that Pop. Always pullin' some dumb stunt.
+B1:2c74	Go on, Shirokuro, find that old man for us.
+B1:2cd3	It's no good, Ran-chan. Shirokuro doesn't know the old man.
+B1:2d32	So what do we do?
+B1:2d5b	Just let Shirokuro sniff something that belongs to the old man.
+B1:2dab	Then she'll be able to track him down.
+B1:2de9	Where in the world did old Happosai go?
+B1:2e30	We're countin' on you, Shirokuro. Give it your best!
+B1:2e60	Arf! Arf! Arf!
+B1:2e91	The old man was pretty beat up. If we're gonna catch him, now's the time.
+B1:2f2b	Arf arf arf awooo!
+B1:2f59	Shirokuro, what are you tryin' to say?
+B1:2f80	Arf arf arf awooo!
+B1:2fa0	Hmm... I don't get it.
+B1:2fca	Arf! Arf! Arf!
+B1:2fe8	Arf arf!!
+B1:3004	Ranma, what do you think you're doing?
+B1:302d	Uh, I just figured maybe she'd understand me...
+B1:30a6	How am I supposed to talk with Shirokuro?
+B1:3141	Arf!
+B1:3154	How am I supposed to have a talk with Shirokuro?
+B1:3197	So anyway, we just gotta find Ryoga, right?
+B1:31c4	Arf.
+B1:31d8	Shirokuro, follow me.
+B1:31f9	Arf arf.
+B1:3234	Arf.
+B1:32ec	So this is where the scent stops, Shirokuro?
+B1:3347	Shirokuro is wandering about, sniffing the ground.
+B1:3387	With this many footprints, no wonder she can't pick up the scent.
+B1:33c4	Awooon...
+B1:3405	Shirokuro, can you tell who took the puppy?
+B1:343d	Shirokuro is wandering about, sniffing the ground.
+B1:347c	Awooon...
+B1:3492	It looks like the scent just stops partway.
+B1:34be	Hmmm.
+B1:360c	Oh, I get it. Shirokuro doesn't know what the old freak smells like.
+B1:367e	Well, Shirokuro? Can't you pick up anything?
+B1:36ae	Arf, awooo...
+B1:36d6	Arf, awooon...
+B1:36f1	Hmm, maybe it ain't around here.

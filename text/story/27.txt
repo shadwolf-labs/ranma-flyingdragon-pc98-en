@@ -1,0 +1,218 @@
+27:d35	This is the inside of the Cat Cafe.
+27:d56	Inside the Cat Cafe.
+27:e2a	Aiyaa! Nihao, Ranma!
+27:e4d	Yo, Shampoo.
+27:e6b	Ah, Son-in-law! How good of you to come.
+27:e8f	You miss Shampoo, so you come see me!
+27:ebc	Shampoo snuggled up to Ranma.
+27:eed	That ain't it!
+27:f8d	Nihao, Ranma.
+27:fa9	Good of you to come, Son-in-law.
+27:1061	Welcome, Son-in-law.
+27:1082	Is your training going well, Son-in-law?
+27:129f	Hey, Shampoo.
+27:1408	Ranma, where you go?
+27:1439	I'll talk to Shampoo.
+27:1470	I'll listen a little longer.
+27:14ab	Ranma, hurry and take medicine!
+27:14e2	Now, now, Son-in-law. Hear me out.
+27:153f	You want eat Shampoo's cooking again, yes?
+27:1573	Huh?
+27:1584	Shampoo make you big, big feast!
+27:15ae	I can't eat another bite!
+27:15cd	That not true.
+27:15ef	W-Well, see ya!
+27:160c	Ranma ran away from Shampoo.
+27:16dc	This better be the real thing.
+27:16f6	Ranma put the medicine in his mouth once more.
+27:1725	Yuck! B-Bitter...
+27:1748	Whoa! I can feel the power!
+27:1829	What do you think you're doing?
+27:1847	No, no, you got it all wrong!
+27:186c	You're being awfully kind today.
+27:1893	This is delicious.
+27:18b4	Thank you for the meal!
+27:18dd	That old man is such a nuisance.
+27:1908	What do you think we should do, Ranma?
+27:1930	H-Hey, I just let my guard down last time, that's all.
+27:196c	Get some fights under his belt?
+27:1989	So who the heck am I supposed to fight?
+27:19c7	So we find him training partners in town.
+27:19f1	Trainin' partners, huh...?
+27:1a18	You'll never beat that old man.
+27:1a44	Grr......
+27:1a71	What should we do, ma'am?
+27:1aa0	If you truly mean to catch Happi, Son-in-law must become stronger.
+27:1af4	Make Ranma stronger?
+27:1b26	How can he get stronger?
+27:1b5a	Shampoo, what have you done?!
+27:1b8d	R-Ranma...
+27:1bb3	Ranma, are you serious?!
+27:1bcf	Just kiddin'! You think I'd fall for the same trick every time?
+27:1c0e	Ranma stuck out his tongue. The pill was still on it.
+27:1c41	Just then, a panda appeared.
+27:1c84	And the first thing the panda did was slap Ranma on the back.
+27:1cbd	Gulp!
+27:1ce5	I... I swallowed it...
+27:1d03	Ranma!|Look at Shampoo!
+27:1d2a	Oh no, you don't!
+27:1d3f	Who will he look at?
+27:1d6e	That medicine wear off too quick.
+27:1da0	Honestly! Stop feeding him weird drugs!
+27:1dd6	Phew... That was a close one...
+27:1e1a	You were saved thanks to me. You should be grateful.
+27:1e53	Ya still didn't have to hit me!
+27:1e88	Ranma, why not have Shampoo's great-grandmother take a look at you?
+27:1eca	Hey, Ranma. Are you all right?
+27:1efe	He's not here, is he?
+27:1f34	He isn't here.
+27:1f60	Pow!!
+27:1fa3	Hello, Shampoo. Is your great-grandmother in?
+27:1fd6	She go out.
+27:1ff0	Oh, that's too bad.
+27:201a	Let's go then, Ranma.
+27:204a	Come on, Ranma, let's go.
+27:206c	You ignore Shampoo!
+27:20a1	Where's your great-grandmother?
+27:20d5	Oh, well. Nothing we can do, Ranma.
+27:2105	Bye, then. We'll come again.
+27:219a	You look as if something is troubling you.
+27:21ca	You can say that again.
+27:21f0	And what brings you here?
+27:2211	Well, ya see...
+27:222f	Here you go! Five-treasure noodles!
+27:2252	Oh, thanks.
+27:2269	Slurp, slurp.
+27:227c	Sluuurp!
+27:228f	Ranma polished off the five-treasure noodles.
+27:22d5	So, what was it you wanted?
+27:22ed	Here you go! Fried rice!
+27:2311	Oh, this fried rice is delicious!
+27:235d	Here you go! Gyoza!
+27:2380	Thanks!|Munch, munch, munch.
+27:23a7	What's this? Did you two really just come here to eat?
+27:23e1	Oh, I forgot.
+27:241d	The old freak's been stealin' underwear, and now he's on the run.
+27:2459	That evil little goblin hasn't changed a bit in all these years.
+27:24a0	Once I catch him, I'm gonna pound him flat.
+27:24d3	But if Happi is your opponent, you haven't the skill to beat him, Son-in-law.
+27:2519	Urk...
+27:2541	You have already fought him and lost, have you not?
+27:257d	Well, yeah, but...
+27:25b1	Th-Then what am I supposed to do, old ghoul?
+27:25e5	Patience.|First you must train by fighting many opponents.
+27:263e	Training!
+27:2651	Indeed. Go and train in the town.
+27:2690	And once you have trained by fighting, come back here.
+27:26cc	Back here?
+27:26e0	Yes. I shall see whether you are ready to stand up to Happosai.
+27:2732	All right! So I just gotta come back here.
+27:2764	Off you go, then.|We shall meet again, Son-in-law.
+27:279a	Zaijian, Ranma!
+27:2802	Go and train in the town.
+27:2825	Huh? In town?
+27:2859	Is your training going well?
+27:288b	That medicine is strong stuff. Heh, heh, heh!
+27:28c7	Indeed.|As you are now, you are no match for Happi.
+27:2910	You need more training, Son-in-law.
+27:2943	Learn to read how your opponent launches his attacks.
+27:2979	Your family treasures are nothin' but trouble, old ghoul!
+27:29bb	Now that you mention it, we have one that's even worse.
+27:29ee	Yikes! No, thanks!|I'll be back!
+27:2a13	Ranma hurried outside.
+27:2a80	Well, well. Let me see how strong you are, Son-in-law.
+27:2ac8	Come, drink it.
+27:2aef	If ya had somethin' like this, why didn't ya give it to me right away?
+27:2b33	To withstand the medicine's power, one needs a certain stamina and strength.
+27:2b7b	So am I a lot stronger now?
+27:2ba6	Not yet, Son-in-law.
+27:2bc1	First we must get you to where you can at least hold your own against Happi.
+27:2c07	So what've I gotta do?
+27:2c27	You need just a little more training, Son-in-law.|Then I can teach you a new technique.
+27:2c7d	Whoa! A new technique!
+27:2c9b	Indeed. I wish you luck.
+27:2d16	So, have you found Happosai?
+27:2d4d	Well, not yet.
+27:2d73	Looks like he keeps sneakin' off to peep at the women's bath.
+27:2db0	That old man is hopeless.
+27:2dd9	I gotta nab him somehow, but...
+27:2e18	Hmm, what would be the best way?
+27:2e54	All that's left is to come up with a plan and fight Happi.
+27:2ea7	So, have you found Happi?
+27:2f02	I just let him slip away at the Sarada-yu.
+27:2f43	Even when you find Happi, don't let your guard down.
+27:2f73	Ya think so...?
+27:2f9e	So now you're searching dressed as a girl?
+27:2fd6	Ah ha ha ha...
+27:2ffa	Do your best, Son-in-law.
+27:30a1	Ranma! Shampoo so happy.
+27:30c1	I told ya, that ain't it!
+27:30f1	Shampoo very happy Ranma come today.|Akane can stay and eat too.
+27:315e	Eat more!
+27:317b	Nah, I'm stuffed.
+27:31bd	Ranma come again!
+27:31e6	Ah, Ranma!|What is that?!
+27:320d	Shampoo suddenly pointed at the ceiling.
+27:3244	Wh-What?
+27:3257	Ranma looked where Shampoo was pointing.
+27:3288	Is present from Shampoo!
+27:32b3	Shampoo shoved a pill into Ranma's mouth.
+27:32fe	Shampoo!|What'd you make me swallow?!
+27:332a	Is love pill, family treasure. Ranma, look at Shampoo!
+27:339b	Ranma gazed at Shampoo.
+27:33c7	Shampoo, you're so cute.
+27:33e9	Shampoo so happy!! Medicine work!
+27:342d	So cute.
+27:3443	So happy!
+27:3460	Ranma, take medicine one more time.
+27:3489	Shampoo, quit givin' me dangerous stuff!
+27:34d4	Ranma, you get stronger?|Let Great-Grandmother see.
+27:352c	Aiyaa... Shampoo switch pills, but it no work.
+27:356f	How you feel?
+27:358c	Hmm, kinda like I just got outta bed.
+27:35d5	Ranma, you eat here again?
+27:35ff	Nah, I'm good.
+27:362e	Ranma, turn back into man.
+27:3661	This time you come alone?
+27:36a2	Shampoo so happy! You come alone to see me!
+27:36dc	That ain't really why...
+27:3708	Shampoo so happy!
+27:3735	Where is Akane?
+27:3756	Ah ha, well, y'know.
+27:3780	You have fight with Akane?
+27:37a3	N-No.
+27:37c5	Then hurry, turn back into man and go on date with Shampoo!
+27:37fd	I ain't got time for that.
+27:3827	Ranma, we go out and have fun!
+27:3861	Huh? Where's the old ghoul?
+27:3880	She go out on errand now.
+27:38b0	Oh, yeah?
+27:38c5	What? Shampoo alone not good enough?
+27:38fe	Shampoo watch restaurant all alone. So bored!
+27:393b	Ranma, play with Shampoo!
+27:395f	Yikes, I ain't got time for that! Well, see ya!
+27:39b5	Yo, Shampoo.|Where's the old ghoul?
+27:39e6	Great-Grandmother go out.
+27:3a1f	When's she comin' back?
+27:3a40	Shampoo not know.
+27:3a5a	Ranma, Shampoo alone not good enough for you?
+27:3a93	Nah, it ain't like that.
+27:3ab1	Really?
+27:3ac9	Really. Listen, did that old freak Happosai come by?
+27:3b06	He not come.
+27:3b4b	Old man not come here.
+27:3b73	Hmm, I see.
+27:3b98	Ranma, Shampoo so bored watching restaurant.
+27:3bc6	Yeah? That's rough.
+27:3be4	Yes! So Ranma, play with Shampoo!
+27:3c19	Huh? I ain't got time for that. Well, see ya!
+27:3cb7	[Hey! Say thank you to Akane!]
+27:3ce8	This only happened 'cause you stuck your nose in, Pop!
+27:3d55	Howdy!
+27:3d6d	Welcome!
+27:3d93	What's this? You've got no customers!
+27:3dc0	Is true.|Shampoo have nothing to do.
+27:3df8	Isn't your great-grandma here?
+27:3e21	She go out. So Ukyo have no business with Shampoo either.
+27:3e5d	Ya'd think the food would lure him here.
+27:3e94	Sure would. That old man's a real glutton.

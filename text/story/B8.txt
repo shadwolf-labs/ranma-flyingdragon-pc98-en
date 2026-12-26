@@ -1,0 +1,54 @@
+B8:dbd	Kuno appeared.
+B8:dda	Hm! Ranma Saotome!
+B8:df8	I'm lookin' for a puppy. You seen it, Kuno?
+B8:e30	I-I know naught of any such thing.
+B8:e54	Just then, something moved inside his robe.
+B8:e83	Huh? That's fishy. What're you hidin' in there?!
+B8:eb1	Ranma reached for the front of Kuno's robe.
+B8:ee3	Fie! What wouldst thou do to my pet?!
+B8:f10	I'm gonna see it, even if I gotta use force.
+B8:f55	I'm gonna see what's in that robe, even if I gotta use force!
+B8:f89	Thou art a persistent knave!
+B8:fe3	Why, you...
+B8:102b	Hmph. Shoulda just showed me in the first place.
+B8:106c	So what were you hidin'?
+B8:13e2	Hey, let's get outta here!
+B8:13ff	You're pathetic! Do something about that alligator!
+B8:1455	First I gotta search Kuno's robe.
+B8:14e8	Ranma searched inside Kuno's robe.
+B8:1532	An alligator came out of Kuno's robe.
+B8:1564	Eeeeeeeeek!
+B8:1589	Gyaaaah!!<F4>||<F3>Alligator:<F2>|Graah!!
+B8:15ff	The tag on its collar says "Mr. Turtle."
+B8:1644	Who the heck carries an alligator around?!
+B8:166c	The alligator is glaring straight at us.
+B8:1711	Ucchan's is closed.
+B8:17ff	Aw, you make me so happy!
+B8:187a	There's no time for that now!
+B8:19de	The puppy isn't here.
+B8:1a08	Where else should we look?
+B8:1a46	Mr. Saotome isn't here.
+B8:1a74	I wonder where he went.
+B8:1ac0	Ranma, search Kuno. I'm sure that's where the puppy is!
+B8:1b15	Ranma, it's an alligator!!
+B8:1b30	Y-yeah, it sure is.
+B8:1b4a	Don't just stand around, do something, quick!
+B8:1b8b	So it wasn't Kuno after all.
+B8:1e50	I guess he isn't over this way.
+B8:1ed2	Doesn't look like it's here.
+B8:1f02	Who in the world took that puppy?
+B8:1f42	Nothin' out of the ordinary at my shop.
+B8:1f70	Your dad's not here.
+B8:1f93	Geez, where the heck did he go?
+B8:1fd2	There's hardly anybody out on the street anymore.
+B8:2026	All right! So he's the one who took the puppy!
+B8:206e	I dunno what's goin' on, but that's one whopper of a gator.
+B8:209d	What're you gonna do, Ran-chan?
+B8:20be	W-well, an alligator's kinda...
+B8:24c1	Arf! Awooo...
+B8:2550	Go, Shirokuro!|Take down that alligator!!
+B8:257b	Shirokuro barked at the alligator.
+B8:25aa	Arooo!!!
+B8:25bf	And then... Incredible! The alligator ran away.
+B8:264d	Huh. Guess you never know till you try.
+B8:2686	I guess so.

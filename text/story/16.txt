@@ -1,0 +1,62 @@
+16:d2b	This is the garden.
+16:d44	The garden.
+16:e43	I see the lawn and the pond.
+16:f17	Lawn?|It's just a few weeds here and there.
+16:f80	There's some carp swimmin' around.
+16:fae	There's whirligig beetles, too.
+16:fdc	Hey, a water strider!
+16:102f	Geh! There's a weird frog.
+16:104e	<F3>Frog:<F2>
+16:1063	Ribbit, ribbit.
+16:107a	Wh-what's with this thing?
+16:10a8	That weird frog's lookin' at me! Gives me the creeps.
+16:10ec	Nothin' especially weird here.
+16:11c3	Ranma pulled the bra out of his pocket.
+16:11fc	What am I gonna do with this?
+16:122e	If anybody sees me, they'll just think I'm some kinda weirdo.
+16:12a2	Maybe I'll just chuck it.
+16:12cc	Just then, the frog in the pond leaped at Ranma.
+16:1300	Gyaaaah! That's gross!
+16:1334	Gimme!
+16:1345	Th-the frog talked!
+16:137a	The frog ran off with the bra in its mouth.
+16:13b2	Wh-what the heck was that?
+16:1414	Ranma pulled the panties out of his pocket.
+16:144d	Man, that Kasumi's too much.
+16:1487	So what do I do with these?
+16:14b0	Ranma pulled the panties out of his pocket.
+16:15c0	The frog ran off with the panties in its mouth.
+16:1687	I gotta hurry and hand this over.
+16:1779	Ranma fell into the pond.
+16:17a7	Geez, she's so uncute.
+16:17c9	Ah-choo!|Brrr, that's cold! I'd better get in the bath, quick...
+16:1946	Thanks to that fall in the pond, everything around here is soaking wet.
+16:1a25	Ugh, the carp in the pond are floatin' belly-up.
+16:1a5b	Poor things...
+16:1b78	Oh, I forgot to hand this over.
+16:1b99	But now it's sopping wet.
+16:1bcb	I can't really give it to him like this...
+16:1cf5	I don't see the old freak anywhere, but...?
+16:1de3	Hey! There's that weird frog!
+16:1e3f	Th-this is...
+16:1e69	That weird frog's lookin' at me.
+16:1f49	Whatever shall I do with this?
+16:1f71	Ranma pulled the bra out of his pocket.
+16:1fa9	What am I gonna do with this?
+16:1fc8	Just then, the frog in the pond leaped at the bra.
+16:2006	Here he comes!
+16:203b	Gimme!
+16:204d	Gotcha, you old freak!|I found you!!
+16:207a	I'm just a cute little froggy!
+16:20a2	Shut up!!
+16:20b5	Without thinking, Ranma kicked Happosai away.
+16:20fd	Oh, crud...
+16:21c5	I can wave this all I want, but the old freak ain't comin' out!
+16:223c	Ranma pulled the panties out of his pocket.
+16:2293	Just then, the frog in the pond leaped at the panties.
+16:22d0	Here he comes!
+16:2344	I'm just a cute little froggy!
+16:24c8	Oh, I forgot to hand this over.
+16:24ea	Oh well, I'll just dump it here.
+16:250d	Ranma dumped the newspaper in the garden.
+16:2563	Man, you can see right through the old freak's disguises...

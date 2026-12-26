@@ -1,0 +1,61 @@
+1B:d0d	Huh?...|Everybody's givin' me awful cold looks.
+1B:d61	Ryoga's right in front of me.
+1B:d96	Huh?|Kasumi and Nabiki aren't here.
+1B:efd	Ranma switched on the TV.||But there was no picture.
+1B:1043	If I pull this out here, I'm a goner.
+1B:10bc	Mr. Tendo, here's your paper...
+1B:10dc	Soun won't take the newspaper.
+1B:1140	This is the dojo.
+1B:115b	The dojo.
+1B:11a0	Pop's waitin' for me.
+1B:127c	Pop's glarin' at me.|Guess we'd better start trainin'.
+1B:12cc	Pop's here.
+1B:12f3	An old-style dojo.
+1B:1424	There's a household shrine up there. Should I say a prayer?
+1B:1464	Nah, not today.
+1B:1484	Please make me even stronger.
+1B:14ba	Should I pray at the shrine again?
+1B:14f8	This stuff's all about luck. Better leave it at one prayer.
+1B:153a	Please make me even stronger.
+1B:157c	Clatter!
+1B:1591	Whoa! The frame!
+1B:15a5	The framed calligraphy fell down.
+1B:15c8	Th-that's a bad omen...
+1B:1602	I got a bad feelin' about this...
+1B:1646	"A child who sleeps well grows well."
+1B:1663	What the heck is this?
+1B:1699	It says "ABC".
+1B:16cb	What's that supposed to mean?
+1B:16f5	A b-bad omen...
+1B:17b8	No point in pullin' it out here. I'll put it away.
+1B:180c	If anybody sees this, I'm in big trouble.
+1B:1845	I gotta give this to Akane's dad.
+1B:192b	Hey, Pop!|Let's start trainin'!
+1B:195c	So you've come, Ranma!|Prepare yourself for a thrashing!
+1B:199f	You're late, Ranma!|Prepare yourself! I'll beat that spineless attitude out of you!
+1B:19f1	Hey, that's my line!
+1B:1a45	Hah! Serves you right!
+1B:1a97	And you call yourself the heir to the Anything-Goes school?!|You'll never be fit to marry Akane at this rate!
+1B:1b0d	Wh-what are you babblin' about?|You guys went and decided that on your own...
+1B:1b5e	Silence! If you have time to talk back, you have time for another round!
+1B:1ba9	Fine! Bring it on!
+1B:1bd1	Listen well, Ranma. The secret of martial arts is to see through the habits in your opponent's moves.
+1B:1c20	Habits in his moves?
+1B:1c3e	Precisely.|You'll never be a master until you can tell which move your opponent will use next!
+1B:1ca2	I get it.|All right, here I come!!
+1B:1d51	And you call yourself the heir to the Anything-Goes school?!|Ahh, how pathetic!
+1B:1dab	Hmm...|It wasn't supposed to go like this.
+1B:1de3	You need far more practice! Come, another round!!
+1B:1e18	Ack!
+1B:1e93	Still, I wasn't in top form today.
+1B:1eda	Pathetic through and through!|You're a disgrace to the Anything-Goes school!
+1B:1f2e	Hmm...|I'm just off my game today.
+1B:1f91	Ack!
+1B:1fa3	...Or so I'd like to say.
+1B:1fc0	But it's nearly time for breakfast.|I shall go on ahead.
+1B:2028	Phew...|I just couldn't get goin' today.
+1B:206d	Hey, Pop, get up!
+1B:208b	Genma doesn't get up.
+1B:20ad	It's no use. He's out cold.
+1B:22c9	Might come in handy later.
+1B:233f	Ranma dumped the newspaper in the dojo.

@@ -1,0 +1,190 @@
+12:ddb	What'd you come here for, Shampoo?
+12:e16	What do ya mean, hypnotic suggestion?
+12:e46	This is no time for that.
+12:e79	Ranma no run away.
+12:e97	Shampoo is blocking the way out.
+12:ede	Damn! I can't take much more of this.
+12:f08	Ranma tried to leave the room.
+12:f32	Ah! Shampoo no let Ranma get away!!
+12:f56	Oh, nuts!
+12:f6a	Shampoo is in the way. Ranma can't get past her.
+12:fb3	I'm gettin' outta here, no matter what!
+12:104b	Shampoo threw her arms around Ranma.
+12:107b	Hey, I know...!
+12:10bc	Ranma can't leave with Shampoo in the way.
+12:11fe	Yo, Shampoo.
+12:121d	Nihao, Ranma!
+12:1249	What brings you here?
+12:1264	Ranma, is new product of Cat Cafe.|You try some!
+12:1294	Shampoo took out a bamboo steamer full of meat buns.
+12:12ec	Hey, lucky me! I ain't had breakfast yet, so that's just what I need.
+12:1322	Ranma ate one of Shampoo's meat buns.
+12:1367	No, thanks.
+12:137e	You eat, no matter what!
+12:13b4	Mmgh!
+12:13c2	Shampoo stuffed a meat bun into Ranma's mouth by force.
+12:1406	Mmph, mmph! Gulp!
+12:1426	Now look, I swallowed it!
+12:145c	What's new about it?!|It's just a plain old meat bun!
+12:1498	Is no plain meat bun.|Has Chinese herb inside. First signal you get put you under hypnotic suggestion.
+12:152d	You hug tight!
+12:1546	Shampoo spoke the words of the suggestion and went to snap her fingers.<F4>||But before she could snap them, a gust of wind blew at the panda.
+12:15c0	Whoosh...
+12:15d7	[Ah... ah-choo!]
+12:162c	Ranma threw his arms around the panda and held on tight.
+12:165d	[Wh-what are you doing, Ranma!]
+12:1680	What's goin' on here?
+12:16e4	Aiyaa... Shampoo try one more time.|You hug Shampoo tight!
+12:171c	Shampoo snapped her fingers again.
+12:1748	Huh?
+12:1757	...?|Suggestion no work?
+12:1780	This time the wind tickled Soun's nose.
+12:17ae	Ah-choo!
+12:17ee	Ranma threw his arms around Soun and held on tight.
+12:181c	R-Ranma!|What is the meaning of this?
+12:184e	Don't ask me what it means...
+12:18ac	Aiyaa! Is terrible!|Sneeze become signal for suggestion!
+12:18e6	Shampoo took out some pepper.
+12:1912	Then Shampoo do same.
+12:1924	Shampoo scattered pepper all over the room.
+12:198f	You hug Shampoo!
+12:19ac	Who says I'm gonna do that?!
+12:19e3	Wind blow pepper other way.
+12:1a3c	Pepper no fly any more.
+12:1a7b	Ranma, you hug Shampoo!
+12:1aa5	What're you thinkin'?!
+12:1ac5	What you doing?!
+12:1aec	Shampoo! Hurry up and undo this suggestion!
+12:1b21	No want to.
+12:1b45	Then Shampoo put Akane under suggestion, too!
+12:1b7d	Shampoo took out some shumai dumplings.
+12:1baf	Is for make up and be friends.
+12:1bce	Hm?
+12:1beb	Shampoo popped a dumpling into Akane's mouth.
+12:1c2a	You hug man with much passion! Any man but Ranma!
+12:1c85	Bwooooong!<F4>||Along with the words of the suggestion, Shampoo struck a gong.
+12:1cf4	Crack!||Akane threw her arms around Soun and caught him in a bear hug.
+12:1d3a	Nngooooooh!
+12:1da5	Heh. Dumpling you just eat has Chinese herb for suggestion inside.
+12:1deb	What did you say?!
+12:1e39	Bwooooong!||Shampoo struck the gong again.
+12:1e75	Just then...
+12:1eb0	Happosai appeared.
+12:1ece	Aaakane, my sweet!
+12:1ee9	Eeeeeeek!
+12:1f02	Wham!!||Ranma gave Happosai a flying kick.
+12:1f3b	Stay outta this, you old freak!
+12:1f6a	Happosai went sailing off.
+12:1faf	Shampoo!|I told ya to hurry up and undo the suggestion!
+12:1ff4	No want to.|Now Shampoo no give up until Ranma hug her!
+12:203c	Shampoo sprinkled pepper around and took her place in front of the gong.
+12:210c	Shampoo scattered the pepper.
+12:212e	But the pepper flew towards Akane.
+12:2163	Ah-choo!
+12:219c	Ranma threw his arms around Akane.
+12:21c9	Eeeeeeek!
+12:21e7	No, no! Is Shampoo Ranma supposed to hug!
+12:224d	Bwooooong!
+12:2263	Shampoo struck the gong again.
+12:22c6	Happosai appeared, as if he had been waiting for it.
+12:230f	Eeeeeeek!
+12:23cf	You give back pepper!
+12:240c	Aiyaa!
+12:2448	I wonder what Shampoo wants here.
+12:2484	What are you doing here, Shampoo?
+12:24ad	Shampoo no have business with Akane.
+12:24d8	What's this herb for hypnotic suggestion?
+12:24fb	Who knows?
+12:2516	R-Ranma. What are you doing?
+12:2537	How should I know?!
+12:255a	You're the one who jumped into his arms, Ranma.
+12:258c	D-don't be stupid!
+12:25af	Ranma...|Y-you really are...
+12:25e3	H-hey, don't get the wrong idea!
+12:2615	Since when are you so close to Dad and your father...?
+12:2652	I'm tellin' ya, it ain't like that!
+12:2677	What's wrong with me...? My body's movin' all by itself...
+12:26a5	Just then, the wind blew towards Akane.
+12:2716	Ranma threw his arms around Akane.
+12:273c	Eeeeeeek!
+12:2759	Whoa?! This is bad...
+12:27b7	Hey, I get it!|It's the sneezin' that does it!
+12:27f5	How long are you going to hang on to me?!
+12:283c	WHAM!||Akane sent Ranma flying with a punch.
+12:28b1	Ranma. You really are...
+12:28cf	Akane is clenching her fist.
+12:28f5	Listen to me! It's all 'cause of Shampoo's meat bun!!
+12:292c	Who do you think is going to believe a story like that?
+12:296c	Ah... ah... ah-choo!
+12:29dd	I'm tellin' ya, it's Shampoo's meat bun...
+12:2a13	Aaaaaaargh!
+12:2a4a	Ranma, you jerk!!|Keep away from me!!
+12:2a99	POW!||Akane sent Ranma flying with a punch.
+12:2b42	What's the big idea, Ranma?!
+12:2b6d	Hey, I'm a victim here, too!!
+12:2ba1	M-my body's moving all by itself...?
+12:2bc2	See? Now d'ya get it?
+12:2be9	Shampoo! Undo this suggestion!
+12:2c38	I can't take any more of this!
+12:2c58	Eeeeeeek!|How long are you going to cling to me?!
+12:2c90	Akane sent Ranma flying with a punch.
+12:2cd9	GONNNNG!||Ranma's head struck the gong.
+12:2d31	Crack! Crack! Crack!
+12:2d5a	Akane threw her arms around Soun and caught him in a bear hug.
+12:2dd9	Akane is glaring at Ranma, who has Shampoo hanging on to him.
+12:2e42	Here I am suffering, and you two are hugging each other?!
+12:2e7d	You jerk!
+12:2ed4	Bwoooong!||Ranma crashed into the gong.
+12:2f0b	You dummy!|Man, an uncute chick like you...
+12:2f77	At the sound of the gong, Akane threw her arms around Ryoga.
+12:2fb1	Eek!
+12:3005	You dummy, what do ya think you're doin'!
+12:302c	Wh-what? I can't help it!
+12:3083	I don't remember ordering any food.
+12:30b9	Shampoo, give me one, too!
+12:3100	Ohh, are you that fond of your father?
+12:3131	I told ya, no!
+12:3155	I'm not the one you're engaged to!
+12:3177	Why does this stuff happen to me?
+12:31b1	Ah-choo!
+12:31ee	Ranma threw his arms around Soun.
+12:3213	S-stop that!!
+12:329f	Ranma, you've got the wrong person.
+12:32cf	Ranma, I am not your fiancee.
+12:3307	What's the harm, Akane? He's your fiance, after all.
+12:333a	What are you talking about, Dad!
+12:3370	Ranma! Please make my Akane happy!
+12:33a5	You got it wrong!
+12:33cb	Akane, stop being so rough with Ranma.
+12:33fa	But, Dad!
+12:3423	Soun can't even speak.
+12:34bb	S-stop that...
+12:34fa	It's no use. Akane cracked his bones, and he's out cold.
+12:354e	Soun is unconscious.
+12:359b	[What is Shampoo here for?]
+12:35d5	[Ungrateful son!! How dare you eat without sharing!]
+12:361d	[You never do grow up, do you?]
+12:3654	I'm tellin' ya, that ain't it!
+12:3684	[What's gotten into you!]
+12:36b8	[Ah-choo!]
+12:36f8	Ranma threw his arms around the panda.
+12:371e	[Hey!]
+12:37aa	[Ranma! Y-you pervert!]
+12:37d6	What was that?!
+12:3828	I ain't doin' this 'cause I like it!
+12:3863	[So you've grown this forward while I wasn't looking!]
+12:38a0	What the heck are you talkin' about!
+12:38e1	[Well done, Ranma!]
+12:3900	Don't get the wrong idea!
+12:392a	[.....]
+12:3998	Ranma threw his arms around the panda.
+12:39bd	[H-hey!! Cut that out!]
+12:3a0a	[.....]
+12:3a8c	Hey, Ryoga, wake up!
+12:3aa4	Ryoga is completely out of it.
+12:3b0f	Ah, Akane...
+12:3b2b	Ryoga is still in a daze.
+12:3b65	A-Akane...
+12:3b9b	Go take a hike!!
+12:3bd6	I have no regrets about my youuuuuth!
+12:3bf4	Ranma's kick sent Ryoga flying off into the distance.

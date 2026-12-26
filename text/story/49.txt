@@ -1,0 +1,180 @@
+49:cb6	This is the living room.
+49:cd4	The living room.
+49:daf	I'll make another okonomiyaki, Ran-chan, so just wait.
+49:e91	I'm grillin' a fresh okonomiyaki, so just hold on.
+49:1072	I gotta challenge the old freak to a duel.
+49:10a4	What did Ucchan come here for?
+49:1112	I gotta wait till the okonomiyaki's done.
+49:114e	I'll wait for the okonomiyaki to get done.
+49:1182	We're outta okonomiyaki...
+49:11ae	Hm? I can sense the old freak in this room.
+49:11ea	It's the old freak!
+49:122b	Nothin' here I can use right now.
+49:1414	So you're going to challenge him to a duel.
+49:144a	I don't think he can hear you.
+49:14b8	Ranma, you've got to find some way to challenge him to a duel.
+49:1502	Challenge that old man to a duel.
+49:153c	Happosai! Hey, Happosai!!
+49:1565	Happosai ignored her completely and went on watching TV.
+49:1599	It's no use...
+49:15c7	Happosai! Would you listen to Ranma for a minute?!
+49:165f	Oh, pipe down!|I don't wanna, I don't wanna!
+49:168e	You're so mean!
+49:16ba	KA-WHAMMM!!
+49:16d7	Akane kicked Happosai across the room.
+49:173d	What a mean old man!
+49:1778	Raaan-chaaan!!
+49:17a8	That voice...
+49:1815	Oh, it's Ukyo.
+49:183f	What does she mean, "earlier"?
+49:1861	N-nothin', I'm tellin' ya...
+49:1893	What are you hiding from me?
+49:18c3	You always try to weasel out of it.
+49:18f5	Happosai's eating up Ukyo's okonomiyaki.
+49:193d	Honestly, that old man...
+49:1973	He's always been crazy about okonomiyaki.
+49:19b1	Ucchan's a real lifesaver.
+49:19d5	I can make something like that, too!!
+49:1a25	I'm going to make okonomiyaki, too.
+49:1a47	H-hey, you better not...
+49:1a7d	Even I can make a simple okonomiyaki.
+49:1ac4	Akane started making okonomiyaki, too.
+49:1b49	Now I mix some milk into the flour...
+49:1b77	Hey, I don't think that's how it goes.
+49:1bb3	Then a liter of honey, and some brown sugar...
+49:1be9	Hey, my teeth are startin' to ache.
+49:1c1b	Okonomiyaki is sort of a Japanese cake, isn't it?
+49:1c5b	No, it ain't...
+49:1c94	Akane is completely absorbed in making her okonomiyaki(?).
+49:1ce6	It just won't get done, will it?
+49:1d08	Hey, what the heck are you boilin' down now?
+49:1d42	It'll take a little longer, so just wait, okay?
+49:1d78	I'll be preparin' myself for the worst...
+49:1db4	Hmm, it just won't get firm...
+49:1de4	You're still cookin' that thing...?
+49:1e16	I know! I'll add some potato starch to thicken it.
+49:1e5e	Ranma, wait for mine to get done, too.
+49:1e8e	I'm kinda busy right now...
+49:1eb2	You're going to love it!
+49:1ee2	Now it's turned all black...
+49:1f0c	Hey, ain't that thing burnt?
+49:1f42	I know, I'll add some sugar to make it white.
+49:1f76	500 grams of sugar, and... tee-hee, a dash of white wine as my secret ingredient...
+49:205e	I wonder how... Akane's... doin'...
+49:2095	There's a black lump sitting on the griddle.
+49:20c7	Oh, Ranma. Wait just a bit longer, it's almost done.
+49:2111	Never mind that, Akane. What IS that thing?
+49:2143	How rude! It's okonomiyaki, of course!!
+49:217b	I-it is?
+49:21a1	But it just won't turn golden brown...
+49:21d3	Oh, well! I'll just wrap it in flour and fry it again.
+49:220d	H-hey!
+49:2231	It'll take a little longer, so just wait.
+49:227d	I knew it! With the flour around it, it's turning golden brown.
+49:22c3	Hey, you're just coverin' it up so it looks okay!
+49:22fb	It'll be done any minute now.
+49:2373	Damn it, the old freak won't even read my letter of challenge!
+49:23ab	Just a little more.
+49:23f7	It's done!!
+49:2411	Urk...
+49:2442	The moment I was dreadin'...
+49:2466	Ranma! I'm sure it's delicious. Have a taste!
+49:24a6	Come on, Ranma, have a taste.
+49:24ca	Uh...........
+49:24ee	Sorry, but I got no time to be eatin' okonomiyaki right now!
+49:2535	Don't try to get out of it, Ranma!
+49:2599	What do you mean, "weird thing"?!
+49:25bd	Nothin', nothin' at all!
+49:25f3	Oh, there's Happosai!
+49:263e	Hey, Ucchan.
+49:265c	Ran-chan! There you are!|You gave me a start, runnin' off like that earlier.
+49:26c0	I've been worried about you ever since.
+49:26f6	So what's up, Ucchan?
+49:271d	Look, I brought your special okonomiyaki.
+49:274b	Eat this and cheer up, honey.
+49:277b	It's the okonomiyaki I was makin' earlier.
+49:27b5	That special okonomiyaki from before?
+49:27d9	Eat this and cheer up.
+49:2817	Oooh, okonomiyaki!
+49:283b	Yikes, the old freak!
+49:2850	Munch munch munch munch!
+49:2876	Hey!
+49:28cb	Y-you big jackass! Who said YOU could have it?!
+49:291d	I'll fry you! I'll fry you to a crisp!
+49:295d	Happosai ran off with the okonomiyaki still in his mouth.
+49:29c9	That disgustin' old geezer! I'm gonna catch him and pound him flat!
+49:2a0b	That's right, the old freak's crazy about okonomiyaki.
+49:2a54	All right, we'll use okonomiyaki as bait to lure him out.
+49:2a8a	Yeah, that's a great idea! I'll make some right away!
+49:2ad2	If we can catch the old freak, I'll shove my letter of challenge in his face.
+49:2b12	What letter of challenge?
+49:2b38	Ran-chan, did you find a way to make the old man mad?
+49:2b74	Yep!
+49:2b86	Well then, I'll whip up a whole bunch and catch him for you.
+49:2bdc	I'm countin' on ya.
+49:2bf2	Leave it to me!
+49:2c3c	Just leave it to me!
+49:2c70	Hold on a little longer.
+49:2c9c	Akane, that's not even close...
+49:2cda	It's just about done.
+49:2cfa	Now for the finishin' touch.
+49:2d26	How's this, Ran-chan?
+49:2d54	Now he can't help but see your letter of challenge.
+49:2d88	Wow, nice goin'!|Thanks, Ucchan.
+49:2df0	Okay, now we'll catch that old freak!
+49:2e20	You bet we will!
+49:2e75	I wonder where that old geezer went.
+49:2e9f	Let's go look for him.
+49:2ecb	Where could the old man be?
+49:2f01	Let's try another room.
+49:2f37	Ucchan, let's go hunt for the old freak again!
+49:2f6d	Sure! I just got another one done.
+49:2fb4	You're done already?
+49:2fd2	I'm an okonomiyaki pro, honey.
+49:3002	Come on, let's go find the old man.
+49:3057	That darn old geezer!|Next time I see him, I'll make mincemeat out of him.
+49:30e0	Make it quick, will ya?
+49:30fa	Leave it to me!
+49:3124	Ran-chan, your okonomiyaki's ready.
+49:314e	Wow, that was fast.|Let's go find the old freak.
+49:31bc	Come on, let's go look for the old man.
+49:31fe	That's it, I'm never forgivin' him!
+49:322e	Which room do we search next?
+49:3282	You okay, Ucchan?
+49:32a4	I don't feel so good...
+49:32d4	That old man's given me one scare after another. I'm worn out.
+49:3334	Let me rest a little.
+49:3362	Ran-chan, Akane's okonomiyaki is done...
+49:339e	Y-yeah, looks like it...
+49:33ca	If only the old man wouldn't gobble up the okonomiyaki first...
+49:340c	All right!!
+49:3422	Ucchan, write the challenge on that weird thing, too.
+49:345c	Sure.
+49:3482	How's this?
+49:34e2	That sure is one weird okonomiyaki.
+49:3518	Th-there he is!!
+49:3561	Hey! Old freak!!
+49:358c	<F3>TV:<F2>
+49:35a1	"And now, what you've all been waiting for: the Pop Idol Swim Meet!"
+49:361e	Hey! You old freak!
+49:366e	Hey, old freak!
+49:3683	Happosai is glued to the TV.
+49:36c9	S-swimsuits...
+49:36f7	What do you think you're doing?!
+49:3729	Listen when I'm talkin' to ya!
+49:3745	You just don't know when to quit, do you?
+49:3785	I came back from the depths of hell to take you down!!
+49:37cb	So what? I'm a busy man.
+49:3812	Happosai turned the TV back on.
+49:387a	I said, listen to me!
+49:389a	Don't bother me.
+49:38c4	Look at me!
+49:38de	Don't wanna.
+49:390d	Old freak! Fight me!
+49:3941	"My, Eriko is wearing quite a daring swimsuit today!"
+49:39a1	Hey! Listen, will ya?!
+49:39cb	Old freak!
+49:3a01	Damn it, he ain't even listenin'!
+49:3a3b	Munch munch munch munch!
+49:3a5a	Happosai is eating the okonomiyaki.
+49:3a9e	Oh, Akaaane, my sweet!

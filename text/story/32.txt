@@ -1,0 +1,171 @@
+32:c92	This is the inside of the mountain temple.
+32:cb0	Inside the mountain temple.
+32:ce9	As Ranma and the others went in, an aged priest came out to greet them.
+32:d3c	<F3>Priest:<F2>
+32:d4f	My, my, what a large party of worshippers.
+32:d91	Do take your time and pray before our Buddha.
+32:dd1	This Buddha bestows truly wondrous blessings.
+32:e19	Now, as for praying, there is the matter of seats.
+32:e77	Ohh, so you have come to pray to the Buddha after all.
+32:ef5	Now, as for seats, the super-deluxe Pine Seat is expensive, but a sure blessing is......
+32:1050	I gotta ask him about the body chart.
+32:1082	I gotta check out that paper.
+32:10d6	Aw, man!|Now what do I do?
+32:110d	I better get some sleep for tomorrow.
+32:1165	The priest's talkin' to us.
+32:1197	Hey, wait a sec... he's sound asleep!
+32:11e5	Zzzz...
+32:1224	The priest is fast asleep.
+32:1268	The priest woke up.
+32:129a	There's a folded piece of paper.
+32:12c8	The priest's sittin' there with a blank look on his face.
+32:1304	That blank look of his...
+32:1332	Everybody's lookin' at me.
+32:1366	This is one old room.
+32:1390	The priest's explainin' things.
+32:147f	It's so shiny, you'd think somebody polished it all day.
+32:14c9	Whoa! It's solid gold!
+32:1503	That priest sure don't look too reliable, does he?
+32:15c9	Ranma unfolded the paper and read it.
+32:15ff	"My dearest, darling priest..."
+32:162b	"...how I yearn for you"?
+32:166f	Waaah! Th-that's...!!
+32:16a1	That's a love letter I got when I was young!
+32:16e1	What are you people doing with it?!
+32:1773	Th-this is...
+32:17b5	It is a likeness of the thief who made off with the body chart a hundred years ago.
+32:18f5	Seats, you say?
+32:1921	The super-deluxe Pine Seat is expensive, but I guarantee you a sure blessing.
+32:195d	Hey, we didn't come here to pray to no Buddha!
+32:19ae	A blessing! How splendid.
+32:19e6	Ask the priest about the body chart.
+32:1a48	Ranma, wake him up.
+32:1a6a	Hey.
+32:1a9c	Huh?!
+32:1b07	HEY!
+32:1b1b	Huh?!
+32:1b2d	What're YOU sleepin' for, Pop?!
+32:1b5f	Here, let me see that.
+32:1b7d	H-hold it!
+32:1bad	Your Reverence, you're quite the ladies' man.
+32:1be5	Your Reverence, about this praying...
+32:1c79	Well, now?
+32:1c99	Hurry up and look at it.
+32:1ce9	Th-this is...|It's the Master!!
+32:1d28	Then we'll have to take the body chart from the Master himself?
+32:1d7a	Hmm, this is a fine mess.
+32:1da8	There's no way around it. You must train.
+32:1de0	Ranma, we start your training tomorrow.
+32:1e20	It is a pitiful story indeed.
+32:1e52	For tonight, you had best all stay here at the temple.
+32:1eda	What a very plain room.
+32:1f12	Ranma, tomorrow your father will train you himself.|For today, let's get some sleep.
+32:1f57	Yeah, okay.
+32:1f83	With only Pop to help me, I ain't got much hope...
+32:1fad	Did you say something, Ranma?
+32:1fd1	N-nah, nothin'.
+32:1ffb	I'm turning in first.
+32:201b	Yeah.
+32:203c	Pop's gone off to sleep.
+32:2066	Pop's sleepin'.
+32:2098	Ranma, time to go and train.
+32:20e3	Seats?
+32:2107	And what else ya got, Mr. Priest?
+32:2133	The Bamboo Seat is reasonably priced. It mostly brings a blessing, but now and then it doesn't.
+32:2196	Uh-huh, uh-huh. And what about|the Plum Seat?
+32:21cd	What're you askin' that for?
+32:21ef	It sounded like fun. Couldn't help it.
+32:2239	You should've seen the look on his face. What a shock!
+32:225d	Looks like it's here, all right.
+32:22b7	This priest's asleep.
+32:22ed	What kinda priest is this?
+32:231b	Ran-chan, hurry up and look at that paper.
+32:239d	Where's the body chart?
+32:23d8	Ask the Buddha, he says?
+32:2402	Well, to ask the Buddha, you really should pray from a good seat...
+32:246c	This priest's trying to drum up business!
+32:24aa	Wh-what a thing to say! I only meant that asking the Buddha brings blessings...
+32:250a	What's the big idea, making a buck off folks in trouble?!
+32:254a	Ah, now I remember.
+32:2566	That's more like it.
+32:2590	Good old Ucchan! I can always count on you.
+32:25c2	When it comes to haggling, I don't lose to anybody!
+32:25ee	Hey, that wasn't hagglin'!
+32:260e	The priest's holdin' out another piece of paper.
+32:2674	C'mon, take a look.
+32:26c8	Any waaay you look at it,|that's old Happosai!
+32:270f	But can you take it off him, as weak as you are now, Ran-chan?
+32:276d	You'll never get the body chart from me!
+32:278f	Gah-ha-ha-ha! You'll be|a weakling all your life!!
+32:27c6	Grr...
+32:2861	Don't be so down, Ran-chan. Cheer up!
+32:28c2	I just know we can get it back from old Happosai.
+32:2906	Ran-chan...
+32:292d	<F3>Priest:<F2>
+32:293e	By the way, our rooms also come in|Pine, Bamboo and Plum...
+32:2973	AHEM!!
+32:2997	Ah, never mind.
+32:29b4	Ranma and the others moved to a room in the temple.
+32:2a7f	What a dreary room.
+32:2aad	Ran-chan, do your best in training tomorrow, okay?
+32:2aff	Well then, good night, Ran-chan.
+32:2b2b	Yeah, good night...
+32:2b4d	H-hey!|Don't crawl into my futon!
+32:2b80	Your room's next door, Ucchan!
+32:2bb8	Aw, don't be shy. We're engaged, after all.
+32:2bf8	Engaged...?
+32:2c10	Pop cooked that up on his own 'cause he wanted your dowry!
+32:2c56	I'm so happy I get to travel with you, Ran-chan.
+32:2c8a	Hey!|All I got room for in my head right now is gettin' strong again!
+32:2cdb	If you get that, then go next door|and go to sleep!!
+32:2d14	You're so cold, Ran-chan.
+32:2d38	C'mon, c'mon, out you go.
+32:2d62	Ukyo went to the room next door.
+32:2d8c	Phew. If it starts like this, what's comin' next?
+32:2dcc	The next morning...
+32:2e1c	Should you really be wasting time on this?
+32:2e9d	Reverend priest, we have not come here to worship.
+32:2ee7	Reverend priest, there is something I would ask you about the Weakness Moxibustion.
+32:2f37	What?! The Weakness Moxibustion?!
+32:2f69	The fact is, this young man has been burned with the Weakness Moxibustion.
+32:2fb9	The Weakness Moxibustion...
+32:2ff7	...was used on him, you say?
+32:3027	We have come for the body chart.
+32:3051	Hey! The body chart's here,|ain't it?!
+32:30ff	The priest is acting a little strange.
+32:3162	This priest is asleep.
+32:3198	Awake at last, are you?
+32:31ca	Now, priest. The body chart?
+32:31ea	You got the body chart for that evil moxa here, right?
+32:3222	I... I am sorry to say...
+32:325c	The body chart is no longer here...
+32:32a8	A hundred years ago, a thief broke into this temple...
+32:32e8	...and made off with it. It was never seen again...
+32:333c	N-no way... Who'd do that?
+32:3374	But do not lose heart.
+32:33ae	Behold!!
+32:33c5	The priest held out a piece of paper.
+32:33ff	This is your clue to finding the body chart!!
+32:342d	This is?!
+32:343e	Ranma got the paper.
+32:34a2	Look at that paper, quickly.
+32:34e2	Now, about the body chart...
+32:351b	Well now, reverend priest.|What is the meaning of this?
+32:355a	Hmm, well, you see... one asks the Buddha, and then......
+32:35a4	Oh?
+32:35c4	Look at it, quickly.
+32:35f8	So my bad feeling was right...
+32:362a	What a pity.
+32:3656	It can't be helped. There is no other way.
+32:36a9	Huh?|You're goin' home, old ghoul?
+32:36d4	Yes, I am worried about the restaurant. I will come and see how you are doing before long.
+32:3740	Well then, Son-in-law. Farewell for a little while.
+32:376c	Come back soon, okay?
+32:3788	Do not worry.|Farewell.
+32:37b0	Cologne went home.
+32:3803	Now, where did I put it?
+32:3827	Hey, don't tell me you forgot!
+32:3859	No, no, it's on the tip of my tongue...
+32:388f	C'mon, please! Try and remember!
+32:38c7	Hmm, in that case, we can only ask the Buddha.
+32:3901	Wh-what's that supposed to mean?

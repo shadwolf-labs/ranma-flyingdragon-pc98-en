@@ -1,0 +1,29 @@
+26:d35	This is the front of the Cat Cafe.
+26:d56	In front of the Cat Cafe.
+26:f5a	The Cat Cafe. Shampoo's family runs the place.
+26:f9a	Come to think of it, I wonder if Shampoo's old ghoul is in.
+26:fe2	Hmm, now who can I train with...?
+26:10b0	Same old view as always.
+26:10d4	No sign of that old man here.
+26:1110	Maybe I'll drop in for a bit.
+26:1178	Let's see, what've they got to eat?
+26:11a3	How can you be so laid-back?
+26:11da	House special gyoza and jumbo shumai, huh?
+26:1214	This is no time for that, is it?
+26:1251	"Natto Ramen from Hell"?
+26:1271	Ha ha ha! What the heck is that?
+26:1298	Ranma! Are you even trying?
+26:12c6	I ain't got time to look at this stuff.
+26:12fa	As long as you know it.
+26:133d	There's a poster on the wall next door.
+26:1374	"Even in the smallest quake, put out your fires!" Huh.
+26:13b0	What are you gawking at?
+26:14d5	This is Shampoo's restaurant.
+26:1509	I know! Maybe Shampoo's great-grandmother will help us.
+26:1551	Yeah, let's stick our heads in.
+26:161c	Ranma, can you beat Happosai with your new move?
+26:1651	No problem... I think.
+26:1683	Nobody else is going to turn up and get in our way, right?
+26:1737	Shall we ask around at the Cat Cafe?
+26:17b1	I wonder if this place makes any money.
+26:17e8	Where there's food, there's gossip. We might find something out.

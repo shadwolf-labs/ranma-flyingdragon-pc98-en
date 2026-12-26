@@ -1,0 +1,448 @@
+# title menu, slots
+00:e9	Start a new game
+00:ff	Continue
+00:115	Meet the characters
+04:aed	Slot 1
+04:af3	Slot 2
+04:af9	Slot 3
+04:82f	Character error
+# chapters, disks
+02:991	^Morning at the Tendo House
+02:9b2	^Down with Happosai!
+02:9d3	^To the Mountain Temple
+02:9f4	^Behold! The Hiryu Shoten Ha
+02:ca1	Disk 1
+02:cad	Disk 2
+02:cb9	Disk 3
+02:cc5	Disk 4
+02:cd1	Disk 5
+02:cdd	Disk 6
+02:ce9	Disk 7
+02:cf5	Disk 8
+# things
+05:bf4	Bra
+05:bfe	Panties
+05:c08	Newspaper
+05:c12	Shumai
+05:c1c	Photo (proof)
+21:c8f	Pill
+21:c9b	Head scarf
+21:ca7	Photo of Ranma
+21:cb3	Photo of Akane
+21:cbf	Racy photo
+31:bba	Document
+31:bd2	Branch
+31:bea	Item 4
+31:bf6	Item 5
+41:bba	Firecrackers
+41:bc6	Marker pen
+41:bd2	Bucket
+41:bde	Okonomiyaki
+41:c02	Okonomiyaki??
+41:c0e	????
+41:c1a	Last resort
+# fight menu
+05:cbd	Win!
+05:cc7	Lose
+05:17f8	Punch
+05:1802	Kick
+05:180c	Leg Sweep
+05:1816	Chestnut Fist
+05:1820	Dodge Aside
+05:182a	Lean Back
+05:1834	Duck
+05:183e	Footwork
+05:1848	Punch
+4D:29d6	Hiryu Shoten Ha
+# places
+10:11	Ranma's Room
+10:1d	Living Room
+10:29	Garden
+10:35	Kitchen
+10:41	Changing Room
+10:4d	Bathroom
+10:59	Front Hall
+10:65	Dojo
+10:71	Akane's Room
+10:7d	Happosai's Room
+20:11	Residential St.
+20:1d	Empty Lot
+20:29	Shopping Street
+20:35	Ono Clinic
+20:41	Go inside
+20:4d	Cat Cafe
+20:65	Ucchan's
+20:7d	Sarada-yu Baths
+20:89	Men's Bath
+20:95	Women's Bath
+20:a2	Error!! 0
+20:ae	Error!! 1
+20:ba	Error!! 2
+20:c6	Go outside
+20:d2	Error!! 4
+20:ea	Error!! 6
+20:102	Error!! 8
+20:11a	Bug!!! A
+20:126	Error!! B
+30:11	Temple Front
+30:1d	Temple Hall
+30:29	Mountain Path
+30:35	Shortcut
+30:59	Mugwort Valley
+30:65	Hot Spring
+30:71	Woods
+30:7d	Riverbank
+30:89	Go on
+30:c6	Mountain Forest
+40:65	Tendo House
+40:a1	School Field
+40:ba	Error 1
+40:c6	Error 2
+40:de	Error 4
+40:f6	Error 6
+40:102	Error 7
+40:10e	Error 8
+40:11a	Error 9
+40:126	Go inside
+40:132	Error 11
+40:13e	Error 12
+# choices
+11:f73	Play dumb
+11:f7b	Get mad
+11:f83	Apologize
+12:1183	Eat it
+12:118b	Don't eat
+13:cf8	Take it away
+13:d02	Leave it
+13:1176	Cupboard
+13:117c	TV
+13:1183	Turn it on
+13:118b	Leave it
+14:d77	Sleep on
+14:d7f	Get up
+14:14c2	Backpack
+14:14ca	Dresser
+14:14d3	Open it
+14:14db	Don't open
+14:14e4	Take it
+14:14ec	Leave it
+15:1833	Go
+15:183b	Don't go
+16:ef1	Lawn
+16:ef9	Pond
+16:1a09	Pond
+17:122f	Fridge
+17:1235	Kettle
+18:d77	Make excuses
+18:d81	Apologize
+18:14f5	Washer
+18:14fd	Basket
+18:1505	Bath door
+19:13b7	Bathtub
+19:13bf	Mirror
+19:13cf	Shower
+19:1667	Turn tap off
+19:1671	Leave it on
+1A:11aa	It bothers me
+1A:11b4	It doesn't
+1A:1a37	Phone
+1A:1a3d	???
+1A:1cb3	Pick it up
+1A:1e98	Knock
+1A:1ea2	Don't knock
+1B:13e9	Altar
+1B:13f1	Small frame
+1B:13f9	Large frame
+1B:1402	Do it
+1B:1408	Don't
+1C:106d	Desk
+1C:1073	Bed
+1D:105d	Sewing box
+1D:106d	Iron
+21:18fe	Garbage Can
+21:190c	Notice Board
+22:e22	=   Oil Drum          Boards    
+22:1367	Oil Drum
+22:1373	Boards
+23:2392	Buy it
+23:239e	Don't buy it
+23:23ab	Take it along
+23:23b7	Say no
+24:109f	^Sign
+25:1575	Body Chart
+25:1583	Bookshelf
+25:1591	Doctor's Desk
+26:1076	Shop Window
+26:1084	Poster
+28:13a9	It's an X68020!
+29:dfa	Okonomiyaki
+29:e04	Cold water
+29:e0e	Hot water
+29:1a0b	Menu
+29:1a19	Counter
+2A:1912	Entrance
+2A:191e	MSX
+2B:1332	Burst in
+2B:133c	Wait and see
+2C:1e72	Tub
+2C:1e7a	Stool
+2C:1e82	Soap
+2E:16bb	Accept it
+2E:16c7	Don't take it
+2E:1c75	Shampoo
+2E:1c7f	Akane
+2E:1c89	Cologne
+2E:26ae	Let her look
+2E:26b8	No thanks
+2E:38a6	Fight
+2E:38b0	Run away
+2F:14ad	Arcade
+2F:14bb	Supermarket
+32:144b	Floor
+32:1455	Buddha
+32:145f	Priest
+35:17a1	Treat him
+35:17a9	Don't
+37:19fb	Learn it
+37:1a05	Forget it
+38:13d4	Get in
+38:13de	Don't get in
+39:183c	Trees
+39:1844	Ground
+3A:1c0b	In the river
+3A:1c13	Rocks
+3B:2294	Yes
+3B:229a	No
+3B:22a1	Spiral Step
+3D:1268	Moxa Rock
+3D:1270	MSX
+48:1285	Sign
+48:128d	MSX
+4A:118b	Fridge
+4A:1193	Kettle
+4A:119b	Top shelf
+4A:11a3	Low shelf
+4B:139e	Futon
+4E:18d4	Turn off the TV
+4E:18e0	Leave it on
+B3:f50	Menu
+B4:22d6	=   Sign           MSX    
+# names in fights
+05:139	=<F3>Ranma:
+05:149	=<F3>Ranma:
+05:15c	=<F3>Akane:
+05:17c	=<F3>Happosai:
+05:18e	=<F3>Frog:
+05:1ae	=<F3>Ryoga:
+05:1be	=<F3>P-chan:
+05:1d3	=<F3>Dr. Tofu:
+05:1f1	=<F3>Genma:
+05:201	=<F3>Panda:
+05:214	=<F3>Soun:
+05:225	=<F3>Kuno:
+05:236	=<F3>Kodachi:
+05:249	=<F3>Kasumi:
+05:25c	=<F3>Nabiki:
+05:27c	=<F3>Shampoo:
+05:292	=<F3>Cat:
+05:2b0	=<F3>Cologne:
+05:2c2	=<F3>Cologne:
+05:2e2	=<F3>Mousse:
+05:2f4	=<F3>Duck:
+05:314	=<F3>Ukyo:
+05:324	=<F3>Ucchan:
+05:33b	=<F3>Gosunkugi:
+05:34e	=<F3>Shirokuro:
+05:363	=<F3>Principal:
+# fight: Ranma
+05:188c	Ranma threw a punch.
+05:18a9	Damn!
+05:18ba	Ranma kicked out.
+05:18d3	Why, you...!
+05:18e2	Ranma tried a leg sweep.
+05:18fb	Oh, no!
+05:190c	Ranma let loose the Chestnut Fist!
+05:1936	Ranma dodged to the side.
+05:1958	Ranma leaned back.
+05:197a	Ranma ducked.
+05:1998	Ranma did his footwork.
+05:19ba	Ranma thrust his fist to the sky!
+05:19e4	Ranma threw a punch.
+05:1a03	Damn!
+05:1a14	Ranma kicked out.
+05:1a2d	Why, you...!
+05:1a3c	Ranma tried a leg sweep.
+05:1a55	Oh, no!
+05:1a66	Ranma let loose the Chestnut Fist!
+# Genma
+05:1aaf	Genma came in swinging.
+05:1ad3	Ranma was hurt!
+05:1af2	Ranma's kick landed.
+05:1b0d	Ranma got punched.
+05:1b26	Genma kicked.
+05:1b48	Ranma's punch landed.
+05:1b63	Ranma was hurt!
+05:1b82	Genma's kick landed.
+05:1ba1	Genma tried a shoulder throw.
+05:1bcd	Ranma was thrown.
+05:1be8	Ranma was thrown.
+05:1c03	Genma staggered.
+# Ryoga
+05:1c5e	Ryoga attacked with a punch.
+05:1c88	The punch hit Ranma.
+05:1ca1	The punch hit Ranma.
+05:1cba	Ryoga staggered.
+05:1cd5	Ryoga kicked.
+05:1cf5	Ranma's punch landed!
+05:1d10	Ranma was hurt.
+05:1d29	Ryoga's kick landed.
+05:1d44	Ryoga tried a leg sweep.
+05:1d68	Ranma staggered.
+05:1d7d	Ryoga staggered.
+05:1d92	They both staggered.
+05:1dab	Ryoga attacked with a punch.
+05:1de0	Ranma's footwork carried him past the punch.
+05:1e05	Ryoga's punch hit Ranma.
+05:1e28	Ryoga attacked with a kick.
+05:1e57	With graceful footwork, Ranma dodged the kick.
+05:1e82	Ryoga's kick hit Ranma.
+05:1ea5	Ryoga attacked with a kick.
+05:1ed8	Ranma's footwork carried him past the kick, to the center of the spiral.
+05:1f15	Ryoga's kick landed.
+05:1f32	Ranma! Prepare to die!!
+05:1f5b	Ryoga punched Ranma.
+05:1f7c	KA-BOOOOOM!!!|With a roar, both of them were blown into the sky.
+# Happosai
+05:2024	Happosai attacked with his pipe.
+05:204b	The pipe knocked Ranma's hand away.
+05:206a	The pipe knocked Ranma's leg away.
+05:2089	Happosai's pipe sent Ranma flying.
+05:20aa	The Chestnut Fist knocked the pipe away.
+05:20d3	Happosai released his battle aura.
+05:20f9	The aura threw Ranma's punch back.
+05:2120	The aura threw Ranma's kick back.
+05:2147	The aura threw Ranma back.
+05:2166	The aura threw the Chestnut Fist back.
+05:218d	Happosai used a Happo Fire Burst.
+05:21ba	The explosion blew Ranma away.
+05:21dd	The explosion blew Ranma away.
+05:2200	The explosion blew Ranma away.
+05:2223	The explosion blew Ranma away.
+05:224a	Happosai is lost in the photo.
+05:2272	Happosai took the punch without a word.
+05:228f	Happosai got kicked.
+05:22a4	The leg sweep knocked Happosai over.
+05:22bf	The Chestnut Fist rained down on Happosai.
+05:22e8	Happosai released his battle aura.
+05:2307	Ranma dodged it with graceful footwork.
+05:232a	The aura threw Ranma back.
+05:234d	Happosai released his battle aura.
+05:236c	The explosion blew Ranma away.
+05:238f	KA-BOOOOM!!!|With a mighty roar, the Hiryu Shoten Ha exploded.
+# Kuno
+05:240d	Kuno thrust with his wooden sword.
+05:2433	The sword hit Ranma's arm.
+05:244e	The sword hit Ranma's leg.
+05:2469	Kuno staggered.
+05:247e	The Chestnut Fist knocked the sword away.
+05:24a5	Kuno swung his sword down.
+05:24cb	The sword brushed Ranma's punch aside.
+05:24ec	Ranma's kick was quick and hit Kuno.
+05:2511	The sword hit Ranma before he could sweep Kuno's legs.
+05:2538	The Chestnut Fist beat the sword back.
+05:255f	Kuno struck again and again.
+05:2589	Ranma was hit by a hail of blows.
+05:25a4	Ranma's kick landed.
+05:25bd	Kuno's hail of blows landed.
+05:25d8	The Chestnut Fist rained down on Kuno.
+05:25ff	Kuno thrust with his wooden sword.
+05:262d	The thrust hit Ranma.
+05:2644	The thrust hit Ranma.
+05:265b	Ranma ducked under the thrust.
+05:267c	Ranma dodged the thrust with graceful footwork.
+05:26a9	Kuno swung his sword down.
+05:26d7	Ranma dodged the sword.
+05:26f0	The tip of the sword grazed Ranma.
+05:270b	The sword hit Ranma's head.
+05:2726	Ranma dodged the sword with graceful footwork.
+05:2753	Kuno struck again and again.
+05:2785	Ranma was hit by a hail of blows.
+05:27a0	Ranma dodged the hail of blows.
+05:27bb	Whack! Whack! The hail of blows rained down on Ranma.
+05:27de	Ranma dodged the hail of blows with graceful footwork.
+# Mousse
+05:2851	Mousse swung his weighted chain.
+05:2877	The weight grazed Ranma's arm.
+05:2892	The weight hit Ranma's leg.
+05:28ad	Mousse lost his balance.
+05:28c8	The Chestnut Fist knocked the weight away.
+05:28ef	Mousse threw his shuriken.
+05:2919	The shuriken ripped Ranma's shirt.
+05:293a	Ranma kicked the shuriken back.
+05:2961	The shuriken ripped Ranma's pants.
+05:2986	The Chestnut Fist swatted the shuriken down.
+05:29b1	Mousse hurled iron claws on a chain.
+05:29e3	Ranma's punch hit Mousse.
+05:2a04	The iron claws scratched Ranma's leg.
+05:2a25	The iron claws scratched Ranma's leg.
+05:2a46	The Chestnut Fist rained down on Mousse.
+05:2a6f	Mousse swung his weighted chain.
+05:2a9d	The weight grazed Ranma's shoulder.
+05:2ab8	The tip of the weight grazed Ranma's head.
+05:2ad7	Ranma ducked under the weight.
+05:2af6	Ranma dodged the weight with graceful footwork.
+05:2b21	Mousse threw his shuriken.
+05:2b53	Ranma let the shuriken fly past.
+05:2b74	The shuriken grazed Ranma.
+05:2b93	The shuriken grazed Ranma's face.
+05:2bb2	Ranma dodged the shuriken with graceful footwork.
+05:2bdf	Mousse threw iron claws on a chain.
+05:2c15	The iron claws scratched Ranma.
+05:2c36	The iron claws did not reach Ranma.
+05:2c57	The iron claws scratched Ranma's face.
+05:2c78	Ranma dodged the iron claws with graceful footwork.
+# Gosunkugi
+05:2cc4	Gosunkugi used his straw doll.
+05:2ce8	So what?!|Ranma's punch landed.
+05:2d12	What's THAT supposed to be?!|Ranma's kick landed.
+05:2d3a	Like that's gonna work!|Gosunkugi fell over.
+05:2d60	The Chestnut Fist sent Gosunkugi flying.
+05:2d89	Gosunkugi swung his mallet wildly.
+05:2daf	Ranma's punch landed.
+05:2dc8	Ranma was careless. The mallet hit him.
+05:2de7	By pure luck, the mallet hit Ranma.
+05:2e06	The Chestnut Fist smacked Gosunkugi away.
+05:2e31	Gosunkugi threw a bomb.
+05:2e58	Kaboom!|Ranma was hurt.
+05:2e80	Kaboom!|Ranma was hurt.
+05:2ea8	Kaboom!|Ranma was hurt.
+05:2ed0	The Chestnut Fist smacked the bomb away.
+# Kodachi (against Ranma as a girl)
+05:2f18	Kodachi twirled her ribbon.
+05:2f42	Ranma's punch landed.
+05:2f5d	The ribbon caught Ranma's leg, and she fell.
+05:2f88	The ribbon swept Ranma's legs away, and she fell.
+05:2fb3	The Chestnut Fist rained down on Kodachi.
+05:2fdc	Kodachi used her Black Rose Blizzard.
+05:3007	Can't see through the petals!||Kodachi punched Ranma.
+05:3038	Can't see a thing!||A random kick hit Kodachi.
+05:306b	Can't see through the petals!||Kodachi punched Ranma.
+05:309c	Can't see through the petals!||The Chestnut Fist missed.
+05:30d1	Kodachi scattered paralysis powder.
+05:30ff	Ugh! Can't move!|Kodachi punched Ranma.
+05:312f	M-my body...|Kodachi punched Ranma.
+05:315d	So dizzy...!|Kodachi punched Ranma.
+05:3185	So numb! Can't move!|Kodachi punched Ranma.
+# Cologne
+05:31dc	Cologne toyed with Ranma, using only her staff.
+05:3207	Her staff flicked the punch away.
+05:3226	Her staff flicked the kick away.
+05:3245	Her staff rapped Ranma's leg.
+05:3260	Cologne swung her staff.
+05:3281	Her staff blocked the punch.
+05:32a0	Her staff blocked the kick.
+05:32bf	Her staff blocked the leg.
+05:32e0	Cologne fought back with her staff.
+05:3303	The punch hit the staff squarely.
+05:331c	The kick hit the staff squarely.
+05:3335	The leg sweep brushed the staff aside.

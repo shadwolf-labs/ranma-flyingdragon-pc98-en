@@ -1,0 +1,117 @@
+15:d2b	This is the living room.
+15:d48	The living room.
+15:da4	Akane's dad is here.
+15:dc6	Hello, Ranma. Good morning.
+15:de9	Oh, good morning.
+15:e0d	Well, off to practice?
+15:e30	Yeah, that's right.
+15:e4e	You're the heir to the Tendo Dojo, Ranma, so do give it your very best.
+15:ea0	Uh, sure.
+15:eda	Hm?|Have you had your bath already?
+15:f0d	The bath wasn't hot yet.
+15:f37	What? It wasn't hot yet?
+15:f62	Ah ha ha ha haaa...
+15:f86	Well then, Ranma, while it's heating up, would you fetch me the newspaper?
+15:ff9	Uh, well...
+15:1010	Whaaat?! Are you telling me you won't get it for me?!
+15:1052	O-okay, okay, I'll go.
+15:1074	Sure, no problem.
+15:108b	Thank you, I'm counting on you.
+15:116c	I see a cupboard and a TV.
+15:119e	Pop and Mr. Tendo are sippin' tea like they ain't got a care in the world.
+15:12a4	I'm starvin'. Wonder if there's anything in here.
+15:12e3	Ranma opened the cupboard.
+15:1304	Tch, there's nothin'.
+15:132c	It's almost breakfast time.|I'll leave it.
+15:136c	Hmm, nope. Nothin' in there.
+15:13a0	It's an ordinary TV.
+15:13cc	Wonder if there's anything good on.
+15:1412	Ranma switched on the TV.
+15:144e	<F3>TV:<F2>|"And now, this morning's missing persons corner."<F4>|<F3>TV:<F2>|"Our guest is Miss Shirokuro Hibiki, a four-year-old female, who is searching for her missing master."
+15:14f4	What the...? That's Ryoga's dog!<F4>||<F3>TV:<F2>|"She says she's had puppies, and would dearly love to show them to her master."
+15:159f	This is no time to be watchin' TV.
+15:15d3	I ain't got time to watch TV...
+15:16a6	I can't pull that out in a place like this!
+15:16e6	Not here...
+15:171b	Here you go, Mr. Tendo.
+15:1731	Ranma handed Soun the newspaper.
+15:175b	Ah, the newspaper! Thank you.
+15:18ff	It's almost time for breakfast.|Go and get your practice done.
+15:194c	You'll get scolded if you don't hurry.
+15:1984	Go and get your practice done.
+15:19c2	Is morning practice over?
+15:19f2	Yeah, more or less...
+15:1a12	Yeah.
+15:1a32	There's still some time before breakfast.
+15:1a72	The bath should be hot soon. Why don't you go wash off that sweat?
+15:1b0c	Come to think of it, Akane should be back from her jog any minute now.
+15:1b64	Ranma, hurry and get me the newspaper.
+15:1bc0	Ranma, did you get the newspaper for me?
+15:1c0d	I wonder if Akane is home yet.
+15:1d42	Ranma, shouldn't the bath be hot by now?
+15:1d8d	Is it REALLY hot this time?
+15:1db5	Ranma, are you saying you can't trust my word?
+15:1df7	N-no, I didn't mean it like that...
+15:1e39	Ranma, hurry and take a bath. Wash off that sweat.
+15:1e98	Yo, Ryoga. So this is where you were.
+15:1ec3	Bwee.
+15:1ee3	What are you doin' here?
+15:1eff	Ranma poked P-chan.
+15:1f29	Bwee-hee!
+15:1f39	P-chan chomped away at Ranma's arm.
+15:1f73	What was that for?!
+15:1f85	Ranma bopped P-chan again and again.
+15:1fb7	Bweeeee!
+15:1fde	P-chan glared at Ranma and ran away.
+15:2012	What's eatin' him?
+15:208f	So you finally came to, Pop!
+15:20b6	[Don't get cocky, Ranma!|Train harder and become the greatest martial artist in the world!]
+15:2105	Shut up!|Mind your own business!
+15:2131	[Ranma, you need to train harder.]
+15:215e	I was just havin' a bad day, that's all!
+15:2196	[Isn't breakfast ready yet?]
+15:21ce	[What, it's only hot NOW?!]
+15:2206	[I had to make do with cold water.]
+15:2242	[Hurry up and take your bath, Ranma.]
+15:228f	Pfft!
+15:22a1	Ranma...|Wh-what are you doing in that state?
+15:22e4	Uh, y'know... stuff.
+15:23d1	Ranma has left a trail of water on the floor.
+15:2536	There'd be big trouble if I pulled that out now.
+15:2576	Not now...
+15:25a7	H-here, Mr. Tendo...
+15:25c5	Ranma handed Soun the dripping wet newspaper.
+15:25f7	I-I can't read this.
+15:26e0	Ranma...
+15:270c	First of all, go and take a bath.
+15:274e	Breakfast is almost ready.
+15:2786	Oh, Ranma. Breakfast is on the table.
+15:27c6	Come and join us when you're done.
+15:27f8	I wonder where the Master went.
+15:28df	[Oho! So you took a cold dip too, Ranma!]
+15:2920	[How nice of you to keep me company, Ranma.]
+15:295b	[Isn't breakfast ready yet?]
+15:29c7	[Hurry up, or we'll eat it all without you.]
+15:2a00	The panda is about to put Ranma's share in his mouth.
+15:2a39	Hey! Keep your paws off my food!
+15:2a6b	[Is that any way to talk to your father?!]
+15:2af9	Don't wander around like that. You're a nuisance.
+15:2b2c	S-sorry...
+15:2b5e	You're getting the whole house soaking wet!
+15:2ba0	By the way, Akane was mad. Did something happen?
+15:2bdb	N-not really...
+15:2bf7	Sounds fishy to me.
+15:2c27	Ranma, did something happen between you and Akane?
+15:2c52	N-no, not really...
+15:2c82	Come on, what's really going on?
+15:2ca3	I told you, it's nothin'!
+15:2cc3	Very fishy.
+15:2d23	Looks like everybody's here already.
+15:2de0	Breakfast is about to begin once more.
+15:2e0c	Let's eat!
+15:2e2d	KA-BOOOOOM!!
+15:2e72	Suddenly, Shampoo appeared.
+15:2eaa	Nihao, Ranma.
+15:2f7d	Oh, come on! Will any guy do for you?!
+15:2fa6	Well! How rude!!
+15:2fd1	Akane whacked Ranma over the head with the gong.||CRACK!||The gong broke in two.

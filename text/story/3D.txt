@@ -1,0 +1,52 @@
+3D:eb0	Nobody here looks like a decent training partner.
+3D:ef4	The Moxa Rock is givin' off smoke.
+3D:f2e	There's nothin' left here I can use for training.
+3D:f70	I gotta get over to Kuno.
+3D:fae	Kuno ain't this way.
+3D:fea	Nobody's here.
+3D:1012	Smoke's risin' from the Moxa Rock.
+3D:103c	It really does smell like moxa.
+3D:1070	The old ghoul's over by the Moxa Rock.
+3D:10ac	Doesn't look like there's anything left to use for training.
+3D:10f2	There's smoke comin' out of the Moxa Rock.
+3D:1137	I can't hold on to a rock this hot!
+3D:1173	Forget it. I'll look for somethin' else.
+3D:11ab	Well, I gotta get over to Kuno.
+3D:129f	If I hit Kuno with this, it'd burn him and he'd get real mad.
+3D:12e9	Ranma grabbed a medium-sized Moxa Rock with both hands.
+3D:131f	Yeow! Hot, hot, hot!!
+3D:1336	Ranma dropped the Moxa Rock.
+3D:136a	Looks pretty hot...
+3D:138d	I'd just burn myself. Better leave it alone.
+3D:1577	I could never hit my sweet little Ranma.
+3D:15bd	Come, there were other training partners, weren't there?
+3D:15fd	I'm sure they'd be glad to help you, Ranma.
+3D:1639	No way!!
+3D:1673	The path of training is harsh and steep.
+3D:16a8	Now go, Ranma!!
+3D:1703	What a fix.
+3D:1729	Yeah, they might be a little bit of use.
+3D:175b	Those guys...?
+3D:179b	Well, beggars can't be choosers...
+3D:17bb	Go get 'em, Ran-chan!
+3D:17e2	Don't just dump this on me...
+3D:188b	The last stage is to train against someone who fights you in earnest.
+3D:18d5	Now, would those two really fight in earnest?
+3D:192f	We're getting nowhere like this.
+3D:1959	Son-in-law, go and train with them.
+3D:1995	Off you go, Son-in-law.
+3D:19cd	What a pity, Son-in-law.
+3D:19f1	I ain't givin' up yet!
+3D:1a1f	Cologne is gathering chips of the Moxa Rock.
+3D:1a51	The moxa from this rock works wonders.|Would you like some too, Son-in-law?
+3D:1a94	Huh? You mean...|this stuff can cure me after all?
+3D:1ad5	No. I'm asking if you'd like some as a souvenir.
+3D:1b0c	Oh, for cryin' out loud...
+3D:1b34	There may still be some other way. Try to find it.
+3D:1be6	What should we do?
+3D:1c10	I know!|Why don't you go after those two from before?
+3D:1c4d	Those guys...?
+3D:1c98	They're probably still nearby.
+3D:1cc6	They're kinda short on punch, if you ask me...
+3D:1cf4	Don't be so picky!
+3D:1d26	You haven't got much choice, have you?

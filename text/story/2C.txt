@@ -1,0 +1,119 @@
+2C:d26	What would Ryoga be doing in the women's bath?!
+2C:d52	Now that you mention it, yeah.
+2C:d6d	Akane held Ranma back.
+2C:dd7	What business do you have in the women's bath?!
+2C:e05	G-good point.
+2C:e84	Ranma! Cut it out already!
+2C:eae	Ha ha. Just kiddin'.
+2C:ec5	Akane dragged Ranma back out.
+2C:f57	I won't do it again.
+2C:f6c	Akane dragged Ranma back out.
+2C:fb2	That is ENOUGH!
+2C:fcc	Akane punched Ranma.
+2C:ff2	Gwah!
+2C:1000	Akane hauled Ranma out of there.
+2C:1052	Ranma tried to go into the women's bath.
+2C:1079	Ranma!
+2C:108b	Ha ha ha...
+2C:10a3	Boys can't go into the women's bath!
+2C:110d	Ranma tried to go into the women's bath.
+2C:1139	I'm a girl right now, so I'll just stroll on into the women's bath.
+2C:1166	Hold it right there, Ranma!
+2C:118f	Ah ha!
+2C:11a3	Just where do you think you're going?! Are you planning to peep at the women?!
+2C:11f5	Ha ha ha. Sorry.
+2C:1209	Akane dragged Ranma back out.
+2C:1262	Welcome.|Hey, no men on this side! Out, out!
+2C:12b0	Whoops, 'scuse me.
+2C:12fd	Welcome.
+2C:1318	Oh-ho-ho-ho!|Pardon little ol' me!
+2C:1351	Enjoy your bath.
+2C:136f	Why, thank you! Tee-hee!
+2C:13b3	Heh heh, I'm in. Smooth as silk.
+2C:13df	I ain't goin' in here to peep, no way, no how...
+2C:141b	My heart's kinda poundin'.
+2C:144e	Ranma infiltrated the women's bath.
+2C:14b5	This is the women's bath.
+2C:14d0	The women's bath.
+2C:150b	Whoa! It's fulla women!
+2C:152f	W-well, duh, of course it is... C-calm down...
+2C:162f	I gotta catch Happosai, and fast!
+2C:165b	Man, this is kinda embarrassing after all. Maybe I oughta step out for a bit...?
+2C:16a9	No. I gotta find the old freak. I'll just hafta bear it.
+2C:16f4	Guess I'll sit around here.
+2C:1722	Ranma sat down in front of the mirror.
+2C:1758	...I'm a girl right now, okay? A girl.
+2C:177f	Voices drifted over from the next seats.
+2C:17a0	<F3>Woman A:<F2>
+2C:17b3	Hey, did you hear? There's been a peeper around here lately.
+2C:17e5	Gulp!
+2C:17f6	<F3>Woman B:<F2>
+2C:1809	I know!|And they say he's some weird old man.
+2C:183d	<F3>Woman C:<F2>
+2C:1850	Ugh, how shameless can you get...
+2C:187c	Phew, I thought they meant me.|...Wait, a weird old man?
+2C:18d4	Ain't the old freak gonna show?
+2C:1907	How come there's only young women in here?
+2C:1956	Man, I dunno where to put my eyes.
+2C:198f	If I keep starin', they're gonna take me for a pervert.
+2C:19e8	Guess I'll take one more look.
+2C:1a2e	WAAAAAAAAAAAAAAAGH!!
+2C:1a77	Y-you old freak!
+2C:1aa2	Eeeeeeeek!
+2C:1aba	Pervert!!
+2C:1ad8	Oooh, if it isn't Ranma!
+2C:1b03	Hey, you old freak! You got some nerve, waltzin' right into a bathhouse!
+2C:1b64	All the women have run for cover.
+2C:1bb6	There's Happosai, the old freak!
+2C:1bdc	If I keep starin' all over the place, they're gonna think I'm weird.
+2C:1eae	You're one to talk! What are YOU doing in a place like this?
+2C:1ee5	What am I doin'? Well, uh...
+2C:1f03	This ain't the time to think it over!
+2C:1f30	I came here after you, to catch you!
+2C:1f6d	Wh-what did you say...?
+2C:1f9e	Get ready, 'cause I'm gonna beat the tar outta you!
+2C:1fd3	Oh, don't pick on a poor, frail old man!
+2C:2029	Happosai leaped at Ranma's chest.
+2C:2058	Gwaaaaaaaaaaagh!
+2C:2097	WAAAAAAAAAAAAAAAAAAAAAAAAGH!!
+2C:20e3	Ho ho ho!
+2C:2109	Wh-why, you...|You filthy old freak!
+2C:2155	Ranma took a swing at Happosai.
+2C:2184	Whoopsie!
+2C:21a7	Happosai dodged Ranma's fist and ran.
+2C:21da	Get back here!
+2C:21f4	Catch me if you can!
+2C:2223	I-isn't there somethin' I can throw?!
+2C:2270	Take this!
+2C:227e	Ranma threw a bucket at Happosai.
+2C:22ab	Hup!
+2C:22b7	Happosai dodged the bucket.
+2C:22e7	Nyah, nyah, lousy shot!
+2C:2309	Damn it!!|What else is there?!
+2C:2354	Hyaah!
+2C:2364	Ranma hurled a bath stool.
+2C:238f	Heh heh! Bleeeh!
+2C:23a9	Happosai dodged again.
+2C:23d7	D-damn iiiit!!!|What else is there?!
+2C:2428	Hah!
+2C:2436	Ranma hurled a bar of soap.
+2C:245e	Bonk!
+2C:2478	Yes! Got him!
+2C:2496	Oh... oh no!
+2C:24d9	Eeeek!|I've got him!
+2C:2510	The nerve of him!
+2C:2542	You pervert! You creep!!
+2C:2561	Wham!
+2C:2570	Crack!
+2C:257f	Smack!
+2C:258e	Thud!
+2C:25a2	Wa-ha-ha! Harder!|Harder, I say!
+2C:25e1	Ah!!!
+2C:2605	Huh?!!
+2C:2629	Oh, my!!!
+2C:263a	The women had beaten up Ranma instead of Happosai.
+2C:2690	Y-you...|You old... freak...
+2C:26bd	Wa-ha-ha-ha!
+2C:26db	Ohhh...
+2C:26e9	Thump!
+2C:26fa	Ranma passed out.

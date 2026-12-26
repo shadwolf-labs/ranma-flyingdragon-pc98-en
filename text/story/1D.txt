@@ -1,0 +1,78 @@
+1D:d2b	This is Happosai's room.
+1D:d4e	Happosai's room.
+1D:eb2	Nobody here.
+1D:edc	Hmm. Anything suspicious around here...?
+1D:109b	The old freak's sewing box.|Nothin' strange about it, I guess?
+1D:10ef	Huh? The drawer's locked.
+1D:112b	What's he hidin' in there?
+1D:1169	An iron, in the old freak's room?|Was that always here?
+1D:11c9	The old freak's sewing box.|Nothin' strange about it.
+1D:120f	But what's the old freak need a sewing box for?
+1D:126e	The top drawer is locked.
+1D:129e	Huh?! Somethin's stickin' outta the bottom drawer.
+1D:12ea	Guess it ain't right to go pokin' around in other people's drawers.
+1D:133d	Out of the bottom drawer came a frog costume.
+1D:1373	Hey, this is...!
+1D:138d	It's that frog from before!
+1D:13b0	Happosai, you old freak!|You've been makin' a fool outta me!
+1D:13f9	Ranma slammed the frog costume onto the floor.
+1D:144e	Doesn't look like there's anything else.
+1D:1529	Ranma took out the bra.|............But nothing happens.
+1D:15aa	Ranma took out the panties.|............But nothing happens.
+1D:161c	Ranma took out the newspaper.|............But nothing happens.
+1D:1775	Aha! There you are, you old freak!
+1D:1871	I ain't leavin' till I've taught the old freak a lesson!
+1D:18ba	The old freak ain't back yet...
+1D:18f5	Happosai is glaring at Ranma.
+1D:1973	There's the old freak.|First, I'll make him talk.
+1D:1a27	Then what's this sewing box for?
+1D:1a52	It's for sewing.
+1D:1a76	W-well, yeah, I guess so.
+1D:1ab0	Then what's this iron for?!
+1D:1add	It's for getting the wrinkles out of clothes.
+1D:1b01	C-can't argue with that.
+1D:1b39	Let's see... This dresser looks fishy!
+1D:1b64	What are you doing to my collection?!
+1D:1ba1	Happosai flipped Ranma through the air with his pipe.
+1D:1c79	Don't need that anymore!
+1D:1d0e	Then how about this bra?
+1D:1d39	Ho ho! So you've got quite a taste for it yourself, Ranma!
+1D:1d6f	That ain't it!!
+1D:1d95	Ooh, that's a nice one you've got there!
+1D:1e41	Then how about these panties?
+1D:1e6c	Not bad, Ranma, not bad at all!
+1D:1e8a	Th-that ain't it!!
+1D:1f4c	This stuff's got nothin' to do with it now!
+1D:1feb	First, I'll make him talk.
+1D:200d	It's no use playin' innocent! Take a look at this!
+1D:2055	It's a photo of the underwear thief in the act.
+1D:2079	How about that?!|There's your proof!
+1D:20a3	Oh, that came out nicely.
+1D:20c6	Don't act like it's got nothin' to do with you...!
+1D:20f5	Ranma lunged at Happosai.
+1D:21fd	Hey, old freak.
+1D:2216	What is it, Ranma?
+1D:2234	I hear you've been runnin' wild all over the neighborhood.
+1D:2263	Whatever do you mean?
+1D:227f	You're gonna give back everything you got hidden in this room.
+1D:22b8	I don't follow you.
+1D:22e0	I'm talkin' about the stolen underwear!
+1D:2303	I haven't the foggiest idea.
+1D:232f	Still playin' dumb, huh?!
+1D:234e	Would you bully a frail old man for no reason?
+1D:241f	Damn it! Just give up quietly!
+1D:244a	I'll never let you take away my sweet pleasures!
+1D:2486	Why, you old freak! Get ready!
+1D:24af	You want a fight?!
+1D:24e2	Damn you, you rotten old freak!
+1D:250c	Serves you right, Ranma! You'll never get my pretties!|Wa-ha-ha-ha-ha!
+1D:2561	Happosai sailed off through the air and got away.
+1D:25b8	Happosai is gone.
+1D:25e0	Damn it...
+1D:2620	Suddenly Ranma noticed that Akane and Genma were in the room.
+1D:2654	Go after him, Ranma!
+1D:2678	After him, Ranma, quickly!
+1D:2693	Look who's givin' orders!
+1D:26af	That old man ran off into town!
+1D:26d9	Damn it!|I'll get you for this, you old freak!
+1D:272c	Ranma set off into town after the underwear thief, Happosai.

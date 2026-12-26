@@ -1,0 +1,123 @@
+BA:ef1	Shirokuro sniffed all around.
+BA:fc8	I finally got you cornered!
+BA:1031	Ranma, pull yourself together!
+BA:1050	Huh?
+BA:1062	Hurry, get up and beat that old man!
+BA:1091	Y-yeah.
+BA:10a7	Good luck.
+BA:10c1	That old freak! This time I'm gonna cream him!!
+BA:10ef	Ranma went back to the men's bath.
+BA:1242	This time I'm gonna catch you, you old freak!
+BA:12c1	First I'll go tell Akane and Ucchan.
+BA:1306	What'd he do to you?
+BA:133b	Hey, don't walk off in the middle of a conversation!
+BA:13d6	The old freak's in the women's bath.
+BA:1483	The old freak ran into the women's bath!
+BA:14ae	We're in front of the Sarada-yu bathhouse.
+BA:163c	Could Ryoga be taking a bath?
+BA:165f	Nah, I'm pretty sure he's got a bath at his house.
+BA:169e	Then where could Ryoga be?
+BA:16e2	You can't go into a bathhouse with a puppy.
+BA:1721	Let's look somewhere else.
+BA:174f	Say, Akane.
+BA:1768	What?
+BA:177c	Don't you think we oughta check inside the Sarada-yu, just in case?
+BA:17e4	You think there's a puppy in the women's bath?
+BA:180c	Hey, you never know, right?
+BA:1837	Hmm, what do you think, Ukyo?
+BA:1874	Then we'll go take a quick look.
+BA:18eb	A little while later...
+BA:1925	It wasn't in the women's bath.
+BA:1994	What should we do, Ukyo?
+BA:1b26	That old man got into the women's bath!
+BA:1b53	What do we do, Ranma?
+BA:1b7b	You and Ucchan chase the old freak out into the men's bath!
+BA:1bbd	All right.|Ukyo, let's go drive that old man out.
+BA:1c0c	Right, let's go!
+BA:1c26	Ranma, we'll drive him out of the women's bath, so you wait in the men's bath.
+BA:1c74	Yeah, I'm countin' on you!
+BA:1cb5	Okay, I'll wait for the old freak in the men's bath.
+BA:1d27	Ranma, did you get the stolen underwear back all right?
+BA:1d55	Yeah, no sweat.
+BA:1d9e	Ranma, are you all right?
+BA:1dbd	Damn it! My back's stingin' like crazy.
+BA:1e1d	We gotta find Ryoga soon, or I'll feel awful for Shirokuro.
+BA:1e65	Doesn't look like anybody's around here.
+BA:1e9c	Let's look someplace else. Right, Ran-chan?
+BA:1ed0	Yeah, good idea.
+BA:1ef5	Why not? Let's go have a look, Akane.
+BA:1f4d	Nothin' in the women's bath.
+BA:1f7f	Yeah, you're right.
+BA:2173	Still, what an awful old geezer!
+BA:21b0	He's got some nerve, struttin' right into the women's bath!
+BA:21f3	What do we do, Ran-chan?
+BA:2262	Ran-chan, what happened to old Happosai?
+BA:229a	Heh, I pounded him to a pulp.
+BA:22f2	Ran-chan, are you okay?
+BA:2311	Ow, ow, ow!|No, I ain't okay!
+BA:2394	Arf, awooo...
+BA:253e	Hold iiit!
+BA:258b	Yo, you old freak. Still alive, huh?
+BA:25b7	You robbed me of my sweet, sweet pleasure... For that crime you deserve to die ten thousand deaths!
+BA:25fb	Oh, so you still wanna fight?
+BA:2623	I'm going to burn a good lesson into you... with moxa!!
+BA:265b	Moxa?
+BA:266c	Plop!
+BA:2694	A burning cone of moxa landed on Ranma's back.
+BA:26c3	Yeow-ow-ow-ow-ow!!
+BA:26e3	What're you doin', you damn old freak?!
+BA:2718	Ranma kicked Happosai away.
+BA:274e	Ranma tried to move on, but somebody got in the way.
+BA:2791	Mousse appeared.
+BA:27b0	Yo, Mousse.
+BA:27ca	Ranma Saotome!|I hear you've become a weakling.
+BA:27fc	What'd you say?!
+BA:280f	Then Kuno appeared.
+BA:2831	Huh? Kuno?
+BA:284f	I have heard that Ranma Saotome hath grown weak!
+BA:287e	Huh? What're you talkin' about?
+BA:2897	Next, Gosunkugi appeared.
+BA:28ba	Saotome, is it true you've gotten weak...?
+BA:28f1	Even Gosunkugi...
+BA:290d	What's with you guys, yappin' about me gettin' weak?
+BA:2953	These mysterious flyers were scattered all over town.
+BA:2998	Mousse held out a slip of paper.
+BA:29c3	What the...!
+BA:29d7	And that is why... you die!
+BA:2a0d	Have at thee!
+BA:2a2a	Kuno struck Ranma.
+BA:2a4e	Why, you...!
+BA:2a63	Ranma kicked Kuno back.
+BA:2a84	Pat!
+BA:2a98	What manner of kick was that? I felt it not at all.
+BA:2ac9	Huh? What's goin' on?
+BA:2ae7	Take this!
+BA:2af7	Next, Mousse kicked him.
+BA:2b1d	Dwah!
+BA:2b31	Th-then I'll do it, too.
+BA:2b54	Next, Gosunkugi hit him on the head.
+BA:2b7f	D-damn it! What's wrong with me? I got no strength...
+BA:2bc3	Prepare to diiie!
+BA:2be1	Prepare thyself!
+BA:2bff	P-prepare yourself...!
+BA:2c2a	All three attacked Ranma at once.
+BA:2c5d	Ngh...
+BA:2c70	Wham! Wham! Wham!
+BA:2ca3	Wheeeee...
+BA:2ced	Tch! Every last one of you...
+BA:2d1c	R-Ryoga...?
+BA:2d37	Ryoga had beaten back Ranma's attackers.
+BA:2d74	Didn't you come to beat me up, too?
+BA:2da9	Don't insult me.
+BA:2dc9	There's nothing I hate more than people who pick on the weak.
+BA:2e26	The w-weak...?
+BA:2e4a	Who're you callin' weak?!
+BA:2e60	Ranma threw a punch at Ryoga.
+BA:2ea9	Ryoga...?
+BA:2ec7	Ranma, your punches used to be like lightning... and now they're so feeble...
+BA:2f17	C-cut it out, Ryoga. I'm the one who oughta be cryin' here...
+BA:2f59	Get out of here, Ranma, now...
+BA:2f7d	Seeing you this weak...
+BA:2faa	I can't stand iiit!!
+BA:2fd5	Ryoga's punch sent Ranma flying.
+BA:300c	Ranma passed out.

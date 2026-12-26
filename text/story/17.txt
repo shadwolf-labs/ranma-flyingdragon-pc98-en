@@ -1,0 +1,54 @@
+17:d2b	This is the kitchen.
+17:d46	The kitchen.
+17:d86	Kasumi is in the kitchen.
+17:dad	Oh, Ranma. Good morning.
+17:dd0	Oh, good morning.
+17:e0d	Kasumi looks at Ranma in surprise.
+17:e51	Oh, my. What happened to you, Ranma?|You're soaking wet.
+17:e9f	I turned on the shower by mistake and got drenched.
+17:ed8	The shower came on all of a sudden and I got drenched.
+17:f18	That shower is so old. I wonder if it's broken.
+17:f48	Here, use the hot water in this kettle.
+17:f70	Kasumi held out the kettle.
+17:f9a	Thanks.
+17:fc2	Ranma poured the hot water over himself and turned back into a boy.
+17:ff9	Phew...
+17:10f1	Kasumi's makin' breakfast.
+17:1134	Kasumi went back to making breakfast.
+17:1251	Wonder if there's anything to eat in the fridge.
+17:129d	Hmm, there's nothin' in here.
+17:12bd	I'm making breakfast right now, so just wait a little longer, all right?
+17:12ff	It's almost breakfast time anyway.|I'll leave it alone.
+17:1362	She's boilin' some water.
+17:1445	Kasumi pays no attention.
+17:1473	Oh, well.
+17:1525	Uh, excuse me...|About this underwear...
+17:1555	Ranma held out the underwear to Kasumi.
+17:1589	Oh, yes, those.|When you're a girl, you really should dress like one, Ranma.
+17:15dd	That ain't exactly the problem here...
+17:1607	And no roughhousing while you're a girl, now.
+17:17d9	You haven't trained yet, have you? Do your best!
+17:1819	I'm working hard on breakfast, so please be patient.
+17:1861	You haven't trained yet, have you? You'd better hurry along.
+17:18b4	Ranma, are you finished with your morning training?
+17:18dd	Yeah, more or less.
+17:18f5	I see. Good work.
+17:1921	Breakfast will be just a little longer. I'm sorry.
+17:196b	I've only just started heating the bath, so you'll have to wait a bit to wash up.
+17:19b3	It seems the bath isn't hot yet.
+17:1a05	Making breakfast for so many people is quite a job.
+17:1a39	Sorry about that...
+17:1a55	I'm making plenty, so eat all you like.
+17:1ae1	Ranma, the bath is hot. Go on and hop in.
+17:1b39	The bath is hot, so go on and hop in.
+17:1b83	Oh?|What happened, Ranma? You're dripping wet.
+17:1bc3	Yeah...
+17:1be5	Oh, dear.|And I've already used up all the hot water in the kettle.
+17:1c37	You'd better get in the bath and warm up, quickly.
+17:1c92	By the way, Akane went charging out of here a moment ago.
+17:1ced	That Akane. She's always so full of energy...
+17:1d7f	Oh, Ranma, breakfast is ready. Would you go and call Akane?
+17:1dfd	Hurry and call her, please.
+17:1e1e	Y-yeah...
+17:2065	Oh, I forgot to hand this over.|Ah, who cares. I'll just dump it here.
+17:20a1	Ranma dumped the newspaper in the kitchen.

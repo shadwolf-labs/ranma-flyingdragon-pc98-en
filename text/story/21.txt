@@ -1,0 +1,99 @@
+21:d35	This is the residential street.
+21:d52	The residential street.
+21:e2b	Damn it! Where'd that old freak run off to?
+21:e61	We've got to find him and get everything back, fast. He took mine, too, you know.
+21:ea9	I'm gonna hunt down that old freak and pound him flat!
+21:ee8	Anyway, let's take a look around town.
+21:fdb	Ranma darling!
+21:fed	Kodachi appeared.
+21:1016	K-Kodachi, the Black Rose!
+21:1035	Oh, how I have longed to see you, Ranma darling.
+21:105e	Kodachi snuggled up to Ranma.
+21:1087	Wh-What do you want?
+21:10a1	My dear brother has given me his permission to keep company with you, Ranma darling.
+21:10e4	Say what?
+21:10f8	Now hold on.|I ain't got any intention of goin' out with you...
+21:113b	Do you dislike me?!
+21:115e	No, I mean, look, it's just...
+21:1182	Then you do love me!
+21:11b6	I don't love you one bit!
+21:11d8	Wha...
+21:11eb	What cruel, cruel words...
+21:120f	There, now do you get it? Give it up, Kodachi.
+21:1252	Hmph! The Black Rose does not wilt over such a trifle!
+21:129c	I shall withdraw for today.
+21:12bf	Huh...?
+21:12d5	But I will come to see you again, without fail. Farewell, Ranma darling.
+21:130d	Kodachi went away.
+21:1330	What is WITH her?
+21:134c	My, my, Ranma. Aren't we popular.
+21:136b	Hey!
+21:1513	What the heck was that all about?
+21:1550	Where are you lurkin', you old freak?
+21:158a	Hey, it's Pop.
+21:15a1	A panda came walking up from the other end of the street.
+21:15d8	Pop, I thought you were at home.
+21:1605	[I came to see whether you are properly searching for the Master.]
+21:167b	Happosai is long gone.
+21:16b1	It's a quiet residential street.
+21:16dd	It's usually such a quiet street, but...
+21:1746	Kodachi's gone.
+21:17dc	Houses, one next to the other.
+21:1812	Ucchan's here.
+21:1838	I'm here too, you know.
+21:186c	Akane's right beside me.
+21:18c2	Akane's nowhere to be seen.
+21:1935	There's a plastic garbage can by the side of the road.
+21:196a	Let's lift the lid, and...<F4>It's empty.
+21:19ad	You didn't seriously think he'd be in there...
+21:19e3	I was just makin' sure, okay?
+21:1a23	It's the neighborhood bulletin board.
+21:1a4f	"Beware of the underwear thief!"
+21:1a73	Yikes, it's even made it onto here.
+21:1a9e	We have to find that old man, and quick.
+21:1bcd	This is the residential street.
+21:1bf5	There usually aren't many people walking around here.
+21:1c2d	Where could that old man have gone?
+21:1c6a	I wonder where that old man is.
+21:1c9f	Ranma, are you all right?
+21:1cb9	No, I ain't all right.
+21:1ce3	Damn it! Where'd he go?!
+21:1d14	He ran off somewhere with all those women chasing him.
+21:1d65	It looks like that old man is raiding the whole neighborhood.
+21:1da1	He's gonna pay for this!
+21:1df4	No sign of that old man.
+21:1e24	I wonder if he's off raiding some other place.
+21:1e54	That rotten old freak!
+21:1e7a	We have to catch him before he robs anyone else, or there'll be real trouble.
+21:1ebd	Come on, let's go look for him.
+21:1eeb	Kodachi's got it all in her own head, that's all.
+21:1f23	I know that.
+21:1f4b	She's nothin' but trouble. Let's get goin' before she shows up again.
+21:1f85	Good idea.
+21:1fa5	What are you dawdling for? Come on, let's go.
+21:1ff3	Do you think that was any good as training?
+21:201b	Hmm, hard to say.
+21:203f	Say, why don't you go to the Cat Cafe and have them see how you're doing?
+21:206f	Yeah, I guess so.
+21:208e	Ain't there anybody around I can train with?
+21:20b6	Training's all well and good, but let's hurry up and find that old man.
+21:2102	That old man came through here before, didn't he?
+21:2132	If he comes through again, I'll nab him.
+21:2173	Maybe just looking for him isn't going to work.
+21:21a4	Then what are we supposed to do?
+21:21cf	If I knew that, we wouldn't be in this mess.
+21:2222	Who asked you to come and butt in?
+21:2245	[Quiet! Catch the Master quickly, or there will be more victims!]
+21:229f	RUMBLE RUMBLE RUMBLE!!
+21:22e0	Eeeeeek!|Underwear thief!<F4>||Rumble rumble rumble...
+21:233b	Gwaaah!
+21:234c	Ranma was trampled flat by the mob of women chasing Happosai.
+21:2398	[Hmm. It seems there has been a new victim.]
+21:23cf	Ungh...|W-Wait, you...|You old freak...
+21:244a	[Did I not tell you there would be more victims?]
+21:2482	Then tell me sooner!
+21:24b2	[Now catch him, and be quick about it!]
+21:24d5	Go catch him yourself!
+21:24f3	[Well then, I shall be off.]
+21:25ac	I'm not too fond of quiet places like this.
+21:25e7	Let's go someplace with a few more folks around, huh?

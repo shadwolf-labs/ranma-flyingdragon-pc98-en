@@ -1,0 +1,105 @@
+2B:d3f	Ranma tried to go into the men's bath.
+2B:d6b	What do you think you're doing?!
+2B:da1	You can't go into the men's bath as a girl!
+2B:dd6	Oh yeah. Right.
+2B:dea	Akane dragged Ranma back out.
+2B:e2f	<F3>Attendant:<F2>
+2B:e42	Hey, now. Girls can't come in on this side.
+2B:e79	Figures.
+2B:eff	Welcome.
+2B:f19	Here ya go, one admission.
+2B:f4f	Enjoy your bath.
+2B:f7c	Don't go passing out from the heat again, all right?
+2B:fa0	Sorry about that.
+2B:fef	This is the men's bath.
+2B:100a	The men's bath.
+2B:1056	Ranma sank into the tub and looked around the bath.
+2B:108e	Ahh... Now that's a good bath.
+2B:10c1	Ranma looked around the men's bath.
+2B:1103	The old freak ain't here. Figures.
+2B:114f	Nope, Ryoga ain't here either.
+2B:11a4	Yeah, like there'd be a puppy in a bathhouse.
+2B:11e5	No sign of Pop.
+2B:1211	I don't see the old freak anywhere.
+2B:130e	I'll wait a little longer.
+2B:1358	The old freak ain't here, huh.
+2B:1378	It's not too crowded. Guess it's still early.
+2B:13bf	Think the old freak'll show up if I wait?
+2B:13e2	.........Ranma waited in the tub for Happosai.
+2B:142e	I'm waitin', but there's no sign of the old freak.
+2B:145a	Guess I'll wait a little longer.
+2B:1479	Just then, Ranma overheard two of the customers talking.
+2B:14aa	<F3>Customer A:<F2>
+2B:14bd	Hey, I hear there's been a peeper at the women's bath lately.
+2B:14f7	<F3>Customer B:<F2>
+2B:150a	They say he's so quick nobody can lay a hand on him.
+2B:1546	Hey, ain't that the old freak they're talkin' about?
+2B:1587	Guess I'll wait a bit longer.
+2B:15a9	.......I'm startin' to feel kinda dizzy from the heat.
+2B:15ed	The old freak ain't showin' up...
+2B:1611	Just a little... longer...
+2B:1635	E-everything's... goin'... dark.....
+2B:1660	Ranma passed out from the heat.
+2B:16bc	Come to think of it, those customers said there's a peeper at the women's bath.
+2B:1706	That's gotta be the old freak. I'll lie in wait and nab him!
+2B:1795	Still no old freak. Guess I'll wait a little longer.
+2B:182e	The old freak still ain't here.
+2B:184d	Eeeeeeeek!
+2B:186f	Huh? That came from the women's bath.
+2B:188a	Peeping Tom!!
+2B:18ac	So he's here!
+2B:18d7	I'll hang on a sec and see what happens.
+2B:18fe	Eeeeek!!
+2B:191c	Hello, girlies!
+2B:1938	That's the old freak's voice!
+2B:1955	Eeeeek!
+2B:1971	I knew it was the old freak!
+2B:19a6	I'll wait a little longer and see what happens.
+2B:19e2	Huh?
+2B:19f1	Silence...
+2B:1a06	Wait, what?
+2B:1a28	I'm gonna catch that old freak!
+2B:1a45	Ranma started to climb over the wall between the men's bath and the women's bath.
+2B:1a9d	Buckets and bars of soap came flying at Ranma, one after another.
+2B:1ad6	Bonk! Bonk! Clonnng!
+2B:1afa	Ow! Ow! Ow!
+2B:1b13	Ranma was pelted with every bucket and bar of soap they had.
+2B:1b50	That knocked him right off the wall.
+2B:1b80	Ka-thud!
+2B:1c44	There's nothin' left to look at here!
+2B:1e5c	Ranma looked around the men's bath.
+2B:1e7f	Still no old freak, huh?
+2B:1f75	I'm gonna beat Happosai, no matter what it takes!
+2B:1fb2	Eeeeeeek!<F4>||Pervert!!<F4>||Hello, girlies!
+2B:1ffc	Hey, that's the old freak's voice.
+2B:2017	Lemme touch!||Lemme touuuch!
+2B:207b	Happosai!
+2B:2091	That is ENOUGH!
+2B:20b4	That's Akane and Ukyo.
+2B:20cf	Ooh, Akane, my sweet!!
+2B:20f8	Eeeeeeeeeeek!
+2B:2115	Wham!
+2B:2128	Wheeeeee...
+2B:2140	Akane's punch sent Happosai flying into the men's bath.
+2B:21b7	Happosai's battle aura is blazing.
+2B:220b	Nothin' much to look at.
+2B:233c	Hey, old freak! Take a look at this!!
+2B:2358	Ranma slapped the photo down in front of Happosai.
+2B:238c	Happosai picked up the photo.
+2B:23e7	Happosai is gazing at Ranma's photo, enraptured.
+2B:247f	You ain't gettin' away this time, you old freak.
+2B:24a7	Curse you, Ranma!
+2B:24c1	Be good and hand over that bundle with the underwear you stole!!
+2B:2509	Hmph! I worked hard for that collection! As if I'd ever give it to you!
+2B:2556	Then I got no choice. I'm gonna pound you flat!
+2B:258e	Why, you! Do you really think you can beat me?!
+2B:25c3	Here I come!
+2B:25fa	I'll teach you your place!!!
+2B:2664	Wa-ha-ha-ha!
+2B:2680	I'm the master of Anything-Goes Martial Arts! Did you think you were any match for me?!
+2B:26c4	You fool!
+2B:26d8	Happosai sent Ranma flying with a kick.
+2B:2730	Serves you right!!
+2B:274e	Got the stolen goods back.
+2B:2768	Ranma took Happosai's bundle away from him.
+2B:2797	Well, time to head home.

@@ -1,0 +1,192 @@
+3C:d41	Ranma is stepping along the spiral.
+3C:d7b	Not now, I'm in the middle of training!
+3C:da1	I'm in the middle of training. I can't just wander off.
+3C:dde	Doesn't look like there's time for that.
+3C:e0c	My head's spinnin'! I can't go anywhere like this!
+3C:e44	I gotta get on with the next part of the training.
+3C:e70	We must find you a training partner.
+3C:eaa	Pop and the others are comin' closer.
+3C:ede	Pop and the others are comin' closer again.
+3C:f22	What kinda photo is THAT?!
+3C:f7c	My footprints are a total mess.
+3C:fce	The old ghoul's got a scary look on her face.
+3C:1006	Ow, ow, ow... Wasn't this supposed to be training?
+3C:104d	It's Kuno!
+3C:1081	All right! I held out... somehow...
+3C:10c8	Kuno's gone.
+3C:10f2	Mousse is standin' there.
+3C:113a	My footprints follow the spiral perfectly.
+3C:116c	I did it!!
+3C:11b4	Everybody's lookin' at the old ghoul.
+3C:11ec	Hmm... She's right. I can't use the move for real on a girl.
+3C:1236	If girls are out, it's gotta be a guy.|Hey, wait! There's always Pop!
+3C:1499	Forgive me, Ranma!
+3C:14b1	Your father must become a demon!!
+3C:14e7	Ranma, age seven: a souvenir photo of the bed he wet!
+3C:154d	Wh-what the...?! Where'd THAT come from?!
+3C:157c	A souvenir photo!
+3C:15a4	G-give it back!!
+3C:15c0	Hya-ha-ha-ha!
+3C:15f0	Heh, heh, heh.
+3C:1618	And now for the next one.
+3C:1630	Embarrassing photo attack,|<F3>round two!
+3C:166f	And this one's brand-new!!
+3C:1687	Waaaaaaagh!!
+3C:16cd	Cut it out!
+3C:16e5	Here, here, take a look, Ukyo.
+3C:1709	Mr. Saotome, your finger's in the way! Your finger!
+3C:1735	I said cut it ooout!!
+3C:1763	Look, Akane, look!
+3C:178f	H-hey, stop that!
+3C:17b3	What the heck do you think you're doin', Pop?!
+3C:1803	Ranma, you're still much too soft!
+3C:1833	Well said!|Then I won't hold back, Ranma!
+3C:1860	What Ranma said in his sleep last night!
+3C:1892	"Akaneee!|I love youuu!!"
+3C:18bd	Wha...
+3C:1915	That's a lie!!
+3C:1943	"I love you sooooo much!!!"
+3C:1996	How terrifying...
+3C:19f9	We have a visitor, I see.
+3C:1a21	Have you come all this way to help Ranma with his training?
+3C:1a7b	What was that?!|You did nothing but run away to the very end!
+3C:1ab0	That was the whole point.
+3C:1ae0	So now it's Mousse who's come.
+3C:1b1e	You're doing nothing but running away!
+3C:1b42	Pop, do you really get what we're doin' here?
+3C:1b7c	So what kind of show is it going to be this time?
+3C:1baa	Pop, what the heck are you thinkin'?!
+3C:1bdc	No opponent, eh? That is a problem.
+3C:1c18	Come to think of it... Pop and I are always beatin' each other up for real.
+3C:1c83	Pop, be my training partner for the Hiryu Shoten Ha!
+3C:1cb9	You would use your own father as a guinea pig for that dreadful technique?!
+3C:1d0f	You'd make your father a guinea pig without a second thought. How sad you make me.
+3C:1d55	No good. He ain't gonna do it.
+3C:1d97	How sad you make your father.
+3C:1deb	Ran-chan, time to train!
+3C:1e19	Bwa-ha-ha-ha-ha-ha!!
+3C:1e87	Mr. Saotome, your finger's in the way!
+3C:1ec1	Mr. Saotome, don't you have any better photos of Ran-chan?
+3C:1f18	It's a lie! A lie!!
+3C:1f36	How could you?! And with me right here!!
+3C:1f6f	I never said that!
+3C:1f8b	Ran-chan, you're gonna get it!
+3C:1fe2	Now I'm mad!
+3C:2039	What's Kuno doin' here?
+3C:2067	Chasin' after Ran-chan when he's lost his strength... What a lowdown guy.
+3C:20cf	You sure ran away good, Ran-chan.
+3C:20fb	I'm startin' to get the hang of it.
+3C:2131	Ran-chan, it's Mousse.
+3C:2169	You did great, gettin' away from him like that.
+3C:2197	I'll help with the next part of your training, too.
+3C:21cd	Huh...?
+3C:21fb	It's true. I could never clobber Ran-chan for real.
+3C:228a	Do not step off the spiral!
+3C:22c2	Fool! Don't lose your head!
+3C:22f2	You are stepping off the spiral!
+3C:2316	Oh!
+3C:234c	That's right. No matter what happens, I can't step off it.
+3C:238b	Ranma began to step along the spiral again.
+3C:2410	You must not step off the spiral!
+3C:2446	You fooool!
+3C:245e	Take a look at your own footprints!!
+3C:24b0	That's no spiral, that's a mess!
+3C:2531	You must feel no shame.|You must feel no anger.|You must not get hot under the collar!!
+3C:2575	Listen well. The secret of the Hiryu Shoten Ha is a heart of ice!
+3C:25b3	Unless you can trace the spiral with a heart of ice, you will never master the Hiryu Shoten Ha!
+3C:25fd	Okay, I get it.|If that's what it takes to learn the move...
+3C:262e	...I'll put up with any embarrassment you throw at me!
+3C:2677	Don't get heated!!
+3C:26be	Now, now, you two. That's going too far.
+3C:272c	We have a visitor.
+3C:2752	Son-in-law!
+3C:2764	Face young Kuno. This, too, is a trial sent by heaven.
+3C:27b7	Escape him to the very end, and perfect your spiral step.
+3C:27f6	All right!
+3C:2865	After that fight, it's starting to look like a real spiral.
+3C:28ab	You have almost mastered the spiral step.
+3C:28e5	It's too soon to relax!
+3C:2907	Wh-what?!
+3C:2918	Mousse appeared.
+3C:2988	Oho, so Mousse has come.
+3C:29c2	No doubt he means to finish you off, Son-in-law, now that you've lost your strength.
+3C:2a28	Son-in-law, use the spiral step against this one, too!
+3C:2a63	All right!
+3C:2ae3	Take a look, Son-in-law!
+3C:2b29	A splendid spiral.
+3C:2b66	You've done well to overcome this trial with the spiral step.
+3C:2ba1	For now, let us say you have passed the first stage.
+3C:2c12	Well, now comes the real problem.
+3C:2c3a	I'll do whatever it takes!
+3C:2c70	It isn't you I mean.
+3C:2c8e	You two there, no more helping with the training.
+3C:2d28	Could you two really beat Ranma to a pulp?
+3C:2d5e	Oh...
+3C:2d8e	It's the same for Ranma. He could never use the Hiryu Shoten Ha in earnest on a girl.
+3C:2dde	All the Hiryu Shoten Ha still needs...
+3C:2e12	...is a no-holds-barred fight with someone who can explode with real anger.
+3C:2e70	We need someone you can fight without mercy, each trying to beat the other to a pulp.
+3C:2f59	Yes. Without the right opponent, you will never complete the Hiryu Shoten Ha.
+3C:301b	Only a father could do something so cruel...
+3C:305e	Oh, nooo!
+3C:308a	How embarrassing!
+3C:30c2	Ranma, don't let it get to you.
+3C:30f4	Th-this is so embarrassing!
+3C:3128	Ranma, don't get flustered over a little thing like this!
+3C:316c	I never said that!|Who'd say that to such an uncute girl?!
+3C:31af	What did you say?!
+3C:31f3	Ooh, now I'm mad!
+3C:3246	Hmph!
+3C:329b	It's Kuno.
+3C:32bf	What a coward he is.
+3C:32ed	Don't! Ranma's lost his strength. He could never win.
+3C:334a	I'll fight you instead.
+3C:336c	Stay out of it, Akane! This is a trial I've gotta get through myself!
+3C:33f1	Kuno went home, all out of breath.
+3C:3423	That was a close one, though!
+3C:3451	Here comes another troublemaker.
+3C:348b	Ranma, you did it!
+3C:34b9	What are you going to do for the next part of the training?
+3C:34f1	I-I'm fine with it!
+3C:3523	Ranma, won't I do...?
+3C:3547	I ain't sunk so low that I'd hit a girl.
+3C:3591	Though you hit me all the time, Akane.
+3C:35c4	What's that supposed to mean?!
+3C:3603	I pursue thee hither to deal the final blow, and find thee at such strange antics...
+3C:3649	What was that?!
+3C:3699	That thou mayest struggle in vain no longer, I shall grant thee the coup de grace.
+3C:36e2	Comin' all the way out here... You just don't give up, do ya?
+3C:372c	What art thou babbling about? Die, Ranma Saotome!
+3C:376e	Bring it on.
+3C:37d6	Son-in-law, unless you pass this trial, you will never complete the Hiryu Shoten Ha.
+3C:3818	Ranmaaa!
+3C:382c	Go for it, Ran-chan!
+3C:3850	Okay, let's go one more time!
+3C:388e	Kuno is out of breath.
+3C:38b3	Huff... puff...|Curse thee... Ranma.
+3C:38e0	Huff, puff, huff...|This shall not be forgotten...
+3C:3914	Kuno went away.
+3C:3a13	I've been looking for you, Ranma!
+3C:3a31	Mousse!
+3C:3a53	I must defeat you, Ranma, to save Shampoo from your evil clutches.
+3C:3a9c	You're makin' that up!
+3C:3ad1	Ranma, prepare yourself!!
+3C:3afd	The weak must perish!!
+3C:3b27	What a creep!
+3C:3b43	And then I'll make Shampoo mine.
+3C:3b90	I'll make Shampoo mine.
+3C:3bca	Mousse, you're gonna be my training partner.
+3C:3c00	What are you talking about, all calm like that?
+3C:3c2e	Ranma!|I'll put an end to you!
+3C:3c65	Ranma, prepare yourself!!
+3C:3cd9	Son-in-law, unless you pass this trial, you will never complete the Hiryu Shoten Ha!!
+3C:3d1d	Ranma, are you all right?!
+3C:3d37	Ran-chan, you're almost there!
+3C:3d59	Okay, I'll do it one more time!
+3C:3d9d	Mousse went away with his head spinning.
+3C:3e43	Wham!
+3C:3e7f	Crunch!
+3C:3e96	Akane and Ukyo beat the living daylights out of Ranma.
+3C:3f1b	Just then, a figure appeared.
+3C:3f4d	Heh, heh, heh, heh.|I know not what training this may be...
+3C:3f82	...but it is all in vain.

@@ -1,0 +1,63 @@
+B7:ee4	Hey, there's Pop!
+B7:109b	I gotta find that puppy.
+B7:10d0	So this is where you've been, Pop...
+B7:1492	Shampoo, isn't your great-grandmother back yet?
+B7:14bb	Shampoo not know.
+B7:14ff	Ranma, it doesn't look like it's here at Shampoo's.
+B7:1542	Ranma, let's go.
+B7:15c9	Oh, Shampoo isn't here?
+B7:160a	Eeek!
+B7:161f	What's the matter all of a sudden?
+B7:164b	R-Ranma. Look at that...
+B7:167f	Isn't that great?
+B7:16af	It looks like that old man isn't here.
+B7:1708	No customers, huh?|Well, I guess it's a slow time of day.
+B7:174f	Is true. Shampoo bored.
+B7:1780	It's not in here.
+B7:1808	Hi there, Granny.
+B7:183e	Hey, what's that?!
+B7:185b	What's the matter all of a sudden...
+B7:188b	That! Over there...
+B7:18bb	I'm so glad.
+B7:18eb	The old man's not here, I guess.
+B7:194f	Is strange dog.
+B7:1993	No matter when Shampoo look, is strange dog.
+B7:1a53	Shampoo.|You seen Ryoga around?
+B7:1a84	Shampoo not see him.
+B7:1abd	Watching shop is so boring!
+B7:1af7	I'm lookin' for a puppy right now. You know anything, Shampoo?
+B7:1b6f	Ranma, stop looking for things all the time. Go on date with Shampoo, yes?
+B7:1bb7	I got no time for that!
+B7:1be9	Ranma is so mean!
+B7:1c04	Quit bein' so selfish!
+B7:1c3e	Shampoo, has my pop been here?
+B7:1c6e	He not come here.
+B7:1c96	Never mind that. Shampoo want go out and play.
+B7:1cc0	This ain't the time for that. Sorry, Shampoo.
+B7:1cfd	Is so boring!
+B7:1d49	Have you managed to find Happi?
+B7:1d7a	Even when I find him, he keeps gettin' away.
+B7:1daa	Just as I thought.
+B7:1dd0	Heh heh heh heh heh!
+B7:1dfb	Well, has Happi turned up?
+B7:1e22	Nah, haven't found him yet.
+B7:1e78	Pop! What'd you do with the puppy?!
+B7:1ebd	[How nice for you.]
+B7:1ed8	Don't go makin' trouble for everybody like that!
+B7:1f40	Yikes!!!!
+B7:1f54	There is a puppy on the plate.
+B7:1f76	What the heck is thiiis?!
+B7:1f95	[W-well, you see, I found this puppy...]
+B7:1fca	Pop, how could you do a thing like that...
+B7:2000	What's this? It was your dog, was it?
+B7:203b	You too, old ghoul?!
+B7:2063	Puppy:<F2>|Arf!
+B7:2087	A good thing I hadn't cooked it yet. Heh heh heh!
+B7:20bd	That ain't funny!
+B7:20d2	Akane lifted the puppy off the plate.
+B7:210e	Puppy:<F2>|Grrr...
+B7:2130	Anyway, thank goodness.
+B7:2152	That's a relief.
+B7:216a	Here you are, Shirokuro.
+B7:2198	Arooooo!||<F3>Puppy:<F2>|Whine...
+B7:21cd	Whew, what a day.|I'm sure glad we found it.

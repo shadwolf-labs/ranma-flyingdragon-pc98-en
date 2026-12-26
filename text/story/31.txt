@@ -1,0 +1,38 @@
+31:c92	This is the mountain temple.
+31:cac	The mountain temple.
+31:ceb	Ranma and the others had come to the mountain temple where the body chart was said to be kept.
+31:e73	Ranma, are you prepared for this?
+31:edc	Now that's an old temple.
+31:ef4	It is a temple with a long and proud history.
+31:f20	All right! So this is where the body chart is.
+31:f8a	We're out in front of the temple. Man, that mornin' air feels good.
+31:116c	<F3>Programmer:<F2>|Uh-oh! You shouldn't be able to talk here...
+31:11dc	This temple certainly looks its age.
+31:120e	A legendary body chart, handed down for centuries... I only hope the writing is still legible.
+31:1254	H-hey.
+31:1278	And what if it has crumbled to bits, and nobody can make head or tail of it...
+31:12ca	Don't jinx it, Pop...
+31:12f6	We must be ready for anything!!
+31:1342	Very well, Ranma. We're off to train!
+31:136c	Yeah, I'm ready.
+31:1394	Are you prepared for the worst?!
+31:13d6	What are you dawdling for?!
+31:1406	Ranma, get a move on!
+31:1434	If we don't hurry, we'll miss lunch!
+31:14c3	You came too, Ucchan?
+31:14e7	Your dad asked me along, so here I am!
+31:1531	A trip together with you! I'm so happy!
+31:155f	It was Pop who asked you, not me.
+31:1597	I can't just leave you be when you're in trouble, Ran-chan.
+31:15e1	C'mon, let's go inside.
+31:1633	Did ya sleep well, Ran-chan?
+31:167d	So where's this training gonna be?
+31:16a1	In a place called Mugwort Valley.|Now, straight up this mountain path!!
+31:16e6	That's some mountain path.
+31:1721	Let's get going, Ran-chan.
+31:1753	C'mon, Ran-chan, let's go.
+31:17ca	Hey, old ghoul, the body chart's in this temple, right?
+31:17fc	Mm. This is the temple...
+31:1834	And yet... I have a bad feeling.
+31:1858	D-don't scare me like that.
+31:1884	Well, never mind. Let us go in.

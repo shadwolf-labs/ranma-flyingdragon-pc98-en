@@ -1,0 +1,113 @@
+2A:d35	This is the front of the Sarada-yu bathhouse.
+2A:d58	In front of the Sarada-yu.
+2A:f1a	Kodachi appeared!
+2A:f39	How delightful to see you again, Ranma darling.
+2A:f70	Kodachi! What do you want?!
+2A:f92	Ranma darling, please accept these.
+2A:fd2	Kodachi held out a bouquet of black roses.
+2A:1000	Poof!!!!
+2A:1038	Ugh!
+2A:1044	White smoke burst out of the bouquet.
+2A:107c	Heh heh! I hid a paralyzing powder in the bouquet.
+2A:10b5	Wh-What're you doin'... you...
+2A:10e6	Come, Ranma darling.|Be brave!
+2A:1122	Urgh, I'm goin' numb... I can't move!
+2A:1153	Steal a kiss from my lips!
+2A:1194	Gyaaaaah!
+2A:11ae	You two! What are you doing in the middle of the street?!
+2A:11e4	Akane shoved Kodachi away.
+2A:1223	A pity we were interrupted. Let us meet again.
+2A:125f	Kodachi went away.
+2A:1289	Honestly!
+2A:12a3	A-Akane...
+2A:12bd	Ranma, you're shameless!
+2A:12d9	My body's...
+2A:12f5	Hugging in the middle of the road! You've got some nerve!
+2A:132d	Y-You got it wrong...
+2A:1347	Fine, do as you please!! Hmph!
+2A:138a	Akane stormed off in a huff.
+2A:13b9	I'm... tellin' you... it's a drug...
+2A:13e2	Ranma collapsed.
+2A:146d	After a while, Ranma finally recovered.
+2A:14a2	Damn that Kodachi!
+2A:14ba	Where the heck did Akane go?
+2A:1697	I gotta explain things to Akane.
+2A:16da	Wait a second, Ranma. I'm thinking.
+2A:172c	This is the bathhouse, the Sarada-yu.
+2A:1763	A sign says they are still getting ready to open.
+2A:179d	Hey, look at that! The Sarada-yu's open.
+2A:17cf	All right, let's check it out.
+2A:17ef	Good luck, Ranma!
+2A:180f	Hey, you're searchin' the women's bath, Akane.
+2A:183b	What?!
+2A:187d	The Sarada-yu's open.
+2A:1947	It's the Sarada-yu.
+2A:195e	Yep, that's the Sarada-yu, all right.
+2A:19a9	What? Is there something wrong with me being here?
+2A:19d4	Akane ain't here.
+2A:1a06	What a run-down old building.
+2A:1b3d	It's not open yet.
+2A:1b6d	I came here once when our bath at home was broken.
+2A:1be1	There's nobody suspicious around either, is there?
+2A:1c17	I wonder where that old man is.
+2A:1c51	What is it?
+2A:1c66	But it'd be embarrassing if that old man was in the bath!
+2A:1cae	Geez, you're hopeless.
+2A:1ccc	Sorry.
+2A:1ce2	Then I'll go search the women's bath too.
+2A:1d10	What!
+2A:1d30	I'll just turn into a girl and...
+2A:1d55	Wham!
+2A:1d6b	What are you thinking?!|You pervert!
+2A:1d92	That hurt!
+2A:1dbc	Ya didn't have to hit me!
+2A:1de0	Hmph!
+2A:1df4	I was just kiddin', okay?
+2A:1e13	Were you really?
+2A:1e52	Anyway, Ranma, you search the men's bath.
+2A:1e99	I hope we can find some new clue.
+2A:1ed3	A clue, huh? Easy for you to say...
+2A:1f3b	You'll get dizzy from the heat again.
+2A:1f71	Why don't you leave it for now?
+2A:1fa7	Maybe I oughta go search the women's bath after all.
+2A:1fd3	Well, I'm not doing it.
+2A:1fff	That's why I...
+2A:2019	What are you thinking?!
+2A:2037	You're really a boy, so you can't go in the women's bath!
+2A:2087	Then you search it, Akane!
+2A:20b0	Like I said...
+2A:20d0	If that old man's in there, it'd be embarrassing!
+2A:2112	Geez, what a pain.
+2A:2141	Ukyo, where do you think Happosai might be?
+2A:217a	I'd say this is the most suspicious place of all.
+2A:21a9	I guess you're right.
+2A:21f1	What should I do...?
+2A:2216	I guess I have no choice.
+2A:222c	Akane took out a swimsuit.
+2A:225f	Actually, Akane told me to bring my swimsuit too.
+2A:22a5	Wh-When did you two...?
+2A:22c7	Come on, Ukyo, let's go!
+2A:22e5	Akane and Ukyo went into the women's bath.
+2A:233d	Akane and Ukyo searched the women's bath for Happosai.<F4>||Some time later...
+2A:23a2	The old man wasn't in there.
+2A:23cb	Let's search somewhere else.
+2A:2420	He's not here.|Let's search somewhere else.
+2A:246b	We already searched the women's bath.
+2A:2494	Oh, right.
+2A:24e3	I know, I know.
+2A:2525	This is the Sarada-yu, right?
+2A:2555	Hmmm...
+2A:2568	What's up, Ucchan?
+2A:259d	Let's search the women's bath after all!
+2A:25c0	Th-That's my Ucchan!
+2A:25e2	This has nothing to do with you, Ranma!
+2A:261b	Akane, let's go search the women's bath!
+2A:264a	This really is the most suspicious place.
+2A:2679	Sure is!
+2A:2698	The old man wasn't in there. Let's look somewhere else.
+2A:26e4	Akane, since the old man isn't here, how about a nice long bath?
+2A:2732	Ucchan! This ain't the time to relax!
+2A:276d	Ran-chan...|You look so cool with that face!
+2A:279c	Wh-What?
+2A:27c0	Well, let's hurry up and find the old man.
+2A:27ec	Then what was all that just now?!

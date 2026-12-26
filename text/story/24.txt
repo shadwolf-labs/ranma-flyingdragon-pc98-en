@@ -1,0 +1,18 @@
+24:d35	You are in front of the Ono Clinic.
+24:d58	In front of the Ono Clinic.
+24:f5f	It's the Ono Clinic, where Doc Tofu sets bones.
+24:f9a	Not many people come by here. There's nobody around.
+24:1010	Where'd Akane get to?
+24:10b5	Hardly anybody comes by here.
+24:10e6	No sign of that old freak Happosai.
+24:1129	Whew... Doc Tofu's a menace, too.
+24:1153	No kidding. That was a close one.
+24:1182	Whewww... That was a close one.
+24:11c3	It's the sign for Doc Tofu's place.
+24:11f1	"Bonesetting|Acupuncture - Moxibustion|Ono Clinic"|That's what it says.
+24:1242	...Are you done?
+24:1376	Why don't we ask Dr. Tofu for advice?
+24:13b4	Let's go inside.
+24:142d	That old man isn't here.
+24:14c8	This is a quiet spot, too.
+24:14fa	Doesn't look like the old man's here, either.

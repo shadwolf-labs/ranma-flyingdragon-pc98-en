@@ -1,0 +1,155 @@
+25:d35	You are inside the Ono Clinic.
+25:d58	Inside the Ono Clinic.
+25:e39	Hello!
+25:e53	Hi there.|Ranma, Akane, come on in.
+25:e90	Hello, Dr. Tofu.
+25:eb1	What brings you here today?
+25:f19	Huh?|Kasumi's here.
+25:fa8	Hi there, come on in.
+25:fc8	Hello.
+25:fe0	What can I do for you?
+25:109e	There's Akane...
+25:10bc	And just what have you been doing with Kodachi all this time?
+25:10e4	Hey, l-let me explain.
+25:1104	Explain, my foot!
+25:132e	First I gotta ask Doc Tofu.
+25:1377	I gotta straighten things out with Akane...
+25:13b2	Doc Tofu's standin' right in front of me.
+25:1403	Akane's all nervous in front of Doc Tofu.
+25:1447	Don't look like the old freak's here.
+25:147b	Doc Tofu is really, REALLY nervous.
+25:14c5	There's Akane.
+25:14e1	Akane ain't been here, I guess.
+25:15bb	Akane's all nervous.
+25:15dc	Mind your own business!
+25:1604	There's Doc Tofu.
+25:1622	Where'd Doc Tofu go?
+25:166a	There's a body chart on the wall.
+25:1695	Are you interested in medicine, Ranma?
+25:16d0	It's full of hard characters. I can't read a thing.
+25:172d	Those are Doc Tofu's bookshelves.
+25:1759	Look at all those thick books. I wonder if Doc's read every one of them...
+25:17bc	See anything interesting?
+25:17e6	Ha ha, I was just wonderin' if you had any comics or somethin'...
+25:182d	What are you gawking at?
+25:1850	Just wonderin' what kinda books he's got.
+25:1881	Readin' this many books would give me a headache.
+25:18d5	This is Doc Tofu's desk.
+25:1905	There's books and pens and stuff on it.
+25:1934	Would you like to look in the drawers, too?
+25:195c	N-No, that's okay.
+25:1a86	Um, well...
+25:1aae	Ranma, you tell him.
+25:1ad3	Happosai is on the run with a load of underwear he stole.
+25:1b1b	Dear, dear. What a troublesome old man.
+25:1b63	So we're looking for him, to catch him.
+25:1ba7	I see.
+25:1bbf	I'm gonna nab him and beat the tar out of him!
+25:1bec	So, Dr. Tofu...|Do you know anything about where he might be?
+25:1c44	Do you know anything about where he might be?
+25:1c78	Well, we'll come back if anything happens.
+25:1cba	Doctor, has that old man been here since we last saw you?
+25:1cf2	No, I'm afraid he hasn't.
+25:1d2f	I see.
+25:1d5d	It's Kasumi.
+25:1d8d	She's come to visit Dr. Tofu again.
+25:1dd1	Ranma, I think we'd better get outside, and fast.
+25:1e19	Hey, hear me out.
+25:1e35	I'm not listening.
+25:1e97	Hello, Dr. Tofu.
+25:1eb8	Oh, hi, Akane.
+25:1f1e	We still can't find that old man.
+25:1f63	I won't do it! It's too embarrassing!
+25:1f8d	Then little old me could...
+25:1fad	What are you thinking?!|You pervert!!
+25:1fe6	Then what do we do?
+25:200a	Let's look somewhere else.
+25:2084	No, I'm afraid he hasn't.
+25:20ce	What should we do, Ranma?
+25:20f5	Ukyo's going to help us now, too.
+25:2126	Well, that's good to hear.
+25:2150	Ranma, it's about time we got going.
+25:21d6	The thing is, we're lookin' for the old freak so we can teach him a lesson.
+25:2211	How do you mean?
+25:2240	Teach him a lesson? How do you mean?
+25:2270	He's a troublesome old man, isn't he?
+25:229b	I'm afraid I don't know where he is.
+25:22ca	I see...
+25:22e6	But if you're ever in trouble, you can come here anytime.
+25:2323	Thank you, Dr. Tofu.
+25:2376	Come by anytime you're in trouble.
+25:23ab	It's us again.
+25:23c7	Did you catch the old man?
+25:23eb	Nah, not yet.
+25:2415	If you get hurt, come by anytime.
+25:243c	Sure.
+25:2464	...H-Hi, h-hi, uh... Miss Ranma... and Mister Akane...
+25:24a1	Uh-oh. Is he too far gone?
+25:24cd	...Are you here... for a treat... ment...?
+25:24fc	Huh?
+25:2508	Dr. Tofu grabbed Ranma and began the treatment.
+25:254e	CRACK!
+25:2564	Gyaaaaah!!
+25:25aa	...For a treat... ment... are you... here...?
+25:25ef	Dr. Tofu reached out to grab Ranma...
+25:2628	G-Gotta go! Bye!
+25:2640	Ranma and Akane fled from the Ono Clinic.
+25:2696	Doc...
+25:26ae	Have you two been fighting again?
+25:26e4	Akane.
+25:26fd	D-Dr. Tofu...
+25:271d	Why don't you forgive Ranma?
+25:2745	But, but...
+25:2763	It's not as if Ranma were|a marriage swindler,|or skipped out on a restaurant bill,|or robbed somebody.
+25:27c3	Uh, Doc? What exactly do you take me for?
+25:27fc	Well, whatever the reason, you ought to forgive him.
+25:2833	Yeah! You tell her!
+25:284f	You be quiet!
+25:286b	Akane!
+25:2884	Yes!
+25:2898	You're a kind girl, Akane. You understand, don't you? Hm?
+25:28cb	...Yes.
+25:28e3	I knew it. You really are kind, Akane.
+25:2916	Now then, you two have something to do, don't you? Off you go with Ranma.
+25:2962	Yes, Doctor.
+25:297a	Thanks, Doc.
+25:2999	Be nice to each other!
+25:29ea	Oh? What happened to Akane?
+25:2a16	Uh, well, she kinda disappeared along the way.
+25:2a55	Did you have another fight with Akane?
+25:2a83	No, it ain't like that...
+25:2ac0	Did you find the old man?
+25:2aea	Not yet.
+25:2b04	I see. That must be hard.
+25:2b2e	Well, sorry to bother you.
+25:2b50	If you're ever in trouble, come by anytime.
+25:2b80	Okay.
+25:2bae	Oh, hi, Ranma. You're a girl this time, I see.
+25:2bdb	Yeah.
+25:2bfb	Akane isn't here right now.
+25:2c24	Oh...
+25:2c4e	Do you think you'll find the old man?
+25:2c79	We can't find him anywhere.
+25:2cab	Well, keep at it.
+25:2cf6	Hi there, come on in.
+25:2d13	Hello, Doc.
+25:2d3d	I'm sorry, but I'm a little busy right now.
+25:2d6e	O-Oh.|Then I'll come back later.
+25:2dfc	Oh, hi, Ranma. You're a girl this time, I see.
+25:2e2c	Yeah.
+25:2e4c	That old man is crazy about women, isn't he?
+25:2e7e	Yeah, he sure is.
+25:2ea8	Then the sort of place he'd go to would be...
+25:2ee0	Hmm... I guess it's gotta be... there, huh?
+25:2f2c	Don't overdo it, you two.
+25:2f6a	I wonder where the old freak is.
+25:2f8c	He just caused an uproar in the women's bath, so maybe he's somewhere else now?
+25:2fe8	If you get hurt, come by anytime.
+25:308e	How is it going, Ranma? Do you think you'll catch Grandfather Happosai?
+25:30d7	Do your best, you two.
+25:3102	My, what a splendid treatment, as always.
+25:3155	Hi there, Doctor!
+25:3173	Oh, hello.
+25:319d	I'm helping Ran-chan and Akane look for the old man.
+25:31d6	I see. That'll be a big help to them.
+25:3213	Well, let's get going, Ran-chan.

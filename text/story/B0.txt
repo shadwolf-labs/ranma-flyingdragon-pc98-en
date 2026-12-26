@@ -1,0 +1,135 @@
+B0:dc8	Ranma looked the way Shirokuro was barking.
+B0:dfb	Ranma spotted Ryoga at the far end of the empty lot.
+B0:e82	Ranma looked where Shirokuro was barking.
+B0:eb1	There he is!
+B0:ee5	Happosai is at the far end of the empty lot.
+B0:f12	So this is where you've been hidin', you old freak!
+B0:fa5	The old freak's countin' the underwear he stole.
+B0:fee	Happosai isn't moving.
+B0:100e	When we two join forces, Happosai is no match for us!
+B0:104b	[Behold your father's power!]
+B0:1076	The old freak's out cold. What a pathetic sight...
+B0:10a3	Heh heh heh heh heh!!
+B0:10c8	Whoa!
+B0:10ef	Slowly, Happosai sat up.
+B0:111d	Why, yooouuu...!
+B0:113b	A battle aura began to pour from Happosai's body.
+B0:1169	Ngh! What an incredible aura!!
+B0:1199	Swollen by his overflowing aura, Happosai grew to giant size.
+B0:11cf	I... I shall finish you off!
+B0:11fd	Bah! Out of my way!!!
+B0:121d	Ka-pow!
+B0:122f	Happosai sent Soun flying.
+B0:1263	Why, you...!
+B0:1288	Happosai kept on growing, bigger and bigger.
+B0:12b8	You're fightin' me now!!
+B0:12d8	[Wait, Ranma! I have my pride, too!!]
+B0:1304	The panda shoved Ranma aside and stepped in front of Happosai.
+B0:1340	[Now taste MY battle aura!]
+B0:1366	Rrrrrumble!
+B0:1390	The panda let loose his own aura and grew into a giant, too.
+B0:13ba	Hyaaaah!
+B0:13d3	Whoosh, whoosh!!
+B0:13f3	Yikes!!
+B0:1406	Wow!|Go, Mr. Saotome!!
+B0:142a	But just then...
+B0:1441	Pop, pop, pop!
+B0:147e	Pssshhhhh...
+B0:149b	The panda shrank back to normal.
+B0:1570	It's the head scarf the old freak dropped.
+B0:15a5	Can't do anything with it right now.
+B0:15c1	Ranma put the head scarf in his pocket.
+B0:162b	Okay, Shirokuro, get a good whiff of the old freak.
+B0:1659	Ranma let Shirokuro sniff Happosai's head scarf.
+B0:1696	Arf arf!
+B0:16a8	Shirokuro now knows Happosai's scent.
+B0:16e6	Don't need to do that anymore.
+B0:1731	No need to look at it now.
+B0:1771	It's a photo of Ranma.
+B0:179e	When'd anybody take this?
+B0:180e	That's it!|If I use this...
+B0:183a	Don't need it right now.
+B0:1872	Geez, what a photo...
+B0:1981	Let's have a look.
+B0:19a5	The photo showed Ranma in a most outrageous pose.
+B0:19de	Gaaah! What the heck is THIS?!
+B0:1a17	Eek!|What are you doing with a photo like that?!
+B0:1a44	Th-this? Nabiki's the one who had it!
+B0:1b72	N-none of your business...
+B0:1b94	Let me see that!
+B0:1bb5	Hey! Cut it out!
+B0:1be1	Eek!
+B0:1bf5	Ranma! What are you doing with a thing like this?!
+B0:1c1c	Uh, well...
+B0:1c33	Akane took the photo away from Ranma.
+B0:1cba	So what kinda photo is it?
+B0:1cee	Gyaaaah!
+B0:1d08	What the heck is this?!
+B0:1d79	If I pull this out now, somebody's gonna take it off me!
+B0:1e21	Kodachi appeared.
+B0:1e4b	Yikes, it's Kodachi, the Black Rose.
+B0:1e6b	Hm? You are that insolent girl who goes about using Ranma darling's name.
+B0:1ea8	Hey! Who're you callin' insolent?!
+B0:1ed3	Any girl who clings to my Ranma darling shall answer to me, Kodachi, the Black Rose!
+B0:1f21	Since when does he belong to you?
+B0:1f50	Enough talk!
+B0:1f69	Insolent wench! Prepare yourself!
+B0:1fec	Oh, the humiliation!
+B0:2005	Now stay outta my way.
+B0:203b	You shall regret this!|I will ask Ranma darling to avenge me without fail!
+B0:2095	Kodachi left.
+B0:20b7	Hah! I'd like to see him try!
+B0:20e4	Come on, let's hurry up and find that old man.
+B0:2135	Ugh... Damn it...
+B0:2155	Let this be a lesson to you. Never again make free with Ranma darling's name.
+B0:21b4	Oh-ho-ho-ho!
+B0:2243	Oh, no. Not again!
+B0:225d	Why, if it isn't that insolent girl once more.
+B0:2292	Yeah, yeah, just get outta my way.
+B0:22be	You lost to me a moment ago, and so you wish to run away. Is that it?
+B0:22f9	What?! Who's runnin' away?!
+B0:2323	Oh-ho-ho! How unsightly, the howling of a beaten dog.
+B0:235a	Grr... You've been runnin' your mouth long enough... Now you're gonna get it!!
+B0:2396	Do you wish to be hurt again?
+B0:23c1	Shut up and fight!!
+B0:2439	Once I get serious, there's no way I'd lose to the likes of you.
+B0:2490	Huh?|Where'd Kodachi go?
+B0:24bc	She sure is quick to run.
+B0:2513	Did I not tell you so?
+B0:253e	Oh-ho-ho-ho-ho-ho!
+B0:2562	Ohhh-ho-ho-ho-ho!
+B0:2658	Ranma darling, you and I shall build a happy home together.
+B0:2695	Now look...
+B0:26cd	I have punished that insolent girl who was using your name, Ranma darling.
+B0:2715	Tch. So what?
+B0:2739	Now there is no one left to come between us.
+B0:2773	Ranma darling, an insolent girl who uses your name has been violent to me!
+B0:27c3	You're the one who picked the fight.
+B0:27f4	I beg you, Ranma darling, punish that girl with your mighty strength.
+B0:2830	No way.
+B0:2848	But why?
+B0:285d	If only that girl were gone, no one would stand in our way.
+B0:28a7	You just say whatever you like, huh? That does it.
+B0:28da	Get ready, Kodachi!!
+B0:28f4	Ranma clenched his fist.
+B0:2918	R-Ranma darling!|H-how cruel!
+B0:294c	To treat me so, when I adore you this much...
+B0:2985	She's right, Ranma! How could you?
+B0:29b4	What, you're takin' Kodachi's side?
+B0:29e7	Yes, I am! The poor thing!
+B0:2a10	Sob, sob...
+B0:2a42	This is too much to bear!
+B0:2a6b	Kodachi ran off in tears.
+B0:2a9a	That was just mean, Ranma!!
+B0:2ac6	What are you gettin' mad for?
+B0:2aee	Of course I'm mad!|What did you expect?
+B0:2b20	I never thought you could be such a brute, Ranma!
+B0:2b70	I've had it with you!
+B0:2bcf	Akane got angry and left, too.
+B0:2bfe	Hey, Akane!
+B0:2c1b	Beatin' up girls ain't my style.
+B0:2c54	Ranma ran away from Kodachi.
+B0:2c7f	Oh! Ranma darling! Wherever are you going?
+B0:2cbb	Ranma managed to get away from Kodachi.
+B0:2cec	Whew.|What a pain.
+B0:2d13	Huh? Where'd Akane go?

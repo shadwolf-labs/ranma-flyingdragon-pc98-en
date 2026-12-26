@@ -1,0 +1,95 @@
+3E:ce3	Ranma woke up.
+3E:d01	Where am I...?
+3E:d1b	Ranma. Are you awake?
+3E:ec0	Ain't there any other way?
+3E:f18	You won't get away, Ranma!
+3E:f55	Ryoga's gone.
+3E:f83	Huh? There's nobody here.
+3E:fb5	I keep makin' everybody worry about me.
+3E:1045	Ryoga's lyin' there, all beat up.
+3E:1086	The old ghoul's gettin' ready to leave.
+3E:12f8	Now we're in trouble.
+3E:1336	Awake at last, are you?
+3E:1366	The Hiryu Shoten Ha... What a fearsome technique.
+3E:13b3	What a fearsome technique.
+3E:13e1	To think that a chill of terror could launch a punch of icy air.
+3E:142b	Well, it's about time we went down the mountain.
+3E:1491	Back to town, as fast as we can.
+3E:14c9	What are you dawdling for?!|Hurry up, Ranma, we're leaving.
+3E:153d	Ryoga's up and vanished.
+3E:1577	Isn't there some way to make Ran-chan strong again?
+3E:15cd	What's goin' on? You and Ryoga came flyin' in here, all beat up.
+3E:162a	Ran-chan, are you all right now?
+3E:1660	So that's why you had to get a heart of ice and a body of ice, Ran-chan.
+3E:16bd	Sleep well, Ryoga?
+3E:16e9	What's this about him jumpin' you, Akane?
+3E:171c	I told you, that was one of Ranma's lies...
+3E:1748	With his strength gone, Ran-chan could never pin down a girl as brawny as Akane.
+3E:17ba	Which means...
+3E:17d8	Akane!!|You seduced Ran-chan, didn't you!!
+3E:1851	Ran-chan can finally get his old strength back.
+3E:18a6	Ukyo started getting ready to leave.
+3E:18e0	Ran-chan, we're leavin' without ya!
+3E:193d	It may be hopeless now...
+3E:1977	I thought Ryoga would be the perfect opponent, but in that state...
+3E:19c7	You're in the tent.
+3E:19f5	Son-in-law, that was a splendid Hiryu Shoten Ha.
+3E:1a23	So it wasn't a dream.
+3E:1a75	The Hiryu Shoten Ha...
+3E:1a99	...is a demon fist that uses the difference between hot and cold.
+3E:1ad1	Draw an opponent with a battle aura into the spiral step, and it makes a whirl of hot aura.
+3E:1b37	Into that, you send a punch of icy air.
+3E:1b6d	Pushed by the cold, the hot aura soars up as a rising current.
+3E:1bbb	And so a tornado is born, like a dragon climbing to the sky.
+3E:1bf4	That is why you had to train with someone who fights with a hotter temper.
+3E:1c7a	Yes, and what settled it was that blow of icy air.
+3E:1cb4	Right, that last punch!
+3E:1ce6	Indeed. That icy blow through the heart of the hot whirl completed the Hiryu Shoten Ha.
+3E:1d54	That's my son-in-law.
+3E:1d7e	Well, let's go back to town.
+3E:1db8	Well, time to pack up.
+3E:1e03	Oh, that Ryoga!
+3E:1e35	Now we've run out of training partners.
+3E:1e83	You fought Ryoga, and then you passed out.
+3E:1eb3	Oh, yeah!
+3E:1ecd	What happened with the Hiryu Shoten Ha?!
+3E:1f0e	Are you all right now?
+3E:1f36	Ryoga had you cornered, and the punch you threw completed the Hiryu Shoten Ha.
+3E:1fa4	Ryoga, you're awake.
+3E:1ff6	Why would I seduce HIM?!
+3E:2016	Like I'd ever try to seduce an uncute girl like her!
+3E:2060	What?! Well, excuse me for not being cute!!
+3E:20c5	Hey, Ryoga.
+3E:20d8	Ryoga doesn't wake up.
+3E:2108	When Ryoga really had me cornered, a chill ran right through me.
+3E:2148	And that chill's what let me throw a punch of icy air.
+3E:2184	Thanks, Ryoga!
+3E:219d	But Ryoga doesn't move.
+3E:21d1	Thank you, Ryoga...
+3E:21f3	Now go on to the next world and rest in peace.
+3E:221e	Ryoga woke up.
+3E:2240	Wa-ha-ha-ha! Just kiddin'! It was a joke, a joke!!
+3E:226c	A joke?!
+3E:22ca	Why, you...!!|You jumped Akane as a JOKE?!
+3E:2311	Y-you're still on about that...?
+3E:233d	I'll rest in peace...
+3E:2361	...AFTER I've sent you to the next world!!
+3E:23c0	I'll send you to the next world!
+3E:23e2	Ryoga chased after Ranma.
+3E:2416	I won't forgive you for insulting Akane!
+3E:2457	Wham!
+3E:2474	Pow!
+3E:248e	Well, Son-in-law, shall we go home?
+3E:24b2	Back to town, as fast as we can.
+3E:24d4	Ran-chan can finally get his old strength back.
+3E:250f	Ukyo started getting ready to leave.
+3E:2535	Let's hurry back to town.
+3E:2552	Akane started getting ready to leave, too.
+3E:2578	This will finish you!!
+3E:2597	Hey, wait for me, everybody!!
+3E:25bb	Take that! And that!!
+3E:2601	What are you dawdling for?!|Hurry up, Ranma, we're leaving.
+3E:2641	Hurry up, or we'll leave without you!
+3E:2676	Ran-chan, we're leavin' without ya!
+3E:26a2	Ranma and the others headed back to town to defeat Happosai with the Hiryu Shoten Ha.
+3E:32ff	Ranma and the others headed back to town to defeat Happosai with the Hiryu Shoten Ha.

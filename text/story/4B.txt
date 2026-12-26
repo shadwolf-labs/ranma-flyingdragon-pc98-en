@@ -1,0 +1,74 @@
+4B:cb6	This is Ranma's room.
+4B:cd8	Ranma's room.
+4B:d1b	I'm sure I left it around here somewhere...
+4B:d48	Ranma rummages through the dresser.
+4B:d76	Aha! Found it!
+4B:d8d	Ranma got ????.
+4B:fd4	C-calm down and think this through...
+4B:1015	I gotta challenge the old freak.
+4B:1068	With this, I can beat the old freak!!
+4B:108f	Ranma is brimming with confidence.
+4B:10e6	Ranma is brimming with confidence.
+4B:1101	Just then, Akane came in.
+4B:114f	Akane is here, but Ranma is too wrapped up in himself to notice.
+4B:119b	Is the old freak hidin' in here?
+4B:11d7	Let's see... If anything looks fishy, it's...
+4B:1214	Last time he was in the backpack.
+4B:124e	Think he's in this room again?
+4B:1276	Let's have a look.
+4B:129d	Happosai is already gone.
+4B:13d2	Pop's futon and mine. Nothin' strange about 'em.
+4B:1411	Hey! Come on out, you old freak!
+4B:1433	You in there?
+4B:144a	Whap! Whap!
+4B:1463	Ukyo gave the futons a good beating, but nobody was hiding there.
+4B:14be	Nothin' in here but spare clothes.
+4B:14e9	He could be in here.
+4B:1506	Ranma pulled out one dresser drawer after another, but nobody was there.
+4B:156e	Huh?! Did that backpack just move...?
+4B:15d6	What's up, Ran-chan? Why are you staring at that backpack...?
+4B:162a	Hey, you old freak!|You're in the backpack, ain't ya!
+4B:1657	Heh heh heh! You found me out, eh?
+4B:1688	Happosai popped out of the backpack.
+4B:1738	I ain't fallin' for the same trick twice!
+4B:1759	Ranma stomped on the backpack.
+4B:177e	Pfff!
+4B:178f	The air went out of the empty backpack.
+4B:17c1	Figures. He ain't here.
+4B:17ed	He's not in the backpack.
+4B:18cc	Feast your eyes on this!
+4B:1940	Aah!!
+4B:194f	G u l p !
+4B:1979	Ahh, that hit the spot. Now, what was it you wanted me to read?
+4B:19b1	He ate it without readin' it...
+4B:19fb	It's still too early for that!
+4B:1b0b	I heard you yelling that you can win. What's going on?
+4B:1b3b	Oh, A-Akane.
+4B:1b61	I found a way to beat the old freak!
+4B:1b8b	What? Really?
+4B:1bb7	Is there really a way to beat him?
+4B:1beb	You bet!
+4B:1c0b	What is it?
+4B:1c27	Now all I gotta do is duel the old freak!
+4B:1c49	Hey, Ranma! I'm talking to you!
+4B:1c75	I'll call him out to the school and beat the stuffing out of him!!
+4B:1caf	I'm asking you HOW you're going to win!
+4B:1ce1	Honestly! He never tells me anything.
+4B:1d0f	Now all I gotta do is duel the old freak.
+4B:1db5	Think the old man's in here?
+4B:1de5	...... Ran-chan, can't you do something about this old man?
+4B:1e2c	If I could, I wouldn't be in this mess!
+4B:1e64	Hurry up and hit the old man with that challenge!
+4B:1ea8	I went and wrote that challenge in sauce, and he ate it without reading it!
+4B:1ef2	I'm gonna grill him good!
+4B:1f1c	After I went to the trouble of making that okonomiyaki!
+4B:1f67	He was in this room just a while ago, wasn't he?
+4B:1fb5	Wonder if he's in here.
+4B:1fd9	That old freak! Where is he?!
+4B:202a	Hey, you old freak!
+4B:2044	How ever did you know?
+4B:206e	I've no time to waste on you, but...
+4B:20a2	What is that lovely smell?
+4B:2106	Mmm! Yummy, yummy!
+4B:2132	Ha ha ha! Farewell!
+4B:215b	Happosai ran away.

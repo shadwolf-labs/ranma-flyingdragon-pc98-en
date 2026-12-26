@@ -1,0 +1,183 @@
+36:fe1	Who else is left for me to fight?!
+36:1011	It's Ryoga!
+36:102f	Hey! You are in the middle of training.
+36:105b	I'm in the middle of training. I ain't got time to dawdle.
+36:1103	Everybody's back at the camp, too.
+36:1141	Everybody's here.
+36:116b	Everybody's waitin' at the camp.
+36:11a7	Everybody's watchin' me. They look worried.
+36:11e1	Haha, they're all watchin' me.
+36:1215	I'm in trouble.
+36:123b	I'm in trouble. There's nobody left to train with!
+36:127d	There's Ryoga.
+36:12a7	Ryoga's comin' at me with his fists flyin'.
+36:12df	Ryoga's stopped movin'.
+36:1468	Ranma gazed at the tree branch.
+36:148b	A tree branch. Just the right size for swingin' around.
+36:158a	Hurry up and find yourself a training partner!
+36:15c2	What are you dawdling for? Get going!
+36:160b	How did it go?
+36:164a	Did it work out?
+36:1676	Isn't there anybody else?
+36:16ae	What's wrong, Ranma?
+36:16d8	So it was no good after all.
+36:1710	Hey, Ranma!! Have you given up already?!
+36:1743	No way! I'm just gettin' started.
+36:1775	I'll do anything to get my old body back!
+36:17ab	Ranma! Don't you go turning delinquent on me!
+36:17d9	Oh, give me a break.
+36:180d	So, did it work out?
+36:1853	That leaves....
+36:1881	Ryoga, my boy, what brings you here?
+36:18b7	Give it all you've got, Ranma!
+36:18eb	Ranma is letting Ryoga's attacks slide right past him.
+36:1919	Hit him, Ranma! Hit him, hit him! Let him have it!
+36:195b	Hmmm. I can't bear to watch a fight that's nothing but running away.
+36:199e	What's the matter?
+36:19cc	What in the world is the matter?!
+36:1a1f	Kuno? Wouldn't he still be somewhere close by?
+36:1a60	Mousse can't have gone far yet, either.
+36:1aa6	How'd it go, Ran-chan?
+36:1ac8	Well, I found Kuno all right, but....
+36:1b01	He won't give me the time of day.
+36:1b33	That's weird. He's the one who came after you before.
+36:1b6d	Looks like my spiral step made him dizzy.
+36:1b9d	What a hopeless guy.
+36:1bcb	We can't be picky about training partners now, you know.
+36:1c13	Too bad, Ran-chan.
+36:1c37	Man, this is bad.
+36:1c5d	Maybe Kuno's just no good as an opponent after all?
+36:1cd7	I found Mousse, but looks like he's got nothing but Shampoo on his mind.
+36:1d3f	He went chasing down the mountain after Shampoo.
+36:1d92	Things never go the way you want, do they?
+36:1dca	Ran-chan, where are you off to, looking like a girl?
+36:1df8	Oh, just somewhere.
+36:1e35	Kuno's no use as an opponent at all.
+36:1e6b	There's nobody left who can take you on, Ran-chan.
+36:1eb9	Does this mean you can't get strong again, Ran-chan?
+36:1f51	That's it! Ryoga'd make a great training partner.
+36:1f8b	Go get him, Ran-chan!
+36:1fbf	Ranma is letting Ryoga's attacks slide right past him.
+36:1fed	Ran-chan's keeping his cool. There's no heat in his battle aura.
+36:2036	There's no heat from his battle aura at all.
+36:2068	What's wrong, Granny?
+36:209a	Ryoga's not letting out his battle aura?
+36:20e9	We must find you a training partner somehow.
+36:2129	Even that lot may be better than nobody at all.
+36:2179	Now all we need is a training partner.
+36:21c8	Did you get any training done?
+36:21f6	Hmm, this is a problem.
+36:222c	How did it go?
+36:2254	So Mousse was no good after all?
+36:2290	What? Shampoo was here as well?
+36:22d4	Oh? And what are you planning to do in that body, Son-in-law...?
+36:230c	Hahaha....
+36:234b	So, what did your training bring you?
+36:2375	Well, it was no good.
+36:23a5	So Kuno was not up to the task after all.
+36:23d7	It's his personality that's the problem!
+36:2401	And with Mousse gone as well...
+36:243d	I suppose this is the end of your training?
+36:2467	What're you talkin' about, old ghoul?! I'm never gonna quit!!
+36:24b5	But if there is nobody to train with, you have no choice but to give up.
+36:250b	Just then, a man's voice came from behind Ranma and the others.
+36:2546	I can't guarantee Ranma will live through it.....
+36:2586	But if that's all right with you, I'll be his opponent.
+36:25dc	R-Ryoga!
+36:26b5	It seems heaven is on your side, Son-in-law.
+36:26ef	Ryoga will make a perfect training partner.
+36:2769	The second stage of the Hiryu Shoten Ha is to develop a body of ice.
+36:279f	A body of ice?
+36:27cc	Listen well. A body of ice must not give off even the slightest heat of a battle aura.
+36:2818	Your goal is to gain a cold aura.
+36:285b	Understood, Ryoga? You, on the other hand, must not hold back in the least!
+36:289d	Then let the training begin.
+36:28dc	Ryoga swung at Ranma.
+36:2900	No striking back, Son-in-law! Let him miss you by a hair!
+36:2949	Ranma is letting Ryoga's attacks slide right past him.
+36:2977	Don't get hot! Keep your body like ice, and lure him into the spiral!
+36:29be	Ryoga!! You fool!!
+36:29f6	Whack!
+36:2a07	Cologne hit Ryoga with her staff.
+36:2a6b	The dragon soars to the sky on the battle aura of its opponent.
+36:2aa2	Unless Ryoga gets serious and lets out his battle aura, this isn't training. It's just a spiral dance!
+36:2b0b	If Ryoga won't let out his battle aura, we'll get nowhere with this training!
+36:2b66	If you could fight Kuno, that might do the trick.
+36:2bae	Good point.
+36:2bd0	Kuno should be somewhere close by.
+36:2c26	Did you find anybody?
+36:2c54	I found Kuno, but he won't take me on.
+36:2c98	So it didn't work.
+36:2cc2	Why don't you just make him mad?
+36:2cf0	How?
+36:2d16	Figure that out for yourself!
+36:2d71	Just make him mad, whether he likes it or not.
+36:2db5	How did it go?
+36:2dcd	Well, I got him mad enough to fight, but...
+36:2e07	He just bops me on the head. He won't fight me seriously.
+36:2e55	So it didn't work.
+36:2ea7	............This is a problem.
+36:2ef5	You look down, Ranma.
+36:2f23	You know, Kuno is fairly strong, too, but...
+36:2f69	Isn't there some way to get Kuno in the mood to fight?
+36:2fa4	In the mood, huh...
+36:2fe1	Did it go wrong, Ranma?
+36:2fff	What did you expect?!
+36:302b	Haha.
+36:303d	So it didn't work after all?
+36:305d	Showin' up in front of Kuno as a girl is suicide!
+36:30a3	I guess that was wishful thinking.
+36:30e3	I could be your training partner, if you like.
+36:3113	No way! I can't use my moves on a girl.
+36:3152	What are we going to do, Ranma?
+36:318a	Ryoga!
+36:31ae	I wonder if he got lost again.....
+36:31ee	It's finally time to train.
+36:321a	A body of ice? What in the world does that mean?
+36:3255	Gain a cold aura?
+36:3287	Ranma is moving in a spiral.
+36:32ab	W-wow!!
+36:32db	Ranma's making a perfect spiral!!
+36:3317	What is it? Ranma's moves are perfect.
+36:3357	Ryoga, what's the matter with you?
+36:33b4	You came all this way just for me...?
+36:33e0	It's nothing like that!
+36:340e	Ryoga, help me train.
+36:342c	I guess I'm stuck with it, the way things turned out.
+36:346b	You don't have to tell me...
+36:348b	I'm going to fight to kill!!
+36:34aa	Ryoga threw himself at Ranma.
+36:34d0	Just what I want...
+36:3505	The training of Ranma and Ryoga has begun.
+36:35e4	Grr...
+36:3618	If it goes on like this...
+36:3636	I'll breeze right through the second stage!
+36:3676	What was that for?!
+36:3690	I told you not to hold back!
+36:36b9	What? When did I ever hold back...?
+36:36ff	When did I ever hold back...?
+36:3731	I'm fighting for real...
+36:376c	Ryoga stopped in his tracks.
+36:37dc	Ryoga!
+36:37e9	Bonk!
+36:37f6	Ranma hit Ryoga.
+36:384c	You birdbrain!!
+36:385d	Bop!
+36:3885	You closet pervert!
+36:38c4	You pig.
+36:38fd	Bonk! Bonk! Bop!
+36:3916	Ranma hit Ryoga again and again.
+36:3964	Well? Do you feel like fightin' yet?
+36:39a4	You're so weak, Ranma, your punches don't hurt. They don't even tickle.
+36:39e6	And you can call me any name you like. To me it's just a loser's whining.
+36:3a48	Wh-what's wrong with you, Ryoga?! Hit me like you mean it!
+36:3a7d	Heh...
+36:3a93	Forgive me, Ranma!!
+36:3aad	What's with you?!
+36:3ad7	It seems that I'm...
+36:3b10	A far kinder and more sentimental guy than I ever knew...
+36:3b44	I'm just too gentle to get serious with a Ranma who's gone so weak!!
+36:3b90	Why, youuuu!
+36:3ba8	Laugh at my soft heart if you must!!
+36:3bc9	Ryoga walked away.
+36:3beb	Come back here, you idiot!!

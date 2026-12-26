@@ -1,0 +1,53 @@
+4E:cad	The firecrackers I took off Pop.
+4E:cdd	I've had it with him wakin' me up with these every time.
+4E:d13	This ain't the time to use 'em.
+4E:d5c	What'd I bring this thing for?
+4E:d93	I'm all set!
+4E:daf	It's here for when things get serious.
+4E:de8	It's no use right now.
+4E:e75	This one's my last resort!
+4E:e9f	I'll keep it somewhere safe for now.
+4E:ed0	Now!!
+4E:ee3	Ranma threw the okonomiyaki Akane had made at Happosai.
+4E:f27	Akane's very own home cooking!
+4E:f4c	Crunch...
+4E:f88	Hm?|Mmgh! Gghhh!!|Gyegegegegeh!|Ogogogogoh!!|Aghaghaghagh!!
+4E:fde	R-Ranma, you coward!|To stoop to poison...
+4E:101b	What do you mean, POISON?!
+4E:1037	I-if it wasn't poison, then what did you feed me?
+4E:1068	Happosai read the letter of challenge on Akane's creepy okonomiyaki.
+4E:10bc	Hmph. You just don't know when to quit, do you...?
+4E:10f2	If you can beat Ran-chan, I'll give you a year's worth of okonomiyaki!!
+4E:1133	Oh, goody! A year's worth of okonomiyaki!
+4E:1161	Enjoy it while you can, you old freak.
+4E:118a	And so the final duel between Ranma and Happosai was set.
+4E:11eb	The old freak's watchin' TV.
+4E:1236	All he ever does is watch TV.
+4E:126a	The old freak's glarin' at us.
+4E:12a4	Damn it!|He's watchin' TV again.
+4E:12f3	Akane and Ukyo are cooking okonomiyaki.
+4E:1335	The old freak's not in this room.
+4E:136f	Akane's still cookin' her okonomiyaki.
+4E:13b5	Ranma peeked at Akane's okonomiyaki.
+4E:13e3	Wh-what?|What are you staring at?
+4E:140e	Th-this is...
+4E:142e	Does it look that delicious?
+4E:144e	N-no way!
+4E:1474	The old freak ain't here.
+4E:14e6	Ranma peeked at Ukyo's okonomiyaki.
+4E:151a	You're making me blush, staring like that!
+4E:1548	I know just how you feel, Ran-chan.
+4E:157a	Huh? You're gettin' the wrong idea!
+4E:159e	What do you two think you're DOING?!
+4E:15df	Akane and Ukyo are cooking okonomiyaki.
+4E:1627	The old freak ain't here.
+4E:169d	Ucchan's not lookin' so good.
+4E:16d5	I bet the old freak's lurkin' around, waitin' for a chance at the okonomiyaki...
+4E:172d	Heeey, you old freak!!|Come and get some of Akane's homemade okonomiyaki!!
+4E:177a	Oh, Akaaane!
+4E:1798	Here he comes!
+4E:17f8	All right! There you are, you old freak!
+4E:182a	It's the old freak!
+4E:1915	Aw, enough already!
+4E:1936	Ranma angrily switched off the TV.
+4E:19b5	The TV's off.

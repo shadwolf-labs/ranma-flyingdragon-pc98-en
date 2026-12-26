@@ -1,0 +1,13 @@
+00:e9	Start a new game
+00:ff	Continue
+00:115	Meet the characters
+05:17f8	Punch
+05:1802	Kick
+05:180c	Leg Sweep
+05:1816	Chestnut Fist
+05:1820	Dodge Sideways
+05:182a	Dodge Back
+05:1834	Duck
+05:183e	Footwork
+05:1848	Punch
+05:188c	Ranma throws a punch.

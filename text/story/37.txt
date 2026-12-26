@@ -1,0 +1,169 @@
+37:c92	This is Mugwort Valley.
+37:cb0	Mugwort Valley.
+37:d1e	Ahh, here we are! Mugwort Valley!
+37:d81	There's Pop.
+37:dea	Hey, Pop! Sorry to keep you waitin'!
+37:e59	The okonomiyaki's ready!
+37:fa7	Hey! Where do you think you're going?!
+37:fd5	I can't move with a rock this heavy on top of me.
+37:1017	This rock's so heavy I can't move!
+37:103f	Damn! I'm gonna get squashed at this rate.
+37:1074	All right...
+37:108c	Hnnngh! Take this, you stupid rock!
+37:10cf	Ranma used every last bit of his strength and lifted the rock over his head.
+37:110b	Ohh!
+37:111f	Nngh...
+37:1147	Oh...?
+37:115d	Heavy...
+37:1184	Splat!
+37:119a	So it was no good after all...
+37:11b9	Ranma passed out.
+37:121c	Hey! No wandering around during a meal!
+37:1250	I gotta ask Pop about that technique.
+37:127e	Eat some more, Ran-chan!
+37:12ac	Won't you hear me out?
+37:12cc	No, I'm listenin'.
+37:12f0	I gotta see the old ghoul's technique.
+37:1326	I'm gonna master the Hiryu Shoten Ha!!
+37:138f	There's smoke comin' from the grass on top of the rocks.
+37:13d3	Man, it's hot here.
+37:1407	Pop's waitin' for me. He looks mad.
+37:1443	Pop's standin' next to a Moxa Rock.
+37:147b	It's hot and it's heavy!! What's with this rock?!
+37:14ba	I'm gonna get squashed at this rate.
+37:14f4	This rock weighs a ton!
+37:1522	My back's burnin' up!
+37:1552	This ain't funny! Two of these rocks on top of me, and I'm a pancake!
+37:15ad	The okonomiyaki's sizzlin' away on the Moxa Rock stove.
+37:15f8	Some fried noodles would be nice, too...
+37:1638	Pop looks serious for once.
+37:1676	If you look closely, Pop's got seaweed flakes all around his mouth.
+37:16c8	Pop's eatin' his okonomiyaki without a word.
+37:1710	The old ghoul's eatin' okonomiyaki.
+37:1750	The old ghoul's standin' there.
+37:1782	The old ghoul's movin' like she's dancin'.
+37:17c1	The old ghoul dodged our attacks with some fancy footwork.
+37:1a33	The mugwort covering these rocks is burning. It turns them into natural moxa.
+37:1a6f	Moxa, you say?
+37:1a87	Those burning rocks are called "Moxa Rocks."
+37:1acc	This is where you will train, Ranma. Prepare yourself.
+37:1b15	What kinda training can I do in a place like this?
+37:1b66	What do you call that body?!
+37:1b82	Huh?
+37:1b92	You're still a girl! Go and turn back into a man at once!
+37:1c01	Hurry up and turn back into a man!
+37:1c25	I'm only like this 'cause you shoved me, Pop!
+37:1c61	Enough! Get going!
+37:1c9e	You're here at last, Ranma. Are you prepared?!
+37:1cdd	Prepared for what?
+37:1cfd	For this!!
+37:1d35	Gah! What're you doin'?!
+37:1d6f	What's the big idea, Pop?!
+37:1d93	This Moxa Rock is going to cure you.
+37:1dd3	Urrrgh... Get this rock off me!
+37:1e03	Endure it, Ranma, if you want to be strong again!
+37:1e3b	What the heck is this supposed to do?!
+37:1e71	The Moxa Rocks of Mugwort Valley are always hot from the earth below. They work just like moxibustion.
+37:1ebb	They are said to cure every ailment.
+37:1eeb	Above all, backache in monkeys.
+37:1f19	Sprains in bears.
+37:1f45	Difficult births in deer...
+37:1f89	So they're bound to cure your weakness as well.
+37:1fb7	Wh-what?! What kinda cure is that?!
+37:2002	Pop! Get this rock off me!
+37:202e	No! Endure it, Ranma.
+37:2068	It's certainly taking its time to work, though.
+37:20ac	Let's see, why don't I add another rock?
+37:20d9	Genma brought over another Moxa Rock.
+37:210b	Wh-what're you doin'?!
+37:2139	Stop! You're squashin' me!
+37:2164	Endure it, Ranma.
+37:2208	Ohh, now that looks delicious.
+37:2242	Let's dig in right away.
+37:2261	Ranma and the others began to eat their okonomiyaki.
+37:22aa	So those Moxa Rocks were good for nothin' after all.
+37:22e6	That's not true, Ranma.
+37:230a	How come?
+37:2320	As you can see, they're very good for cooking okonomiyaki.
+37:239d	Munch, munch, munch.
+37:23b6	Genma is eating okonomiyaki.
+37:23f0	I think it's time we looked at this constructively.
+37:2426	Constructively?
+37:2453	Our only choice is to steal the Master's body chart of evil moxibustion.
+37:24c7	There is a technique. Just one.
+37:24e9	For real, Pop?!
+37:252a	Teach me that technique, Pop!
+37:254e	Ranma...
+37:2564	Can you do it? This technique is hard! It is painful!
+37:25aa	Urk. Maybe I'll pass after all.
+37:25d1	So this technique is too hard for you, Ranma...
+37:260f	Are you really sure?!
+37:263f	I'll pass.
+37:2657	What a pity. So this technique is too hard for you, Ranma...
+37:269e	I'll do anything! If it means I can beat the old freak...
+37:26d3	If you insist, I shall pass it on to you.
+37:26fb	The secret technique of the Saotome School of Anything-Goes Martial Arts: Crouch of the Wild Tiger!
+37:272a	Crouch of the Wild Tiger...?!
+37:275c	Take your stance!
+37:2780	Both hands on the ground!!
+37:27a0	Then face your target, and...
+37:27d6	I'm sorry!|I'm sorry!|I'm sorry!
+37:283e	This technique was inspired by a wild tiger that fell off a cliff and was trying to bear the pain...
+37:288a	Don't give a fancy name to plain old grovelin'!
+37:2917	Munch, munch, munch.
+37:292c	...Just then, Cologne appeared.
+37:295a	You seem to be having a hard time, Son-in-law.
+37:2986	Old ghoul!
+37:29fd	That was quick of you.
+37:2a27	You mean there's a way for even this weakling Ranma to win?
+37:2a7c	Ohh! That sounds like quite a technique!
+37:2ab2	The name sounds every bit as mighty as the Crouch of the Wild Tiger!
+37:2b15	Ranma, if anyone can help you, it's Cologne, with all the wisdom of her three thousand years.
+37:2b71	Well then, don't mind if I do!!
+37:2b9d	Hiyaaa!
+37:2bed	These rocks are so hot, Ran-chan, I can cook okonomiyaki without a fire.
+37:2c3c	That's Ucchan for you. You've got the eye of a pro.
+37:2c73	Oh, stop it, you're making me blush.
+37:2ca5	When it comes to okonomiyaki, just leave it to me.
+37:2ce5	Let's go someplace else, too.
+37:2d1b	Ran-chan, is your body holding up okay?
+37:2d4e	Yeah, more or less.
+37:2d82	Eat all you want!
+37:2da0	Man, I'm starvin'.
+37:2dce	Ran-chan, want some mayonnaise?
+37:2dfa	Sure, I'll take some.
+37:2e20	Eat all you want!
+37:2e54	So in the end it was no use as training?
+37:2e84	It was a total disaster.
+37:2eb6	There's a way?
+37:2ee6	But we came here because he can't do that, didn't we...?
+37:2f2c	What kind of technique could Ran-chan use when he's this weak?
+37:2f81	You can't beat that old man, Ran-chan, not as weak as you are now.
+37:2fc9	You're back, Granny?
+37:2ffb	Ran-chan, do what Granny tells you.
+37:3045	I bet Granny's the only one who's got a plan to stand up to that old man.
+37:30a9	Well, if that's how it is...
+37:30db	Hyaaah!
+37:317a	Good thing you came so soon, old ghoul.
+37:31aa	Now, now, hear me out.
+37:31ea	There is just one technique that is perfect for you as weak as you are, Son-in-law.
+37:3226	What?!
+37:3246	That technique is the Hiryu Shoten Ha, the Flying Dragon Ascending Blast!
+37:3268	Hiryu... Shoten Ha?
+37:32a5	That technique is the Hiryu Shoten Ha!
+37:32d5	This ain't gonna be about some dragon that fell outta the sky and knocked itself out, is it?
+37:331f	Enough theory.
+37:333b	Come at me, all three of you at once.
+37:33a1	Come on, attack me.
+37:33d3	Don't hold back.
+37:33eb	The stronger the opponent, the more destructive the Hiryu Shoten Ha becomes.
+37:3427	The stronger... the opponent...?
+37:3479	Don't you hold back!
+37:34a1	Ranma and the others attacked Cologne.
+37:34df	The old ghoul's dodgin' everybody's attacks like she's dancin'!
+37:355c	Come at me like you mean it!
+37:3587	Cologne dodged the attacks of Ranma and the others with elegant steps.
+37:35f4	Hah!!
+37:3605	Cologne thrust up her fist.
+37:3650	Rrrrrumble...
+37:3667	The earth shook, and Ranma was blown high into the air.

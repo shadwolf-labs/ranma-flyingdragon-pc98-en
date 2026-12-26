@@ -1,0 +1,14 @@
+46:cb6	This is the front of Ucchan's, the okonomiyaki restaurant.
+46:ce6	In front of Ucchan's.
+46:e69	The door's shut.
+46:e8b	Maybe she ain't open yet.
+46:eb3	Mmm, I can smell okonomiyaki cookin' in there.
+46:efc	Huh...?
+46:f11	Suddenly the door opened.
+46:f31	I knew it was you, Ran-chan!
+46:f51	Don't just stand there, honey. Come on in!
+46:fcd	I may be weak, but I can't live off Ucchan for the rest of my life.
+46:102b	Mmm, that okonomiyaki in there sure smells good.
+46:105f	Grrr-rumble-rumble...
+46:1081	Guess my stomach don't care how I feel.
+46:10c1	I'm never gonna be strong like I used to be...

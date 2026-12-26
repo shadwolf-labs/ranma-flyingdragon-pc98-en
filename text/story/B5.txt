@@ -1,0 +1,83 @@
+B5:d26	I see you've come around.
+B5:d45	Oh, Doc.
+B5:d94	Doctor, Ranma is...|Ranma's become weak.
+B5:dd3	Weak?
+B5:deb	He doesn't stand a chance against people he's always beaten before.
+B5:e38	Hmmmmm.
+B5:e54	Dr. Tofu, can you tell what's wrong?
+B5:e7f	Hm!
+B5:e9b	Dr. Tofu found the mark of a moxa burn on Ranma's back.
+B5:ed4	This burn mark...!!
+B5:ef4	What is it?
+B5:f12	They say it died out a hundred years ago...
+B5:f41	The Weakness Moxibustion!!
+B5:f5b	Weakness Moxibustion?
+B5:f97	According to the ancient texts, whoever receives this burn, even the greatest master of martial arts...
+B5:feb	...becomes as feeble as a newborn babe. It's a legendary, evil form of moxibustion.
+B5:1039	Hey, then that thing before...
+B5:105d	B-but there's a way to cure it, isn't there?
+B5:108e	If we had the body chart that describes the Weakness Moxibustion, it should also show the point that undoes it.
+B5:10f7	Then the old freak who burned me has gotta have that body chart.
+B5:113f	Damn it! I'm gonna catch that old freak!
+B5:1175	Ranma dashed out of the Ono Clinic.
+B5:140c	Hello, back again, I see.
+B5:1429	I'm lookin' for Happosai.
+B5:144d	Hmm. I haven't seen him around here, though.
+B5:1483	I see. Sorry to bother you at work, Doc.
+B5:14be	Not at all. Come by again if anything happens.
+B5:14ee	I will, thanks. See ya.
+B5:1715	It's Doc Tofu's examination room.
+B5:1b7f	Doctor, thank you for always helping us.
+B5:1bcf	Doctor, do you know where Ryoga is?
+B5:1bf8	I haven't seen him today.
+B5:1c21	I wonder where Ryoga could be.
+B5:1c5d	Doctor, it looks like somebody took a puppy away.
+B5:1ca3	We have to find that puppy, and fast.
+B5:1cd0	What?! You have an idea, Doctor?
+B5:1d0e	Have you seen Mr. Saotome?
+B5:1d46	Thank you very much, Doctor.
+B5:1d82	Doctor, we're looking for Happosai.
+B5:1e11	Yeah, I'm fine now.
+B5:1ead	Thanks for takin' care of Ran-chan.
+B5:1eeb	This dog here is Ryoga's.
+B5:1f0d	Oh? That's an unusual dog.
+B5:1f2d	Her name's Shirokuro.
+B5:1f5b	She's got puppies, too.
+B5:1f79	My, aren't they cute.
+B5:1f99	Aren't they, though?
+B5:1fc0	Somebody went and took one of the puppies.
+B5:1ff6	What do we do, Ran-chan?
+B5:2021	What is it, Doc?
+B5:204c	Doc, we're lookin' for a great big panda. Seen one?
+B5:208a	Ran-chan, let's go look for him.
+B5:20bd	Doc, you heard anything about old Happosai?
+B5:20f2	Hmm, I'm afraid not.
+B5:2114	Where could he be?
+B5:2143	Ran-chan, are you okay?
+B5:216c	Are you okay?
+B5:21de	Whine...
+B5:2320	Doc, I'm lookin' for Ryoga...
+B5:2353	Knowing where Ryoga is? That's a next to impossible feat.
+B5:238a	Yeah, he's got no sense of direction.
+B5:23d7	If you're ever in trouble, come back again.
+B5:241b	I'm lookin' for whoever ran off with a puppy...
+B5:2456	Somebody who came by here with a puppy, you say?
+B5:248a	Do you know anyone?
+B5:24a4	Oh, of course!
+B5:24da	Speaking of people with puppies...
+B5:24fb	Huh?! You know who it is?
+B5:251f	The only ones I've seen are you and your friends, Ranma.
+B5:2542	Doc!!
+B5:2558	Sorry, sorry.
+B5:25aa	I wasn't much help, but if you're in trouble, come back again.
+B5:2603	I'm lookin' for my pop.
+B5:2627	Mr. Saotome... The panda, you mean?
+B5:2651	Yeah, that's right.
+B5:2679	Yes, I saw him. He was walking toward the residential street just a while ago.
+B5:26bd	What?!
+B5:26ce	I must say, he does stand out when he's a panda.
+B5:2759	Was that any help?
+B5:2774	Yeah. Thanks a lot.
+B5:27b0	Have you seen Happosai around here?
+B5:27e4	Hmm, no, I haven't.
+B5:28ad	Thanks for everything, Doc.

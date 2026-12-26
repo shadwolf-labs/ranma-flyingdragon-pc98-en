@@ -1,0 +1,164 @@
+39:c92	You are in the woods.
+39:caa	The woods.
+39:d35	Ka-boooom!
+39:d50	Ranma came falling out of the sky.
+39:d8a	I gotta get the old ghoul to teach me.
+39:f68	Oww, I hurt all over!
+39:f9f	What's Shampoo doin' out here?
+39:fdf	Hey! Shampoo, let go of me!
+39:ffe	Ranma can't get away.
+39:1026	Mousse is hugging Ranma so tight he can't move.
+39:105c	What's wrong?
+39:1088	What did Ucchan come here for?
+39:10ba	What could that be?
+39:1128	These are the woods past the riverbank.
+39:1154	Trees, trees and more trees. Nothin' really stands out.
+39:119a	You can't see very far in these woods.
+39:1202	Ow, ow, ow, ow...
+39:121c	Hey, I'm in the woods.
+39:124e	Still, that Hiryu Shoten Ha...
+39:1272	...Man, what a move!!
+39:12ac	With a move like that, I can beat the old freak!!
+39:1318	Nobody here.
+39:1346	Huh? There's Shampoo.
+39:13ae	Shampoo's standin' there.
+39:13ea	Shampoo won't let go of me.
+39:141e	Mousse is holdin' his head.
+39:1452	Ucchan's standin' there with a mallet in her hand.
+39:1496	Mousse is gone.
+39:14f4	Doesn't look like anybody's here...
+39:1518	Huh? Somebody's comin'!
+39:157c	Here comes Ucchan.
+39:15b0	Ucchan sure looks happy.
+39:15f8	I-It's Akane!
+39:1650	Akane's cryin'.
+39:1680	Akane fell down.
+39:16b0	Akane's already gone.
+39:16e0	That Akane... She ran off.
+39:1721	These are some big woods.
+39:174b	Ain't there anything here?
+39:178a	Now, what should I do?
+39:1862	That's one fine tree.
+39:187b	But it's not like I can take it with me.
+39:18d4	Hey, there's a big branch lyin' here.
+39:190f	Ranma picked up the branch.
+39:195b	I dunno what I'd use it for. Forget it...
+39:1b37	I wonder if there is anything to eat in these woods.
+39:1b71	You would expect a mushroom or two, at the very least.
+39:1ba3	P-Pop, don't even think about it.
+39:1c3e	You can hear the brook babbling. Isn't it romantic?
+39:1c82	And the air's so fresh, too!
+39:1d20	Ran-chan, what were you doin' in a place like this?
+39:1d56	This guy mistook me for Shampoo.
+39:1d9a	Shampoo? She just went down the mountain.
+39:1de0	Shampoo was hoppin' mad. Did somethin' happen?
+39:1e2e	Oh, well. Now Mousse is gone, too.
+39:1e70	What's up?
+39:1eb2	So now you're clean out of trainin' partners, Ran-chan...
+39:1f1a	And that means you can't take over the Tendo Dojo.
+39:1f7a	So your engagement to Akane is off, too!
+39:1fae	What are you talkin' about?
+39:1fde	I'll take care of you for the rest of your life.
+39:2000	You can just take it easy, Ran-chan.
+39:202a	See? You've got no choice but to marry me, honey.
+39:205a	H-Huh?!
+39:2084	Cut it out! I haven't given up all hope yet!!
+39:20ca	You haven't?
+39:20ec	Besides... Take away martial arts, and what's left of me?!
+39:212d	That's fine by me.
+39:2163	I'm proud of my martial arts.
+39:21cb	Ran-chan, you give me goosebumps!
+39:21ef	Hey!
+39:2211	Still... You've been bailin' me out this whole time, Ucchan.
+39:225e	Don't mention it. Anything for you, Ran-chan.
+39:2288	I must look like a total loser.
+39:22c0	But I'm really glad you came, Ucchan.
+39:22f8	Aw, you're makin' me blush.
+39:2322	But why the heck did Akane have to chase me all the way out here?!
+39:2376	I left her behind on purpose, too...
+39:23b4	You left Akane behind on purpose?
+39:23e8	Y-Yeah...
+39:2412	Huh?
+39:2421	Sniff... sob...
+39:243e	Somebody was crying in the woods.
+39:24b5	There's somebody in the woods.
+39:24e3	Akane's cryin'.
+39:2515	Oh! Akane fell flat on her face.
+39:2550	Akane's not here anymore.
+39:2588	How long was Akane standin' there?
+39:25c6	Akane heard what you said, Ran-chan.
+39:263a	Ranma!!
+39:2650	Shampoo, what are you doin' here?
+39:2686	Shampoo worry about Ranma, so follow Great-Grandmother.
+39:26c0	You followed her?
+39:26d8	Shampoo supposed to watch restaurant, but sneak out.
+39:271b	But Shampoo hear what you say just now.
+39:2747	Ranma only need find opponent who fight for real, then Ranma be strong again, yes?
+39:27a1	Lend Shampoo ear a moment.
+39:27bf	What is it?
+39:27db	Mousse here right now. He come to defeat Ranma.
+39:2823	You make Mousse really mad, then use him for practice.
+39:2865	But how do I make him mad?
+39:289d	Like this!
+39:28d0	Shampoo threw her arms around Ranma.
+39:28fc	Sh-Shampoo, cut it out!
+39:291e	Aiyaaa!!
+39:2937	Thud-thud-thud-thud!
+39:294f	Shampoo, what in the world is wrong?!
+39:2985	Yikes!
+39:2a38	Mousse! Ranma suddenly grab Shampoo and hug her!
+39:2a72	What?! Ranmaaa!
+39:2a92	Shampoo!! Don't go makin' stuff up!!
+39:2ac9	Aiyaaa!!
+39:2b29	Whoa!
+39:2b3f	Oh, dear... Mousse no can see good when glasses off.
+39:2b9c	What you talking about?
+39:2bca	You very rude.
+39:2bf2	How rude!
+39:2c18	Ranma very, very rude.
+39:2c44	Shampoo getting in bad mood.
+39:2c9a	That it! Shampoo go home!
+39:2cb5	Shampoo walked away.
+39:2d75	Ranma, what are you doing?!
+39:2da1	Why, you...!! I'll send you to the next world in one blow!
+39:2de8	Here he comes!
+39:2e0c	Die, Ranmaaa!!
+39:2e29	Mousse came flying through the air with a kick.
+39:2e74	Crack! Snap! Crunch!!
+39:2e8f	Mousse missed Ranma by a mile and kicked down a tree.
+39:2eea	Ha ha ha ha! That'll teach you!
+39:2f20	Shampoo, I have laid the scoundrel to rest.
+39:2f4b	Mousse hugged a tree.
+39:2f71	Shampoo, your skin is awfully rough for a girl so young.
+39:2fb7	Mousse is hugging a tree.
+39:2fed	Was that wrong?
+39:2ffe	Mousse let go of the tree and hugged Ranma.
+39:304c	Shampoo... You've grown big-boned since I saw you last.
+39:30af	You've grown so big-boned since I saw you last.
+39:30f3	Shampoo, have you put on weight?
+39:312e	Shampoo, have you gotten sort of manly?
+39:3170	Hey, let go of me!
+39:318a	E-Even your voice is a man's!
+39:31ba	Shampoo, I love you.
+39:31dc	Gaaah!
+39:31eb	Mousse hugged Ranma even tighter.
+39:3227	Shampoo!!
+39:3241	Waaah! Stop it, you idiot!
+39:329c	Waaaaah!!
+39:32e2	Ukyo hit Mousse over the head with a mallet.
+39:337a	Where is Shampoo?
+39:33aa	What? My Shampoo is...
+39:33dc	Shampoo, wait for me!
+39:33ff	Mousse ran off after Shampoo.
+39:34a5	Sniff... sob...!!
+39:34d7	Waaaaah!!
+39:34f2	Akane started to run.
+39:3514	Wait! Akane!
+39:353c	Splat!
+39:354b	Akane got caught on a tree and fell.
+39:3579	Akane!!
+39:3591	Waaah!! My clothes are all torn!
+39:35d9	Wait right there!
+39:35f5	Waaaaah!!
+39:360c	Akane started running again.
+39:3632	H-Hey, wait!

@@ -1,0 +1,98 @@
+# opening
+03:45	And so another long day begins at the Tendo house.
+03:95	In the kitchen, Kasumi is making breakfast for the whole family.
+03:e1	Nabiki seems to have just woken up.
+03:11d	Akane has been out jogging since early this morning.
+03:15f	And as for Ranma...|<F7><F7><F7>He's still asleep, it seems.
+# "Meet the characters": Shampoo
+03:b3f	^Now Shampoo introduce Ranma|and all his friends to you!
+03:c38	^These are friends of Ranma!
+03:cb3	^Ranma is heir of Saotome School.|He is great master of martial arts!
+03:d21	^He is very, very strong!
+03:d8a	^But he have one big weakness:|when he get wet, he turn into girl!
+03:e21	^In China, he fall into spring at Jusenkyo.|Is why he have body like that.
+03:eb8	^But when he is girl,|he not fight nearly so well.
+03:f4d	^Akane is his fiancee.|Parents decide it before they are born.
+03:fb5	^Shampoo never, ever accept this!
+03:1007	^Now he and his father live at Tendo house, eat for free.
+03:1080	^This is Akane Tendo, third daughter of Tendo family.
+03:10cc	^She is daughter of Tendo Dojo.|Parents choose her as fiancee for Ranma.
+03:1155	^She is much against marriage that parents decide.
+03:11c8	^But she always make fuss|over Ranma, whatever he do.
+03:1255	^She say she no like him, but always she is with him.|Shampoo no like that!
+03:12ec	^And here is special secret:|Akane is very, very bad cook!
+03:137d	^This is me, Shampoo!
+03:13e4	^Kyaa! So cute!
+03:1426	^Shampoo definitely make|Ranma her husband!
+03:14ab	^Shampoo have curse from Jusenkyo, too.|When she get wet, she turn into cat.
+03:1540	^Now she run Chinese restaurant, Cat Cafe,|together with Great-Grandmother Cologne.
+03:15b6	^You come eat there sometime, yes?
+03:1633	^She is friend of Ranma since they are little.|Ranma call her "Ucchan".
+03:1694	^She come to Furinkan High School as new student|and meet Ranma again after ten years.
+03:1729	^What she do best is okonomiyaki.
+03:1771	^Since she is little girl,|she run her own okonomiyaki shop.
+03:1806	^And she is after Ranma, too:|one more rival of Shampoo!
+03:18b0	^Most of time he is P-chan,|the pet of Akane, but...
+03:1941	^...who he really is?
+03:1981	^When he get wet, he turn into little black pig:|Ryoga Hibiki, rival of Ranma!
+03:1a1e	^It seem he like Akane very much,|but he is too clumsy to say so.
+03:1a94	^If those two fall in love,|then Ranma belong to Shampoo for sure!
+03:1b36	^Ryoga have this dog since it is puppy.|Is strange dog, half white, half black.
+03:1bcf	^But she have good nose|and is very clever.
+03:1c35	^Ryoga have no sense of direction, always get lost.|It is much work for her to find him.
+03:1cce	^She just have puppies,|and she want to show them to Ryoga.
+# Akane
+03:1db8	^Now I'll introduce my family|and the other grown-ups.
+03:1ea9	^Those are the people around us.
+03:1f20	^Master of the Tendo Dojo,|Anything-Goes Martial Arts. Not very reliable, though...
+03:1fb5	^He's the father of us three sisters:|Kasumi, Nabiki and me, Akane.
+03:2050	^There's no son in our family to take over...
+03:209a	^...so he wants Ranma|to carry on the Tendo Dojo.
+03:213e	^This is my big sister Kasumi.
+03:2186	^She's the oldest daughter of the Tendo Dojo|and looks after all of us.
+03:2211	^And, no use hiding it: she's the one|Dr. Tofu, the bonesetter, is in love with.
+03:229e	^But she may be a little slow to notice.
+03:2328	^This is my big sister Nabiki.
+03:2370	^She's the second daughter of the Tendo Dojo|and goes to the same school as we do.
+03:23ff	^She earns pocket money selling photos of me and Ranma.|You can't turn your back on her!
+03:24a7	^She's the shrewdest one in the family.|Watch out for her!
+03:254f	^Ranma's father. When he gets wet,|he turns into a panda.
+03:25b5	^He seems to be pretty irresponsible.
+03:2626	^He and my dad, Soun Tendo,|have been best friends for ages.
+03:26b3	^He was on a training journey|with Ranma for years and years.
+03:2755	^She came over from China:|Shampoo's great-grandmother.
+03:27e0	^She's awfully good at martial arts.|It seems even Ranma is no match for her.
+03:286d	^She's determined to make Ranma|Shampoo's husband.
+03:290f	^The young bonesetter we all look up to.
+03:297e	^Normally he's an excellent doctor, but...
+03:29ed	^...the moment Kasumi shows up,|he goes completely to pieces.
+03:2a5d	^You'd better not go near him then!
+# Ranma
+03:2b20	^Now I'll introduce the pests|of our neighborhood.
+03:2c15	^These guys are the worst|nuisances in the whole town!
+03:2ca6	^He makes himself look like|some ordinary old geezer...
+03:2d16	^...but he's one outrageous old freak!
+03:2d90	^He's the master of Genma Saotome and Soun Tendo,|and he's insanely strong.
+03:2e2e	^But he's crazy about young women:|the ultimate dirty old man!
+03:2ed6	^He's in a higher grade at Furinkan High.|He's Kodachi's big brother.
+03:2f3e	^His first name is Tatewaki, by the way.
+03:2fb1	^He's in love with Akane and with the girl me.|Bleah! Gives me the creeps!
+03:3021	^He couldn't decide which one to go out with...
+03:309d	^...so he decided to go out with both.|The guy's unbelievable!
+03:314b	^She does Martial Arts Rhythmic Gymnastics|for St. Hebereke Girls' School.
+03:31d6	^She's Tatewaki Kuno's little sister,|and it looks like she's in love with the boy me.
+03:3263	^She turns up in a whirl of black roses|and tries to get her way by force.
+03:32cb	^She's sneaky, she cheats, and she never gives up!
+03:3351	^Came back from Hawaii with his brain gone tropical:|the mean principal of Furinkan High.
+03:33ec	^He's always making up ridiculous school rules,|and all the students hate them.
+03:3489	^He's got it in for me most of all.|Says I'm breaking the rules from head to toe...
+03:34f3	^...and just won't leave me alone.|One outrageous principal!
+03:3597	^A classmate of mine.|Looks like he's got a crush on Akane.
+03:362c	^Just because I'm Akane's fiance,|he keeps getting in my way.
+03:36a2	^Well, he's a weakling, so I don't bother with him.
+03:3713	^He always carries a straw doll around|and wears weird outfits. What a creep!
+03:37b0	^A strange martial artist|who turns into a duck when he gets wet.
+03:3816	^They say he followed Shampoo|all the way from China...
+03:38a3	^...but looks like Shampoo|can't stand him one bit.
+03:3934	^A master of hidden weapons.|He'll use any dirty trick to win.
+03:39a2	^Not the kinda guy I wanna hang out with!

@@ -1,0 +1,103 @@
+1C:d2b	This is Akane's room.
+1C:d4e	Akane's room.
+1C:e74	You wanted something, didn't you?
+1C:e8e	Akane stops Ranma from leaving.
+1C:ee2	There's Akane.
+1C:f06	Akane ain't here, huh?
+1C:f36	Pretty cute room, considerin' it's Akane's.
+1C:f79	Ranma is dripping wet.
+1C:f9d	If I get her room wet, Akane's gonna scream her head off.
+1C:108f	All Akane ever does is practice karate. Does she even study?
+1C:10d7	Not that I'm one to talk...
+1C:1140	Whoa, what am I thinkin'?!
+1C:1212	If Akane sees this, I'm dead. Back in the pocket it goes.
+1C:1343	Hey.
+1C:1354	What do you want, Ranma?
+1C:136e	Listen, about before...
+1C:138f	Oh, that. Never mind. You never think about other people's feelings anyway.
+1C:13e3	People hate that, you know!
+1C:140e	What the heck?!|You're so uncute!
+1C:1438	Fine, so I'm not cute!
+1C:146e	Just then, P-chan appeared.
+1C:14b4	Oh, P-chan! Where have you been?
+1C:14ec	Why, P-chan, what happened? You've got a bump on your head.
+1C:151f	Bwee! Bweee!
+1C:153e	P-chan glared at Ranma.
+1C:156a	Ranma! You've been picking on P-chan!
+1C:1597	Now listen, it was that pig who...
+1C:15cd	You're horrible!|Bullying someone weaker than you is the lowest!!|Come on, P-chan, let's go.
+1C:1662	Akane left.
+1C:1688	Hey, he started it!
+1C:16ad	Silence...
+1C:16c7	There's nobody left.
+1C:1719	Bwee! Bweee!
+1C:175b	Wh-what's your problem?!
+1C:1794	Heeey, Akane!|Time to eat!
+1C:17c2	Huh? Ain't Akane here?
+1C:18a5	Urk.
+1C:18b1	Akane is glaring at him.
+1C:18f0	No way am I lettin' the old freak get away!
+1C:1978	P-chan is rummaging through Akane's underwear.
+1C:19bd	What? No way... Ryoga?
+1C:19ec	Akane's underwear is scattered all over the room.
+1C:1a1f	This is no time to stand here starin'.
+1C:1ba1	Whoa, what am I thinkin' about?!
+1C:1c89	Ranma reached for his pocket.
+1C:1cd1	If Akane sees this, I'm dead. Better keep it in my pocket.
+1C:1d0f	Gotta make sure Akane doesn't see this.
+1C:1d54	Oops, that was a bad move.
+1C:1d72	Oh, man...
+1C:1d8d	If Akane sees this, she'll blow her top again.
+1C:1dbc	I'm dead if she sees this.
+1C:1def	Ranma took out the newspaper.
+1C:1e13	You still haven't delivered it?!|And look, it's sopping wet!
+1C:1f03	Hey, you!
+1C:1f17	P-chan is ignoring Ranma.
+1C:1f43	Somethin' ain't right. Is that really P-chan?
+1C:1f7b	Hey, buddy!
+1C:1fc4	I'm P-chan, I am!
+1C:1fe8	Ohh, P-chan, huh?|So... whatcha doin'?
+1C:2035	Looking for something!
+1C:205e	Lookin' for something, my foot!|Give back that underwear, you old freak!!
+1C:209d	No, no, no! I'll never give it back!
+1C:20e1	Ranma chased after Happosai.
+1C:2115	Get back here!
+1C:212c	Nyah, nyah! Catch me if you can!
+1C:215a	Just then, Akane came back.
+1C:2195	What are you two doing, tearing up my room?!
+1C:21d0	Oh! A-Akane...
+1C:21ed	Aaah! My underwear!
+1C:2215	Ranma did it.
+1C:2236	No, you did!
+1C:2260	Oh, Akaaane!
+1C:228c	I said I didn't want to, but Ranma made me...
+1C:22c4	Quit makin' stuff up!
+1C:22fa	Nyah, nyah, she dumped you!
+1C:231b	And whose fault is that, you old freak?!
+1C:2371	Ranma kicked Happosai and sent him flying.
+1C:23fe	Ranma!|What do you think you're doing, teaming up with that old man?!
+1C:2447	C-calm down, Akane!
+1C:2477	It was the old freak who...
+1C:249a	I don't want to hear your excuses!
+1C:24e6	Akane, th-this ain't what it looks like!
+1C:250f	Oh, isn't it, you lecher?
+1C:2539	Th-this old freak here, he...
+1C:2563	How could you do this too, Ranma?!
+1C:258c	I'm tellin' ya, it was the old freak!
+1C:25b4	Oh, you pervert!
+1C:25d1	Now, look...
+1C:2602	And I thought only your body was abnormal...
+1C:263b	W-would you listen to me?!
+1C:2659	I can't take any more!
+1C:2685	Akane left.
+1C:26cb	Wh-what is that...?
+1C:26e5	Some underwear is sticking out of Ranma's pocket.
+1C:2719	Ack! This is...!
+1C:2733	That's disgusting!
+1C:2754	Th-this is somethin' Kasumi...
+1C:277c	How could you do all this just for underwear!
+1C:27ab	I told you, you got it all wrong!
+1C:2832	Give me some, too!
+1C:284e	And just what were you going to do with that?!
+1C:2883	N-no, really, it's not what you think!
+1C:2b0a	Ranma dumped the newspaper in Akane's room.

@@ -1,0 +1,25 @@
+33:cb1	This is a mountain path.
+33:ce8	A mountain path.
+33:cfd	This path's all twists and turns. It's hard to walk on.
+33:d71	A steep mountain path.
+33:eed	They call this a path?
+33:f19	This is one heck of a mountain path.
+33:f4f	Thud!!
+33:f65	Ha, Pop fell on his face.
+33:f95	Nothin' but trees, as far as you can see.
+33:fc9	Man, it sure is far.
+33:11f2	We're goin' down a path like THIS?!
+33:1214	The path of training is a steep one!
+33:125d	Ain't we there yet, Pop?
+33:1281	Not by a long shot.
+33:12be	C'mon, Pop, are we there yet?
+33:12da	Not yet.
+33:12fc	You sure this is the right way?
+33:1320	It's fine. Trust me.
+33:1344	Fat chance of that.
+33:1370	You're really, really sure?
+33:1394	If you're going to go on like that, we'll take a shortcut.
+33:13c0	Now you're talkin'.
+33:1412	This path looks kinda scary.
+33:145b	Th-this looks like the kinda place where you'd meet a bear.
+33:14ae	C'mon, let's keep walking.

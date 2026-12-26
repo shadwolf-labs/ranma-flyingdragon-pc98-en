@@ -1,0 +1,137 @@
+35:c92	This is a clearing.
+35:cae	A clearing.
+35:d1d	Finally, we're out someplace decent.
+35:ded	Is the training over already?
+35:e0f	The training ain't even started yet.
+35:ec6	Hey, Ranma, how long are you going to lie there? Wake up, will you?!
+35:f28	So you've come to at last.
+35:f43	While he was out cold, Ranma had been carried to the tent.
+35:fd3	That was one awesome move!!
+35:ff3	I gotta get back there and have her teach it to me!
+35:1108	I gotta put up the tent.
+35:1134	Ranma, where do you think you're going?!
+35:115e	Where'd Pop go?
+35:1198	What's this about, Ran-chan?
+35:11ce	Ow... My whole body hurts. I can't move.
+35:1206	Hey! Trying to run away?!
+35:1221	Genma has a tight grip on Ranma.
+35:1261	Nice view from here.
+35:1295	It's nice and wide here. Looks like a good spot for the tent.
+35:12df	Yep, this looks like the best spot for the tent.
+35:1327	This looks like a good spot for the tent.
+35:1367	Pop's gone off already.
+35:139b	Ucchan's startin' to get lunch ready.
+35:13d9	Ucchan's makin' lunch.
+35:1417	Ucchan thinks this is a picnic.
+35:1453	I'm inside the tent.
+35:1483	There's Pop.
+35:14af	Ucchan ain't here anymore.
+35:14d3	Man, what a horrible time I had.
+35:1514	Huh? My body feels pretty good!
+35:1542	Did Pop's joint locks fix the damage?
+35:1586	Come to think of it, I'm hungry.
+35:17d5	Here at last.|Mugwort Valley is right next door.
+35:1822	I wonder if we have enough food and water.
+35:1852	Let's take a look around.
+35:18a6	All right, we'll make camp here.
+35:18e0	Let's put up the tent.|Give me a hand, Ranma.
+35:1923	Ranma! Have you got a good grip on that end?
+35:1951	Yeah, I got it.
+35:197d	Then I'll pull.
+35:1994	Genma pulled on the tent with all his might.
+35:19c6	Whoa!
+35:19d5	Ranma was dragged along by the tent.
+35:1a0d	Bah, pathetic!|Can't you even hold on to that?!
+35:1a40	I can't help it! I got no strength!
+35:1a80	Ranma's no use at all.
+35:1ac3	Mm, Ukyo is far more useful than Ranma.
+35:1b0f	There, the tent is up!
+35:1b33	Now, on to your training!|I'll go ahead and get things ready, so come along soon.
+35:1b87	Genma went off.
+35:1bed	So I was out cold, huh?
+35:1c11	Yes, you were flattened under Moxa Rock...
+35:1c4f	So what the heck was that cure supposed to be?!
+35:1c7d	Hmm. I thought strength lost to evil moxa could be cured with moxa, too.
+35:1cd3	It didn't do a thing, except make me hurt all over!
+35:1d1d	Hmmm.
+35:1d3f	And here I was trying to cure you.
+35:1d6f	It's 'cause everything you do is totally nuts, Pop!
+35:1db1	Still, we can't just leave you a weakling.
+35:1e15	Very well. Ranma, lie down there!
+35:1e3d	Huh?
+35:1e4d	I shall treat you with chiropractic!
+35:1e67	Chiropractic...?
+35:1e91	You must have lost your strength because the evil moxa tampered with the nerves in your spine.
+35:1ee1	My spine?
+35:1f03	If I put that spine straight, your strength should return!
+35:1f39	You better be right, Pop!
+35:1f5d	I'm sure...|it ought to work.
+35:1f98	No way. I don't trust you!
+35:1fba	Are you sure, Ranma? This is the only way left.
+35:1ff6	Urk, when you put it that way...
+35:202c	I said no, and I mean no.
+35:204e	Won't you do as your father tells you?
+35:2072	Like I could trust anything you say!
+35:20b8	Bop!
+35:20cc	So that's how it is.
+35:20fa	Then I have no choice...
+35:211a	It seems I shall have to use force.
+35:2154	Wh-what're you gonna do?!
+35:2178	Heh. This, too, is to protect the Anything-Goes school.
+35:21ae	...Go ahead, do it.
+35:21cc	Good, leave it to me!
+35:21ea	Here I go.
+35:2234	Hyah!
+35:2243	Genma grabbed Ranma's neck and wrenched it upward.
+35:2284	Crack!
+35:229a	GWAAAAH!!
+35:22b8	P-Pop, is chiropractic supposed to be this rough...?
+35:22ef	Crunch! Crunch!
+35:230b	Bear with it. It's to make you strong again.
+35:2358	Take that!
+35:2379	Creak! Snap!
+35:2395	GYAAAAH!!
+35:23c3	Is this really chiropractic?
+35:23e7	Ha-ha-ha, don't worry about it!
+35:240b	H-hey!
+35:2433	Lemme ask you again...|Do you even KNOW chiropractic?
+35:247e	Hey, don't go quiet on me now!
+35:24b7	I'm just putting a few pro wrestling moves to use.
+35:24e5	Waaah!|Cut it ouuut!!
+35:250e	Cobra Twiiist!
+35:253f	Crack! Crack!
+35:255b	GYAAAAH!!
+35:2598	If you don't know chiropractic, then I said CUT IT OUT!!
+35:25d4	That was only the warm-up! Now comes the real thing!!
+35:2608	GYEEEEEH!!
+35:2626	Ran-chan! Mr. Saotome!|Food's ready!
+35:2657	It's all set, so hurry on over to Mugwort Valley.
+35:268f	Ranma and the others went outside the tent.
+35:26ed	It seems the meal is ready.
+35:272b	Ranma, time to eat!
+35:2755	Talk later. Let's eat.
+35:278d	Genma went off to Mugwort Valley.
+35:2812	With air this fresh, I can grill some mighty tasty okonomiyaki.
+35:2860	Let's go check out some other places, too.
+35:28a2	I can't wait to grill some okonomiyaki.
+35:28fe	Let's hurry up with the tent, so we can get lunch ready.
+35:294c	Mr. Saotome, I'll give you a hand.
+35:2982	Here we go, Mr. Saotome!
+35:29a4	Damn that Pop...|Once I get my strength back, I'm gonna pound him.
+35:29ea	A little while later... the tent was up.
+35:2a58	Now then, time to make some tasty okonomiyaki.
+35:2a96	Pop said somethin' about gettin' the training ready.
+35:2ac6	The training's in Mugwort Valley, right? Go there and you'll find out.
+35:2b06	Yeah, you're right.|Okay, I'm off.
+35:2b72	What's this about?
+35:2b8c	He says to come back as a guy.
+35:2bb0	Hmm...|Well, go have a dip in the hot spring, then.
+35:2bf9	Go have a dip in the hot spring.
+35:2c31	You're so handsome, Ran-chan.
+35:2c51	What're you talkin' about?
+35:2c7d	Okay, I'm off.
+35:2c9d	Eeee! You sound just like a hubby going off to work!|So dreamy!
+35:2ce6	Wh-what're you squealin' about?!
+35:2d1c	Take care, and have a good day,|hubby dear!
+35:2d55	And what's with the "hubby dear"?!
+35:2d97	Have a good daaay!

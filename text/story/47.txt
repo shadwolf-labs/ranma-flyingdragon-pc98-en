@@ -1,0 +1,21 @@
+47:cb6	This is Ucchan's, the okonomiyaki restaurant.
+47:ce6	Inside Ucchan's.
+47:e84	Looks like she ain't open yet.
+47:eb6	The shop ain't open yet, but Ucchan's already grillin' okonomiyaki.
+47:f02	It's a cozy little place. Feels relaxin'.
+47:f3c	What is it, Ran-chan?|You keep starin' at me...
+47:f7b	N-no, I, uh...
+47:120b	Tough luck, Ran-chan.|Granny told me everything.
+47:1248	She did, huh...
+47:126e	You must be hungry, Ran-chan.
+47:1298	I ain't in the mood right now.
+47:12bb	Grrrowwwl...
+47:12ef	Leave it to me!|I'll make you a special okonomiyaki that'll perk you right up, Ran-chan.
+47:1358	Just wait till your special okonomiyaki's done, okay?
+47:13a4	Just a little longer, okay?
+47:13d6	Don't you worry, Ran-chan.|I'll take care of you for the rest of your life.
+47:1464	What's wrong?
+47:147e	I just remembered somethin' I gotta do.
+47:14a2	Huh?
+47:14b2	See ya.
+47:14c8	H-hey, wait a...

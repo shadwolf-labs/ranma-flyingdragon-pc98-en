@@ -1,0 +1,19 @@
+# chapter card, disks, saving, settings, errors
+02:93c	=<F6>                  Chapter
+02:952	=<F6><F6><F6><F3>
+02:bae	=<F1><F6>   Drive
+02:bce	= needs<F6><F3>
+02:be5	=<F2>.
+02:c38	=<F1><F6>   Drive
+02:c4d	= needs<F6>
+02:c5b	=<F3>Disk 2<F2>
+02:c6d	=.
+04:9c7	=<F3>     Load a saved game     <F2>
+04:9e1	=<F6>          Pick a slot            
+04:c76	=<F3>       Save the game       <F2>
+04:d2a	=<F3>Text speed     <F2>:     Slow /   Med. /   Fast  
+04:d5a	=<F3>Music          <F2>:     On     /    Off         
+05:c64	Debug: opponent
+05:1699	Whoa!|Error: unknown opponent
+10:eb	Character error
+10:c00	Suddenly P-chan attacked Ranma!

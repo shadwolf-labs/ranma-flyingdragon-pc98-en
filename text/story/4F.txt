@@ -1,0 +1,107 @@
+4F:e00	I can't face anybody now...
+4F:e2c	Leave me alone.
+4F:e4a	Oh, Ranma...
+4F:e61	Ranma walked off alone toward the residential street.
+4F:f7b	Ain't there somethin' I can use?
+4F:fa5	Huh? Somebody dropped a marker pen?
+4F:fcb	Ranma got the marker pen.
+4F:1011	I gotta make the old freak mad...
+4F:1049	The old freak's face is covered in scribbles.
+4F:1085	Damn it, look at the old freak! He's laughin' at me.
+4F:10d1	How do you like this?!
+4F:10fd	Damn it! The old freak won't get mad even at that!
+4F:11bd	Ain't there any way left...?
+4F:1202	Nobody here.
+4F:121c	There's a sign on the shop: "Closed Today."
+4F:125e	They closed up shop 'cause the old freak kept causin' trouble, huh?
+4F:1296	Poor guys...
+4F:12c0	What am I supposed to do now?
+4F:1477	Then try this!
+4F:148f	Eat firecrackers!!
+4F:14d2	Bang! Pop-pop-pop-pop-pop-pop-pop!
+4F:14f8	How was that?!
+4F:1579	Ranma took out the marker pen.
+4F:15a1	All right!|Let's see how long you can keep that smug look on your face!!
+4F:1603	Squeak, squeak...|Scribble, scribble...
+4F:162c	How's that?!
+4F:16a0	Wa-ha-ha!|Well, Ranma? Isn't it time you gave up?
+4F:16e1	Not yet!
+4F:1729	Ranma poured the bucket of water over himself and turned into a girl.
+4F:175d	Ooooh!
+4F:188b	That's it! Make him angry!
+4F:18c7	Ranma, don't you have anything that would make him angry?
+4F:190b	Ranma...
+4F:193d	That's the way, Ranma!
+4F:1965	You have to make him angry!
+4F:19a1	Ranma, isn't there anything that would make him angry?
+4F:19e5	Wow, that's harsh...
+4F:1a15	Even that doesn't make him angry?
+4F:1a47	We have to make him angry, no matter what.
+4F:1a89	Ranma, here.
+4F:1a9d	Akane held out a bucket of water.
+4F:1ae5	Hit him while he's off guard and make him angry!
+4F:1b1b	Ranma got the bucket.
+4F:1b5b	Ranma, hurry!
+4F:1b8b	He's off guard!
+4F:1bd5	Akane poured hot water over Ranma.
+4F:1c12	That old freak just won't crack!
+4F:1c34	I'm desperate now! Anything goes!
+4F:1c5e	Hey, you old freak! How about THIS?!
+4F:1c99	Ranma set fire to Happosai's underwear collection.
+4F:1cd5	Aaah!! My precious collection...!
+4F:1d0a	The underwear is going up in flames.
+4F:1d54	Curse youuuuu!!
+4F:1d72	Yes! He's mad!
+4F:1d9a	Sigh...|It's all right, Ranma. I can always collect more underwear.
+4F:1de6	It did make me a teensy bit sad, though.
+4F:1e44	I... I lost...
+4F:1e7a	Don't be sad, Ranma. You were up against me, so of course you lost.
+4F:1ec8	Nobody can beat Happi the Saint!
+4F:1ef0	Bwa-ha-ha-ha!
+4F:1f0e	You are so MEAN!!
+4F:1f54	K a - b o o m !!
+4F:1f6d	Akane kicked Happosai clear out of sight.
+4F:206a	Splendid, Master!
+4F:2088	Whose side are you on?!
+4F:20b6	Splendid, Master.
+4F:2114	Truly, Master,|you have a generous heart!
+4F:2145	Quit suckin' up to him!
+4F:2179	Pop, you had some firecrackers, right?
+4F:21a9	I do indeed.
+4F:21c3	Hand 'em over!!
+4F:21dd	Ranma got the firecrackers.
+4F:2222	Hey, those are for waking you up, you sleepyhead!
+4F:2262	Is that all you can think of to do with 'em?!
+4F:229c	What do you want with something so dangerous?!
+4F:22e0	This is...
+4F:2308	Th-that's our Master!
+4F:2338	Magnificent, Master.
+4F:236e	Now, Ranma!!|Finish him off!
+4F:23a9	Did you fail, Ranma?!
+4F:23d9	That's our Master...
+4F:2409	Now we're in trouble.
+4F:2454	Son-in-law, make Happi angry.
+4F:248c	Making him angry is the only way!
+4F:24be	Son-in-law...
+4F:24ee	Scribbling on Happi's face! What a clever idea!
+4F:252a	Not even that makes him angry...?
+4F:255c	There is no other way than to make Happi angry!
+4F:259e	Has that done it?
+4F:25ca	Happi is a tough nut to crack.
+4F:2604	You must make him angry. There is no other way!
+4F:263c	That is like pouring oil on a fire.
+4F:26b9	Heh heh heh! Without my battle aura, your Hiryu Shoten Ha is a dud! What a shame, Ranma!
+4F:2717	I will never, ever get angry.
+4F:274f	Wa-ha-ha!|What a fine drawing!
+4F:2788	Dammiiit!
+4F:280b	Wa-ha-ha-ha! Yummy, yummy!
+4F:282f	Damn it!
+4F:28b0	Lemme touch! Lemme touch!
+4F:28cc	Happosai leaped at Ranma, who had turned into a girl.
+4F:2908	Gotcha, you old freak!
+4F:2964	Ranma punched Happosai.
+4F:2982	Pit, pat.
+4F:2998	Aah! I got no strength!!
+4F:29ba	Wa-ha-ha-ha! A touchy-feely special, just for me!!
+4F:2a12	Paw, paw, paw, paw!
+4F:2a36	Gwaaaaaah!

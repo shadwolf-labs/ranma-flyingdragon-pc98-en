@@ -1,0 +1,85 @@
+B6:daf	Mousse appeared.
+B6:dcd	R-Ranma Saotome.
+B6:deb	Hm? What's up, Mousse?
+B6:e0f	Th-this time I shall let you go.|And now, farewell!
+B6:e50	What's with you? You're actin' weird.
+B6:e7e	I said I'd let you go this time, didn't I?!
+B6:eac	Mousse seems to be hiding something in his robe.
+B6:ee3	What've you got there? Lemme see it!
+B6:f0f	Wh-what are you doing to my friend?!
+B6:f3c	Your friend...?
+B6:f55	Mousse appeared.
+B6:f73	You just don't give up, do you?
+B6:f94	Shut up! I'm gonna see what you've got in that robe!
+B6:100b	Why, you...
+B6:1064	You sure made me work for it...
+B6:109a	Now what the heck were you hidin'?
+B6:10c2	Ranma searched inside Mousse's robe.
+B6:1107	Aha, there it is!
+B6:113b	Wh-what the heck?!
+B6:123e	Suddenly, Ryoga appeared.
+B6:1553	How far did Ryoga go lookin', anyway?
+B6:159f	Where the heck is Ryoga?
+B6:15d8	This is his "friend"?
+B6:1606	Ryoga's here.
+B6:182b	Legend of the Galactic Ramen?|Ha ha ha! What the heck is that?
+B6:1b03	Let's ask somebody about Ryoga.
+B6:1b4b	We just can't find that puppy, can we?
+B6:1b7b	I wonder where it could have gone.
+B6:1ba7	Yeah, beats me.
+B6:1bd0	So it wasn't Mousse.
+B6:1c05	Why would Mr. Saotome take a puppy away with him?
+B6:1c59	Don't you have any idea?
+B6:1c7a	Dunno.
+B6:1c8e	You're a big help.
+B6:1d6b	It looks like he's not around here.
+B6:1dd9	How far did you go to look for it?
+B6:1e13	Isn't that great, Shirokuro?
+B6:1e34	Arf, arf, arf, arf!
+B6:1e60	Oh! With Shirokuro along, this will be so much easier!
+B6:1eaa	Ryoga...
+B6:1eca	What're you pinin' after him for?
+B6:1efd	Well, you know Ryoga. This time he'll get lost along with all five puppies.
+B6:1f43	Hmm...
+B6:1f6b	I guess so.|All right, Shirokuro, let's go!
+B6:200b	I don't think we'll get anywhere just searchin' around like this.
+B6:2054	Say, Ran-chan, don't you have some kinda bright idea?
+B6:208a	Bright idea? That's easy for you to say.
+B6:20c4	Guess we had the wrong guy...
+B6:20f5	Where's your dad?
+B6:211f	Can't you think of someplace he might be?
+B6:2149	Hmm, lemme see...
+B6:217f	Someplace Pop might be, huh?
+B6:21a2	Right.
+B6:21b4	Hmmm... Hmmmmm...
+B6:21cf	Geez, do you have to strain that hard to come up with somethin'?
+B6:237c	Ryoga, I'm amazed you managed to find us.
+B6:23af	I'm real happy for you, Shirokuro.
+B6:23ea	So we track the old man down by his scent.
+B6:241e	Even Ryoga can find his way back to his own house, right?
+B6:2478	Then let's get back to huntin' for the old man.
+B6:2520	Well, Shirokuro? You pick up anything?
+B6:2564	Doesn't look like it.
+B6:2591	Arf, arf.
+B6:25be	Awooo, arf.
+B6:274e	Shirokuro showed Ryoga the puppy.
+B6:277b	Whoa, you found the puppy?!
+B6:27a6	Arf!
+B6:27bc	That's great, Shirokuro!
+B6:27ee	Arf!
+B6:2879	Oh, so this is where you all were.
+B6:28a6	Ryoga, where the heck have you been?
+B6:28ca	Here, I brought you souvenirs.
+B6:28e2	Ryoga held out a salted salmon and a pineapple.
+B6:2929	Just how far did you go?!
+B6:2957	Ha ha ha.
+B6:2981	Thanks, everybody.
+B6:29af	What is it, Shirokuro?
+B6:29ce	Arf, arf, arf!|Arf, arf, arooo!
+B6:2a01	What? You want to help them beat Happosai, to thank them for saving your puppy?
+B6:2a95	Heh. Well, you did save the puppy. I'll lend you Shirokuro.
+B6:2ae1	Thank you, Ryoga.
+B6:2b03	Oh, i-it's nothing...
+B6:2b25	All right, Shirokuro. I'll take the puppies and head home ahead of you.
+B6:2b69	Akane, I'll be going, then. Good luck!
+B6:2ba1	Ryoga went away.

@@ -1,0 +1,56 @@
+4A:cb6	This is the kitchen.
+4A:cd2	The kitchen.
+4A:f13	Ran-chan, weren't you gonna shove that letter of challenge in the old man's face?
+4A:f5f	That old freak!
+4A:fa9	Is the old freak in here?
+4A:fd7	Now, where should I look...?
+4A:100a	Where's the old freak?
+4A:1031	Happosai has run off somewhere.
+4A:106f	Is he hidin' in here again?
+4A:10a5	Let's see, where to look...
+4A:11c7	If he's in here, he's frozen stiff.
+4A:11ec	Ranma opened the refrigerator.
+4A:120b	In the refrigerator are some jam and pickled Chinese cabbage.
+4A:1245	Nothin' special, huh?
+4A:1271	In here...?
+4A:12aa	Huh? It's empty.
+4A:12d2	Akane carried it all off a while ago.
+4A:1322	Ranma opened the refrigerator.
+4A:1344	It's empty!!
+4A:135e	That Akane...
+4A:139d	I don't think he'd be in here, but...
+4A:13c6	Ranma lifted the lid of the kettle.
+4A:13f0	Nothin' but hot water that's gone cold.
+4A:141c	Ranma lifted the lid of the kettle.
+4A:1444	Of course he ain't in there...
+4A:1498	Nope, not in there.
+4A:14d7	In here, maybe?
+4A:14e8	Ranma opened the upper cupboard.
+4A:150e	It's full of dishes and stuff nobody ever uses.
+4A:15a4	Suddenly Happosai came flying out, disguised as a flying squirrel!
+4A:1695	He ain't in here.
+4A:16e3	Ranma opened the lower cupboard.
+4A:1709	Just pots and seasonings.
+4A:1770	Not here.
+4A:17cb	He ain't in here, either.
+4A:18b2	Old freak! Read this!
+4A:18cf	Ranma threw the okonomiyaki at Happosai.
+4A:1903	Okonomiyaki!!
+4A:191e	Chomp!!
+4A:1936	He ate it again.
+4A:1951	Gulp!
+4A:1a61	You think the old man's in here?
+4A:1ad5	Ran-chan, quick, give him the letter of challenge!
+4A:1b0f	And after I worked so hard writin' it! I'm gonna fry you!!
+4A:1b57	The old man got away from us again.
+4A:1b97	Is the old man hidin' in here?
+4A:1bcf	Where's that old man?
+4A:1c1a	There you are, you old freak!!
+4A:1c3a	Something smells delicious again!
+4A:1c72	How about readin' it before you eat it?!
+4A:1c9a	Read? Read what?
+4A:1cb6	Mmm, yummy, yummy!|Ukyo's okonomiyaki is simply divine.
+4A:1d05	Listen to me, you old freak!
+4A:1d25	I'm not listening!|Catch me if you can!
+4A:1d57	Happosai ran away.
+4A:1d8d	He got away again.

@@ -1,0 +1,93 @@
+1A:d2b	This is the front hall.
+1A:d46	The front hall.
+1A:daa	Riiing, riiing!||Suddenly, the telephone started ringing.
+1A:e00	Riiing, riii-- click.
+1A:e22	Huh? They hung up.
+1A:e4a	Maybe I shoulda answered it.
+1A:e80	Riiing, riiing, riiing!
+1A:ea2	It's still ringin'.
+1A:ec3	Riiing, riiing, riiing!
+1A:ee4	It's still ringin'.<F4>They just don't give up!
+1A:f18	Ranma picked up the phone.
+1A:f39	Hello? You see, there is something I'd like to ask of you... Would it be all right if I came by today?
+1A:fa0	Hello? This is the Tendo Dojo.
+1A:fcb	Yes, yes, I'm well aware of that.|I'll drop by later, then. Thank you very much.
+1A:1031	Clunk.
+1A:1049	The caller hung up.
+1A:1073	Talk about a one-sided conversation...
+1A:10a3	Oh! I forgot to ask who it was.
+1A:10c7	Ah, who cares.|I'll pretend I never heard it.
+1A:11d0	This is the Tendos' front hall. It's all neat and tidy.
+1A:1218	Hm...?!|Somebody's comin'.
+1A:1253	Akane came back from her jog.
+1A:1283	Oh, good morning, Ranma.
+1A:12a2	Uh... Hey!
+1A:12be	Here's the morning paper.|Could you give it to Dad?
+1A:12f0	Ranma took the newspaper.
+1A:1359	Are you done with your morning training?
+1A:137c	Yeah, more or less.
+1A:1394	...Say, Ranma?
+1A:13b1	What?
+1A:13dc	What's the matter?|Spit it out, already.
+1A:140c	...All right, I will.|Ranma, does it bother you, what our dads keep saying?
+1A:1461	Huh?! Wh-where'd that come from?
+1A:148b	Well, they were going on and on about it again yesterday.
+1A:14d2	W-well, sure...
+1A:1508	Lemme see. I am the heir to the Anything-Goes school...|I guess I might end up takin' over the dojo someday.
+1A:1574	What? You don't mean...
+1A:159e	D-dummy, don't get the wrong idea!|I'm just talkin' about bein' the heir!
+1A:15f3	Wh-who said anything about marryin' an unsexy girl like you!
+1A:1639	What did you say?!|Unsexy, am I?
+1A:166f	Uh, no!|I mean, it ain't about marryin' or not marryin'...
+1A:16b8	Well, excuse me!
+1A:16d1	That's not what I meant...
+1A:16f3	Hmph!
+1A:1706	Akane stormed off.
+1A:1731	Oh, brother...
+1A:174b	Forget it! I ain't lettin' our dads push me around.
+1A:17a8	Arranged engagements? Talk about old-fashioned!|If your parents say so, you'd even hafta marry a monster!
+1A:181b	A monster...? And just who would that be?!
+1A:183f	Huh? N-no, not you!|It was just a simple example!
+1A:1874	Oh, so now who are you calling simple...?
+1A:18a4	No! I mean, just in general...
+1A:18d3	Oh, forget it!
+1A:18ed	What're you so mad about?
+1A:190e	I'm not mad!
+1A:1a5a	An old-looking telephone.
+1A:1a83	Riiing! Riiing!||Suddenly, the telephone started ringing.
+1A:1ad1	Guess I really oughta answer it.
+1A:1af9	Ranma picked up the phone.
+1A:1b1d	Hello?
+1A:1b2f	I'd like to hire you for a case...
+1A:1b5a	It's the voice of a woman he doesn't know.
+1A:1b7f	You sure you got the right number?|This is the Tendo Dojo.
+1A:1bb9	Oh! Oh, my. Wrong number.
+1A:1bd7	Clunk!||She hung up, just like that.
+1A:1c08	How rude!|What was that all about?!
+1A:1c46	Doesn't look like there'll be any more calls.
+1A:1c83	<F3>Woman:<F2>
+1A:1c9d	<F3>Man:<F2>
+1A:1d66	I'll put it away.
+1A:1d9e	What am I doin', carryin' this thing around?
+1A:1ddd	This is what Akane's dad asked me to get.
+1A:1ec1	Bweee!
+1A:1ee6	Ryoga! What do you think you're doin' here?
+1A:1f1d	Ryoga! You still hangin' around here?
+1A:1f5e	Bw-bweee!
+1A:1f72	P-chan suddenly bit Ranma on the arm.
+1A:1fac	Oww! What're you doin'?!
+1A:1fe2	Mmgh!
+1A:1ff0	P-chan is still biting Ranma's arm.
+1A:2028	Oww! Cut it out already!
+1A:2062	Mmmgh!
+1A:2072	P-chan has his teeth in Ranma's arm.
+1A:20a6	Lemme go, right now!!
+1A:20be	Ranma shook his arm, but P-chan won't let go.
+1A:2106	Mmmmgh!
+1A:214c	Knock it off!
+1A:21af	Why, you little...!
+1A:21d3	Ranma bopped P-chan on the head, again and again.
+1A:2215	Bweee-ee-eek!
+1A:2233	P-chan ran away.
+1A:2259	What's his problem?
+1A:24de	Ranma dumped the newspaper in the front hall.

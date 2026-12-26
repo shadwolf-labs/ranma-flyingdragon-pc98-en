@@ -1,0 +1,119 @@
+# Texts inside the programs: PROGRAM:address in the file<TAB>English. In place, so never longer than the Japanese (2 letters for a Japanese character).
+# "+" lines: the credits, one run of lines read in order; only the whole run must not get longer.
+ENDING:671a	+
+	Presented by
+	            BOTHTEC/QUEST
+	Program & Graphics
+	            Micro Vision
+	Produced by
+	            Ryuichi Yamaki
+	Direction
+	            Minoru Aonuma
+	Game Programming
+	            Fumihiro Sawada
+	Sub Direction
+	            Atsumi Ohashi
+	Scenario
+	            Minoru Aonuma
+	            Hidetaka Nakajima
+	Graphics
+	            Hidetaka Nakajima
+	            Atsumi Ohashi
+	            Keiko Naito
+	            Hironobu Watanabe
+	            Takuya Suhara
+	            Kyoko Sugimoto
+	            Chiyoko Naito
+	            And many others
+	Sound Programming
+	            Tsutomu Fukuyama
+	Sub Programming
+	            Toshimitsu Sakai
+	            Yasushi Fujisawa
+	Assistant
+	            Jiyu Maeda
+	(C)R.Takahashi/Shogakukan/Kitty/Fuji TV
+	(C)1991 BOTHTEC/QUEST
+	(C)1991 Micro Vision
+ENDING:6b4c	Akane...?! What are you...
+ENDING:6b6b	AKANEEE!!
+ENDING:6b7e	Ranma, take this! The old man dropped it!!
+ENDING:6bab	You...! You did all this just for that...?
+ENDING:6bd8	Hurry... and... take it...
+ENDING:6bfb	You...
+ENDING:6c06	You IDIOT!!
+ENDING:6c17	Quit doin'
+ENDING:6c24	crazy stunts!!
+ENDING:6c37	Akane!
+ENDING:6c40	Th-The chart...
+ENDING:6c53	I'll get Akane down safe, at least!!
+ENDING:6c78	KA-BOOOM!
+ENDING:6c85	No goin' back now, huh
+ENDING:6c9c	So long, Akane...
+ENDING:6cb1	R-Ranma...
+ENDING:6cc8	Wait, Son-in-law!
+ENDING:6cdd	Granny! Chart pieces!
+ENDING:6cf6	The onlookers found them.
+ENDING:6d11	Ow! HOT!!
+ENDING:6d1e	WHAM!!
+ENDING:6d29	Akane! I'm cured!
+ENDING:6d3e	Ranma...
+ENDING:6db8	BOTHTEC
+ENDING:6de0	Prologue
+ENDING:6e05	Nettohen: Prologue 1
+ENDING:6e2a	Nettohen: Prologue 2
+ENDING:6e52	From Now On, We...
+ENDING:6e77	Martial Arts Takeout Race
+ENDING:6e9c	Shampoo Returns...
+ENDING:6ec1	The Fearsome Cat-Fist!!
+ENDING:6ee6	Corner of the Schoolyard 1
+ENDING:6f0b	Corner of the Schoolyard 2
+ENDING:6f30	Girl-Repellent Panic 1
+ENDING:6f55	Girl-Repellent Panic 2
+ENDING:6f7a	P-chan's Big Decision 1
+ENDING:6f9f	P-chan's Big Decision 2
+ENDING:6fc4	Duel! Akane vs. Shampoo
+ENDING:6fe9	Secret Cure? Phoenix Pill
+ENDING:700e	Mousse Attacks!!
+ENDING:7033	The Full-Body Cat's Tongue
+ENDING:7058	Four Seasons of Japan
+ENDING:707d	Akane's Dream
+ENDING:70a2	Golden Pair on Ice
+ENDING:70c7	My Father's a Panda?!
+ENDING:70ec	No Way! This Pig Is...?!
+ENDING:7111	Kodachi, the Black Rose
+ENDING:7136	Why Does This Happen?
+ENDING:715b	Maybe I Am an Idiot?
+ENDING:7180	Creeping Melody of Dark
+ENDING:71a5	Akane's Unrequited Love
+ENDING:71cb	Full of Memories
+ENDING:71f0	Nettohen: Epilogue
+ENDING:7312	Music mode
+ENDING:7329	ROLL UP / ROLL DOWN: select
+OPENING:5d71	Out of memory.
+OPENING:5d80	Please restart the computer.
+OPENING:5d9f	: put disk 1 and disk 2 in the drives, then start again.
+OPENING:5dda	: put disk 1 in this drive, then start again.
+OPENING:5e0f	: put disk 2 in this drive, then start again.
+OPENING:5e4e	Bad memory
+MAIN:5a665	bad opcode
+MAIN:5a670	no local variable area
+MAIN:5a689	write to a constant
+MAIN:5a69e	bad number prefix
+MAIN:5a6b5	constant address?
+MAIN:5a6ca	write to a constant address
+MAIN:5a6e7	bad expression
+MAIN:5a6fc	bad operator
+MAIN:5a709	while - endwhile mismatch
+MAIN:5a725	for - next mismatch
+MAIN:5a73b	repeat - until mismatch
+MAIN:5a755	break outside while
+MAIN:5a773	must be a user function
+MAIN:5a790	case outside switch
+MAIN:5a7ae	default outside switch
+MAIN:5a7cf	radix variable range error
+MAIN:5a7ec	variable address?
+MAIN:5a801	needs radix variable
+MAIN:5a818	disk I/O error
+MAIN:5a82d	stack is too small!
+MAIN:5ab56	A system error has occurred.

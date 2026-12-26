@@ -1,0 +1,89 @@
+B3:d1a	We're inside the Cat Cafe.
+B3:d44	No need look at other things! You look at Shampoo!
+B3:d8b	You just look at Shampoo, is enough.
+B3:dc6	This better not be another one of your weird potions.
+B3:df9	Come now, Son-in-law, stop gawking around and take your medicine.
+B3:e3e	Akane is watching with a worried look.
+B3:ed1	Man, every time I come here, this place is empty.
+B3:f19	Ranma bring Shampoo lots of customers, yes?
+B3:f7c	Hey, the Cat Cafe's menu. Wonder if they got anything good?
+B3:fd0	Let's see... house special ramen, chilled noodles...|Pretty ordinary menu.
+B3:1026	How long are you going to stare at that?
+B3:1050	Mapo puppy?! What the heck is that?
+B3:1085	Is Cat Cafe special dish.
+B3:10b3	It's the Cat Cafe's menu.|Hmm, wonder if they got anything good?
+B3:1105	Do you want me to clobber you?
+B3:1201	Why, Ranma darling!
+B3:1408	Shirokuro sniffed all around.
+B3:1456	Awooo...
+B3:1589	Ranma darling, wherever are you going?
+B3:160e	Kodachi is here.
+B3:16a4	Just your average shopping street.
+B3:16da	Ucchan's here with me.
+B3:16fd	Oh, you! Don't stare at me like that, I'll blush!
+B3:1740	Hey, hey! What are you two doing, gazing at each other in the middle of the street?!
+B3:17bf	No sign of Pop.
+B3:199f	I hope we can find somebody who's seen the puppy.
+B3:19e0	Ranma, go ask somebody.
+B3:1a0a	Somebody? Like who?
+B3:1a48	Excuse me. We're looking for a puppy. Have you seen it?
+B3:1a7a	Kodachi turned up her nose.
+B3:1aa0	Hmph! Even if I had, I would never tell the likes of you!
+B3:1add	Well! How rude!
+B3:1b05	Fine, forget it!
+B3:1b32	Why would Mr. Saotome pick up a puppy and take it away?
+B3:1b8a	Finding anyone in this crowd is going to be pretty hard.
+B3:1e2f	Maybe it's too hard with so many people walking by.
+B3:1ebb	Where could that puppy be?
+B3:1ee3	Maybe somebody around here knows.
+B3:1f12	You seen a puppy around?
+B3:1f50	Hmph. Even if I had, I would never tell the likes of you.
+B3:1f8d	Well, ain't you a rude one!
+B3:1fbb	Best not to bother with somebody like her.
+B3:1ff9	If a panda took the puppy, then all we gotta do is find your dad, right?
+B3:2059	Wonder where your dad is.
+B3:207a	He's gotta be somewhere in the neighborhood.
+B3:20c1	I know! Ran-chan, why don't you stand right here and holler for your dad?
+B3:211a	No way am I doin' anything that embarrassing!
+B3:215f	Then let's go look someplace else.
+B3:245e	Shirokuro! We finally found a clue!
+B3:24bf	Arf, arf!
+B3:2518	What's wrong, Shirokuro? C'mon, sniff out the old freak.
+B3:2574	No good, huh...
+B3:25ab	What am I supposed to do?
+B3:267e	Let's see how Shirokuro's doin'...
+B3:26b3	Guess he ain't around here.
+B3:2765	Why, Ranma darling! What a delight to meet you in a place like this.
+B3:27bc	My, are you looking for something?
+B3:27e6	Yeah, I am.
+B3:280a	If it is your wish, Ranma darling, I would be willing to help you.
+B3:284b	Kodachi brought her face close to Ranma's.
+B3:2876	Wh-what are you doin'?!|Cut it out!
+B3:289c	Ranma leaped up and dodged Kodachi.
+B3:28cd	Oh, my...
+B3:28f5	Ranma darling, please don't run away.
+B3:292e	Kodachi, you gotta tell me!
+B3:294d	Ah, if it is you who asks, Ranma darling...
+B3:2988	Do you know anything about a puppy?
+B3:29a8	A puppy, you say?|Let me think...
+B3:29d2	Y-you don't know...?
+B3:2a15	Now that you mention it, I did see a panda carrying something of the sort.
+B3:2a5f	A p-panda... P-Pop!
+B3:2a91	Yes.
+B3:2ada	P-Pop did it...
+B3:2af8	To have been of use to you, Ranma darling, fills your Kodachi with happiness.
+B3:2b52	Ranma darling!
+B3:2b63	Kodachi threw her arms tightly around Ranma.
+B3:2b9d	H-hey! What do you think you're doin' to my Ran-chan?!
+B3:2bd2	My, and what might you be?
+B3:2bff	Me? I'm Ran-chan's fiancee!
+B3:2c32	Hah! A woman like you, Ranma darling's fiancee? How laughable.
+B3:2c78	What?! Sounds like somebody's itchin' to get hurt!
+B3:2cbb	Ukyo and Kodachi glared at each other.
+B3:2cea	Hey! Knock it off, both of you!
+B3:2d0e	R-Ranma darling.
+B3:2d28	Tch! I'll let you off easy this time.
+B3:2d5b	Ranma darling, you mustn't associate with such a vulgar woman.
+B3:2db0	You still got somethin' to say?!
+B3:2ddf	Oh-ho-ho-ho!
+B3:2e22	Kodachi walked away, laughing.

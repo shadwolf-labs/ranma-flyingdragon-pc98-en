@@ -1,0 +1,32 @@
+48:cb6	This is the Tendo house.
+48:cd2	The Tendo house.
+48:d14	With the training over, Ranma and the others returned to town and set out at once to look for Happosai.
+48:e87	All right! Let's go find the old freak...
+48:eb5	Huh? Where's Pop?
+48:edd	Ranma! Do you even know where that old man is?
+48:f0d	Not yet, I don't.
+48:f3b	I gotta get back to my room, quick!
+48:f8e	Huh? I don't see Pop anywhere.
+48:fba	Mr. Saotome already went on ahead to look for Happosai.
+48:ffa	Whaddaya know, Pop's got his good points after all.
+48:1043	I'm in front of the Tendo Dojo.
+48:1073	I'm too ashamed to go home.
+48:10a7	Maybe there's no point in goin' home anymore...
+48:10e1	Wh-what am I gettin' all gloomy for?
+48:111b	Still, I don't feel like goin' back in right now.
+48:1157	I ain't givin' up till the very end!
+48:118b	That's it! I still had this up my sleeve!
+48:11c9	I gotta get back to my room, and fast.
+48:12ab	There's a sign here.
+48:12c4	[Dojo challengers, please use the back door.]
+48:14ac	I'm gonna find that old freak and get the body chart back from him, pronto!
+48:14fa	We'd better hurry up and find that old man.
+48:153c	But where could he be?
+48:157a	He must be somewhere in town...
+48:164d	Ran-chan, I've gotta go open up my shop, so I'll be headin' home.
+48:168f	Yeah, thanks.|You were a big help, Ucchan.
+48:16d8	Good luck, honey!
+48:16f8	And Akane, don't you dare go seducin' Ran-chan, you hear?
+48:1750	Ukyo left.
+48:17cd	Son-in-law, defeat that evil goblin without delay!
+48:1815	Knowing that evil goblin, he is surely up to no good.

@@ -1,0 +1,3 @@
+# first trial of the three-letter cells (see DECISIONS); run: build.py trial/story.txt trial/data.txt
+03:45	And so another long day begins at the Tendo house.
+11:38a6	Ranma! I will not forgive the countless rude things you've done to Akane!

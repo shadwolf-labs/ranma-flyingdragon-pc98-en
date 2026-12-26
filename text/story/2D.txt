@@ -1,0 +1,69 @@
+2D:d31	Ah, you're awake, Ranma.
+2D:d55	You'd collapsed, so they carried you here.
+2D:d88	Damn it! That rotten old freak!
+2D:dab	Ranma, what's that in your hand?
+2D:dec	Ranma is holding a piece of black cloth.
+2D:e1d	Hey, that's Happosai's head scarf!
+2D:e52	You must've ripped it off him when you grabbed at him.
+2D:e84	Ranma got the head scarf.
+2D:ec1	You old freak! I'm gonna pay you back for this, just you wait!
+2D:fca	It's Akane...
+2D:11fa	I can't leave without sayin' somethin'.
+2D:124b	Huh? Where am I...?
+2D:126e	You'd collapsed, so they carried you here.
+2D:12a9	Dr. Tofu is looking at Ranma.
+2D:138a	Akane's here.
+2D:1845	Ranma, are you okay?
+2D:185e	Oh, Akane.
+2D:1881	Are you okay?
+2D:1894	Yeah, I'm fine now.
+2D:18b5	Oh, thank goodness.
+2D:18dd	Thank you so much, Doctor.
+2D:1921	Hey, hear me out.
+2D:196b	You lost to Kodachi? That's pathetic.
+2D:199d	Sh-shut up! I was goin' easy on her!
+2D:19e2	Come on, let's go.
+2D:1a1e	Sorry to always trouble you, Doctor.
+2D:1a42	Not at all, not at all.
+2D:1a98	You're all right now, Ranma.
+2D:1ada	Try not to take on fights that are too much for you.
+2D:1b18	Thanks a lot, Doc.
+2D:1b49	Come again if you're ever in trouble.
+2D:1d56	Oh, be quiet!
+2D:1d71	Akane!
+2D:1d8b	Yes, Doctor!
+2D:1ee5	You're all right now, Ranma.
+2D:1f15	I had to pour hot water on you to treat you, so you're a boy again.
+2D:1f5c	Thanks a lot, Doc.
+2D:1fdd	Wonder where the old freak is.
+2D:1ffe	Hmm. I couldn't tell you.
+2D:210b	Thanks for takin' care of Ran-chan.
+2D:2162	Ah, you're awake, Ranma.
+2D:2185	You were out cold, so they carried you here.
+2D:2250	This is what you get for sneaking into the women's bath while I'm not around!
+2D:2294	A-Akane...
+2D:23a9	I oughta thank the Doc first.
+2D:23f0	Where do you think you're going?!
+2D:25ec	I waited and waited... and then they carried you out! You'd passed out from the heat!
+2D:264b	Let's go look for Happosai again.
+2D:267c	Yeah, good idea.
+2D:26c5	Why did you go into the women's bath?!
+2D:26f2	Tryin' to catch the old freak, what else?!
+2D:2738	Oh, really?
+2D:2751	Wh-what's that supposed to mean?
+2D:2779	You weren't in there for the same reason as him, were you?
+2D:27b3	D-don't be stupid! 'Course not!
+2D:27e6	Then don't you ever go into the women's bath again.
+2D:281b	O-okay, okay. I won't.
+2D:2865	All right. Then let's go look for Happosai together again.
+2D:2919	You're all right now, Ranma.
+2D:294b	Be careful not to stay in the bath too long.
+2D:2973	Y-yeah...
+2D:299b	Thanks a lot.
+2D:2a4d	I hear you fell off the wall at the bathhouse?
+2D:2a7d	Uh, no, see, I was tryin' to catch the old freak...
+2D:2ab2	Oh, so that's what it was.
+2D:2ad3	What'd you think it was?
+2D:2bb4	I hear you fainted in the women's bath?
+2D:2bdb	That's 'cause I was chasin' the old freak...
+2D:2c40	Come back if you're ever in trouble.

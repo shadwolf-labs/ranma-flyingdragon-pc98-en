@@ -1,0 +1,213 @@
+23:d35	This is the shopping street.
+23:d52	The shopping street.
+23:ea2	Huh?
+23:eb6	Ain't that Nabiki over there?
+23:ed4	Nabiki is looking all around the shopping street.
+23:f03	Ranma and the others walked over to Nabiki.
+23:fae	Huh?
+23:fbc	Ranma spotted Nabiki.
+23:1024	Hey, there's Nabiki.
+23:1092	Hey! It's Nabiki!
+23:1110	Huh? Ucchan's gone!
+23:1207	Ran-chan, hold on a sec.
+23:122e	What's up, Ucchan?
+23:1338	What's Nabiki up to?
+23:1377	Ranma, let's see what my sister's up to.
+23:13c6	Hey, wait a minute, Ranma.
+23:1405	Wait a minute, Ranma.
+23:1442	I wonder what Ucchan's up to.
+23:1481	Ran-chan, where are you going?
+23:14e2	Not right now.
+23:156a	This is the shopping street.
+23:1592	There still aren't many people around at this hour.
+23:15e6	Where could that old man be?
+23:1623	Oh, it's Nabiki!
+23:164c	Nabiki, what are you doing?
+23:1674	Oh, a little of this and that.
+23:169e	Don't tell me you're on a date?
+23:16bb	Are you kidding?
+23:16e9	I wonder what my sister's up to.
+23:1723	There's nobody we know here anymore.
+23:1766	That old man doesn't seem to be here.
+23:17a4	Let's try some other place.
+23:181e	There's Nabiki.
+23:184a	What's everybody doing?
+23:1867	At the sound of Akane's voice, the students took to their heels.
+23:18af	Well!
+23:18ec	Nabiki, what were you doing just now?
+23:1916	Oh, a little of this and that.
+23:1934	Hmmm...
+23:197c	I wonder what Nabiki was doing.
+23:19a7	Beats me.
+23:19c5	Nabiki was acting strange, wasn't she?
+23:19f9	Yeah.
+23:1a1c	Honestly, that sister of mine!
+23:1a4e	What could she be selling?
+23:1a79	Akane went closer to get a peek at what Nabiki was selling.
+23:1ace	But the students noticed Akane before Nabiki did.<F4>||Once again they all ran away.
+23:1b30	Hey, what are you all up to?!
+23:1b53	The students are already gone.
+23:1ba2	Nabiki! What have you been doing?!
+23:1bce	Now, now, don't get so worked up.
+23:1bfc	I am NOT worked up! It's just that you're all hiding something from me.
+23:1c52	Hmph.
+23:1c72	She's hidin' somethin', all right.
+23:1c93	I just know that sister of mine is plotting something weird.
+23:1cdc	The more she hides it, the more I want to know.
+23:1d3d	You're not getting away this time!
+23:1d6d	Nabiki!|What were you selling?
+23:1d96	Hee hee. It's a secret.
+23:1db6	Nabiki, you're so mean.
+23:1df3	Meanie.
+23:1e12	What?! Where, where?
+23:1e3a	Nabiki, where's that old man supposed to be?
+23:1e7a	She sure pulled a fast one on us.
+23:1e9c	That Nabiki. She's good at getting away.
+23:1ed9	I ain't got time for this anymore.
+23:1efd	Let's just leave her be.
+23:1f55	I don't see that old man anywhere.
+23:1f8d	Are there more people here than before?
+23:1fcd	Huh? Where is she?
+23:1ff9	Ukyo, what did you buy?
+23:2025	Let me see it, too.
+23:2053	Honestly! That Nabiki!
+23:208d	If you run away, I'll never forgive you.
+23:20c0	What did you get from Nabiki?
+23:20f7	N-None of your business...
+23:2122	Nabiki!!
+23:214f	When did you take pictures like these?!
+23:21a6	Nabiki, how could you sell pictures like that!
+23:21e5	Nabiki, you're going to get it when we get home!
+23:221f	Nabiki never comes up with anything but trouble.
+23:2259	Man, those photos were too much.
+23:2288	What's the matter, Ukyo?
+23:22af	With that old man, it just might work.
+23:22e9	That's Ukyo for you. Always prepared.
+23:231a	Oh! He's here already?
+23:2345	Ranma, will you be all right?
+23:235e	Heh! I'll take him down with the new move I learned.
+23:23e7	Oh! Ranma.
+23:241c	What are you doin' in a place like this?
+23:2445	Oh, nothing. Nothing at all.
+23:2469	Heh heh heh.
+23:2486	I'm kind of busy.|See you later!
+23:24bf	Nabiki disappeared down the shopping street.
+23:2536	What the heck are you doin'?
+23:2558	Oh, it's nothing, really.
+23:2590	I'm telling you the truth.
+23:25bc	Uh-huh.
+23:25d0	Oh, that's right! I just remembered something I have to do.|See you later!
+23:26a6	What are you up to?
+23:272e	You say it's nothin', but it looked like you were sellin' somethin'.
+23:276b	Just some worthless stuff.
+23:2789	Worthless stuff, huh?
+23:27a7	Oh, that's right, I had something to do.|Well, see you!
+23:27f5	Nabiki disappeared down the shopping street.
+23:2825	Ah, damn it!|She got away again.
+23:2897	Oh, it's nothing, really.
+23:28f8	Oh! It's Happosai!
+23:2910	Nabiki pointed toward the other end of the shopping street.
+23:2942	Huh?
+23:296f	Nabiki is pointing toward the other end of the shopping street.
+23:29c1	Oh, I just remembered something I have to do.
+23:29e3	Nabiki!|You're not getting away this time!
+23:2a0f	Akane grabbed Nabiki by the arm.
+23:2a3e	There's no fighting Akane's monster strength.
+23:2a74	I won't run away anymore, so let go of my arm.
+23:2ac8	What kind of photos are you sellin'?!
+23:2af4	Heh heh. Just earning a little pocket money.
+23:2b2d	Never mind that, Ranma.
+23:2b4a	How about some secret photos of Akane? Five for 3,000 yen.
+23:2b7a	Nabiki held out the photos of Akane.
+23:2bbd	Huh?
+23:2bdf	Who'd want those?!
+23:2c01	Oh, too bad. They're a real find.
+23:2c2a	Special price, just for you: 2,500 yen.
+23:2c60	N-No, thanks.
+23:2c7b	My, you just can't admit it, can you?
+23:2c9f	I'll put it on your tab, so go on, take them.
+23:2cd8	Here, your photos.
+23:2cea	Ranma was forced to buy the photos of Akane.
+23:2d26	W-Well, I ain't got any money on me right now, but maybe I'll take 'em...
+23:2d74	Then I'll put it on your tab.
+23:2d97	Here, your photos.
+23:2daa	Ranma got the photos of Akane.
+23:2e15	Ha, ha ha...
+23:2e3a	That better be all of them!
+23:2e58	Th-That's all of them...
+23:2e74	Nabiki hid her hands behind her back.
+23:2eb3	What are you hidin'?!
+23:2ecf	Hey, that's my merchandise!
+23:2eef	Merchandise, my foot!!
+23:2f06	Ranma got the photos that Nabiki was hiding.
+23:2f55	But that's my merchandise...
+23:2f7a	Ah ha ha ha!|So, do you like them?
+23:2fa5	Of course I don't!!
+23:2fd5	When did you take these photos?!
+23:3000	Oh, it was easy. You two never watch out.
+23:3032	Grr...
+23:3054	Don't you ever take photos like these again!
+23:3085	Then don't let yourselves be photographed.
+23:30b7	Now look here...
+23:30dd	I'm counting on you two to make me more money.
+23:3107	Not on your life!
+23:312d	Well, I'm going home now.
+23:3150	See you!
+23:3172	Nabiki went away.
+23:3220	I like places with lots of folks passing by.
+23:3259	With this many people around, you could make a bundle.
+23:3296	Say I sell 40 okonomiyaki an hour...
+23:32c3	Ucchan! We're lookin' for the old freak, remember?!
+23:32f6	Oops! There I go, thinking about business again.|Sorry about that, Ran-chan.
+23:3353	Still, it'd be a crying shame not to do any business here.
+23:33b5	Ucchan, what the heck did you buy?!
+23:33e7	This is something I can't show you, Ran-chan.
+23:3424	Come on, tell me what you bought.
+23:344c	No way, Ran-chan! I'm too embarrassed!
+23:3484	Ucchan, please, just let me see it.
+23:34b3	...Oh, all right. I'll show you.
+23:34dc	Ukyo held out a photo to Ranma.
+23:3511	Ranma got the photo.
+23:3543	How embarrassing!
+23:3568	Akane, you've sure got nerve.
+23:3591	My sister did it all on her own!
+23:35c7	Ran-chan, aren't you embarrassed?
+23:35f1	Now look here!
+23:3610	That was a mighty nice photo you let me see, Ran-chan.
+23:363e	Ucchan, now listen!
+23:3671	I've got a great idea!
+23:3690	Oh yeah? What is it?
+23:36aa	We'll lure the old man out and catch him.
+23:36db	Lure him out? With what?
+23:3714	I'll cook some okonomiyaki, and we'll use that as bait.
+23:3760	Who'd ever fall for an obvious trap like that?
+23:37ac	Well, let's just give it a try.
+23:37dc	Ukyo started getting ready to make okonomiyaki.
+23:384a	So I cook the okonomiyaki like this...
+23:387a	Man, that smells good.
+23:38aa	And I put it down on the street...
+23:38db	What a waste.
+23:38f6	It's a trap, so it's okay.
+23:3922	Then I pile up more and more of them...
+23:3958	That many...? What a waste.
+23:397e	.<F7>.<F7>.And just then...
+23:39b5	Yippee!|Okonomiyaki!
+23:39f6	See? He fell for it.
+23:3a1a	Mmm, this is delicious!|Munch munch, munch.
+23:3a46	Happosai started eating the okonomiyaki.
+23:3a74	Geez, you old freak! Ain't you got any shame, showin' up like that?!
+23:3ace	Still, it's kind of a letdown when he falls for it this easily.
+23:3b19	Go get him, Ran-chan!
+23:3b82	Munch, munch, munch...
+23:3b9c	Happosai is busily eating the okonomiyaki without a word.
+23:3bde	Listen when people talk to you!
+23:3bff	Munch, munch, munch...
+23:3c1f	This time I'm gonna flatten you for good, so get ready!
+23:3c7e	Heh heh heh. You've got guts, my boy, taking me on.
+23:3cb3	I'm gonna pay you back for everything you've done to me.
+23:3d0f	You never had a chance of beating me in the first place.
+23:3d49	Why, you... rotten old freak...
+23:3d68	With his last ounce of strength, Ranma lunged at Happosai.
+23:3dac	Hah! You don't know when to give up!
+23:3dc6	Bonk!
+23:3ddb	Ranma passed out.

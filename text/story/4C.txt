@@ -1,0 +1,37 @@
+4C:cb6	This is Happosai's room.
+4C:cd8	Happosai's room.
+4C:ed5	I ain't budgin' till I've challenged the old freak!
+4C:f48	Is the old freak in here?
+4C:fa7	Is he in here after all?
+4C:1008	Where's that old freak hidin'?!
+4C:1143	Ranma shook the sewing box.
+4C:1162	Rattle, rattle, rattle.
+4C:117e	He's not in here.
+4C:11ad	Ranma shook the sewing box.
+4C:11e8	Nothin's changed.
+4C:124e	Nothin' strange about it.
+4C:1291	Maybe in the dresser?
+4C:12a8	Ranma looked in the dresser, but Happosai wasn't there.
+4C:130a	Ranma checked every single drawer, but there was no sign of Happosai.
+4C:137c	Ranma checked every single drawer.
+4C:13c1	Happosai popped out of the dresser.
+4C:151b	This time you're gonna read it!
+4C:1576	Okonomiyaki! Goody!
+4C:15a5	How can you eat that much, you old freak?!
+4C:16ca	Think he's somewhere in this room?
+4C:1702	Any sign of the old man, Ran-chan?
+4C:1742	If you're in here, old man, come on out!!
+4C:1778	Is he really in here?
+4C:17c8	I don't ever want to see that old man's scary face again.
+4C:180a	Just the thought that he might be somewhere in this room... Ooh, scary!
+4C:1872	And just what is so scary?!
+4C:18a8	Eek! Eeeeeeeek!|There he is!!
+4C:18d5	Anybody'd freak out at the sight of you!!
+4C:196a	Waaaaaaaah!
+4C:1998	Huh? Ucchan?
+4C:19d2	I've never been so scared in my whole life.
+4C:1a12	S-sorry about that.
+4C:1a2e	Ran-chaaaan!|Let's get out of this room, quick! Please?
+4C:1ac3	Ukyo, my sweet!
+4C:1aeb	You old freak! You gotta be full by now!
+4C:1b0f	Sniff, sniff... There's that lovely smell again!

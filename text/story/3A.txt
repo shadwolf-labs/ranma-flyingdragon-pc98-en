@@ -1,0 +1,181 @@
+3A:c92	You are at the riverbank.
+3A:cac	The riverbank.
+3A:d76	I gotta get back, quick...
+3A:f76	Hey, Ucchan's washin' the dishes.
+3A:fe5	Akane's sittin' on the ground.
+3A:1105	What does Akane want from me?
+3A:113e	I'm worried about Akane.
+3A:118c	Doesn't look like I can run from this one.
+3A:11ba	Now I've got no choice but to see it through.
+3A:11f6	Guess there's no gettin' away.
+3A:1230	What a pretty river.
+3A:12a6	Hm? There's fish swimmin' in there.
+3A:12df	Great, now I'm a girl.
+3A:1311	It's the river from before.
+3A:133b	There's fish swimmin'...
+3A:136e	Ranma looked over his shoulder. Genma was standing behind him.
+3A:13a5	Pop, what were you gonna do?
+3A:13cf	Ha ha ha!
+3A:13e9	N-Nothing at all...
+3A:1411	Pop's lookin' at the fish in the river.
+3A:1445	The river's flowin' along nice and easy.
+3A:1479	Yoo-hoo!
+3A:148f	You gotta do that at least once when you're in the mountains.
+3A:14d1	Now I can beat the old freak.
+3A:1505	The river, huh? Looks cold.
+3A:1539	There's nobody here.
+3A:156d	Looks cold...
+3A:1588	Just then, Akane came over from the camp.
+3A:15fc	There's Akane.
+3A:1628	Gyaaaaah!
+3A:1642	Now I've turned into a girl.
+3A:167a	Akane's got a serious look on her face.
+3A:16e0	Ucchan's doin' the dishes.
+3A:1724	Geez, that Akane...
+3A:1759	Akane fell down, and now she's cryin'.
+3A:1793	Ryoga looks kinda mad.
+3A:17c7	Ryoga's furious.
+3A:17ff	What's Ryoga got into his head this time?
+3A:183d	Ryoga's mad.
+3A:186d	Looks like nothin' I say is gonna help.
+3A:18a5	Now there's nothin' left but to go all the way.
+3A:1911	Ryoga's mad for real.
+3A:1935	In that case, I'm gonna make him as mad as he can get!
+3A:1982	All right, he's snapped!
+3A:19b9	Ryoga's completely lost it.
+3A:19f5	The way I am now, it's all I can do to dodge.
+3A:1a3f	Ryoga's so intense, he's givin' me the chills.
+3A:1a92	Isn't there anything here?
+3A:1acf	The way I am now, I can't even lift a rock like this!
+3A:1b0f	Isn't there anything even I can lift?
+3A:1b49	This is how I'll make Kuno mad.
+3A:1c31	There's fish swimmin' around.
+3A:1c4f	But they're no use to me right now.
+3A:1ca8	That's a big rock!
+3A:1cd4	Ugh, it won't budge!!
+3A:1cf8	It's too heavy to lift.
+3A:1d29	Looks heavy...
+3A:1d4d	No way I can do it like this. I'd better leave it.
+3A:1f55	We shall not want for drinking water here.
+3A:1f87	Oh? That is a fish, there.
+3A:1fbc	Good grief, what a waste.
+3A:1ff6	It is about time we set up camp.
+3A:2049	A pity about that fish.
+3A:20b4	Wow, what a pretty river!
+3A:20d8	This water looks tasty.
+3A:2110	Ran-chan, I bet okonomiyaki made with this water would be great.
+3A:2160	Aw, too bad about the fish, Ran-chan.
+3A:2184	Ah... ah-choo!
+3A:21b8	Let's hurry back so I can make some okonomiyaki.
+3A:2200	Ran-chan, you still won't give up on your training?
+3A:2232	Of course not.
+3A:225a	Ran-chan...
+3A:2276	What are you gettin' so serious for?
+3A:22a8	There's gotta be some way.
+3A:231c	Kuno's the only one left.
+3A:2348	Yeah, looks like it...
+3A:2370	Ranma, isn't there only one thing left to try?
+3A:23a0	What thing?
+3A:23c6	To make Kuno fight for real, you'll have to go to him as a girl.
+3A:2408	A girl...
+3A:242a	Come on, there's no time to think. You have to do it right now!
+3A:246f	H-Hey, wait...
+3A:248e	Ker-splash!!
+3A:24a5	Ranma was pushed into the river.
+3A:250d	That's cold!!
+3A:2527	You didn't have to push me in!
+3A:255b	Sorry. I was in such a hurry...
+3A:2593	Now hurry up and go train with Kuno.
+3A:25c9	All right, all right, I'll do it!!
+3A:2605	What are you hanging around here for?
+3A:2637	Hurry up and go see Kuno!
+3A:266b	Yeah...
+3A:268f	Go on, hurry!
+3A:26cb	Sniff... sob...
+3A:26fb	Geez, you're hopeless.
+3A:2749	Why couldn't you just stay home like a good girl?!
+3A:277d	Wh-What's that supposed to mean?!
+3A:279b	You went and left me behind, just me.
+3A:27d5	And I still came all this way because I was worried.
+3A:2805	That's just it! I'm sayin' nobody asked you to!
+3A:283e	Look, the thing is...
+3A:2860	I never wanted you to come here in the first place, Akane!
+3A:289c	Why not?
+3A:28c2	Because I can't cook like Ukyo?
+3A:28ee	No...
+3A:290e	Because I'm not strong like Ryoga?
+3A:2938	That's not it...
+3A:295a	I'm no use for anything, so I'm just in the way, right...?
+3A:29a4	I'm going home!!
+3A:29b8	N-No! That's not it!!
+3A:29f3	I-It's just...
+3A:2a11	You're the one person I didn't want to see me weak and pathetic!
+3A:2a8c	Oh, please. You're not all that cool when you're strong, either.
+3A:2ac8	Why, you...
+3A:2ae2	Here I am bein' all humble, and you...
+3A:2b06	When were you ever humble?!
+3A:2b23	...And at that very moment...
+3A:2b61	Ryoga appeared.
+3A:2b8b	Ryoga...
+3A:2bb3	What?!
+3A:2bd3	R-Ryoga, you've got it all wrong.
+3A:2c05	We really weren't doing any...
+3A:2c4e	I'm telling you...
+3A:2c7e	It's not like that...
+3A:2cae	Ryoga...
+3A:2cfc	Wh-What is it?
+3A:2d2d	I'm sorry, Akane.
+3A:2d4b	Huh?
+3A:2d6b	It's just, you were so cute and alluring...
+3A:2da5	Excuse me?
+3A:2dc5	...I kinda got carried away!!
+3A:2de9	Wha...
+3A:2e1a	Wh-What kind of nonsense is that?!
+3A:2e4a	Ryoga, he's lying! It's a lie!!
+3A:2e81	It's a lie, a lie!!
+3A:2ead	Ranmaaa!
+3A:2ed1	Stop it!
+3A:2ef7	Stop it!! You'll kill Ranma!!
+3A:2f26	Stay back, Akane! You're gettin' in the way of my training!!
+3A:2f6c	Training?
+3A:2fb7	Ranma!!
+3A:2fd3	Clothes in disarray...
+3A:2fef	A maiden's tears...
+3A:302d	You...! What did you do to Akane?!!
+3A:305e	Huh?!
+3A:30a2	Hey, you've got the wrong idea!
+3A:30c6	No excuses!!
+3A:30de	Forgive me, Akane.
+3A:311b	If only I hadn't gone soft and had finished Ranma off while we were training...
+3A:3179	Then you would never have had to suffer this!
+3A:31b6	What the heck do you think happened here?!
+3A:31e0	I'll kill you!!
+3A:3202	Hey, calm down!
+3A:3220	I was a fool to let you live!!
+3A:326b	Ranma, prepare to die!!
+3A:32a7	Ranma, are you ready to die?!
+3A:32d5	Don't you take one more step toward Akane!
+3A:3317	Well, what's done is done, y'know?
+3A:3354	Snap!!
+3A:33ab	Ryoga is angry!
+3A:33e9	Ranma, I'll never forgive you!
+3A:3406	Wham!!
+3A:3451	Pow!!
+3A:34c6	Traaaaaining?!
+3A:34e6	How can you be so casual about it?!!
+3A:3508	Here goes! The spiral step!
+3A:358d	Ungh...
+3A:35a7	If I lose here, I'll be a weakling for the rest of my life!
+3A:35d9	What are you mumbling about?!
+3A:35fd	This will finish you! Prepare to die!!
+3A:362a	Yeah? Bring it on!
+3A:3672	Ka-booooom!
+3A:36bf	Oh, you're right.
+3A:36db	Ranma, that settles what we are having for dinner... Go and catch it!
+3A:371d	Shove!
+3A:3730	Genma pushed Ranma.
+3A:3751	Ker-splooosh!
+3A:377b	Wh-What'd you do that for?!
+3A:3799	Hurry up and catch that fish.
+3A:37b7	It took off ages ago, 'cause you pushed me in!
+3A:37f2	Good grief. What a waste of a fish.

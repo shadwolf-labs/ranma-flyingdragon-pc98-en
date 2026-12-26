@@ -1,0 +1,33 @@
+41:cb6	This is the residential street.
+41:cd2	The residential street.
+41:e2e	Ranma, wait a minute.
+41:e52	Ranma tried to leave, but Akane held him back.
+41:ecf	The residential street, nice and quiet as always.
+41:f01	That old freak! I'm gonna catch him and beat him to a pulp!
+41:f4b	The old freak's at the Sarada-yu!
+41:f7d	Now I'll never get my old strength back.
+41:fbf	I was no match for the old freak after all...
+41:1005	What can I do when I'm still this weak...?
+41:104d	This is it! This is it!
+41:1079	I gotta get home, quick!
+41:12e1	Hey, isn't that Mr. Saotome over there?
+41:1332	Mr. Saotomeee!
+41:1346	Genma came over to them.
+41:1397	Did you find Happosai?
+41:13cd	What do you mean, "that way"?
+41:1430	Ranma, let's hurry!
+41:145e	If we don't catch that old man soon, the bathhouse will be in big trouble.
+41:14ae	Ranma, come on, let's go!
+41:1550	Ah, there you are at last.
+41:1582	Pop, did you find the old freak?
+41:15aa	Yes, I saw him running off that way.
+41:15fd	That way is THAT way!
+41:1617	Genma pointed toward the Sarada-yu bathhouse.
+41:165c	Ranma, how long are you going to dawdle?|Get going!
+41:16a3	Pop, you sure about this?
+41:16cc	Don't you trust your own father's word?!
+41:1702	Go, and be quick about it!!
+41:179c	Where has Happi gone?
+41:17d2	Hmm. The bathhouse!
+41:1820	Hurry, Son-in-law!|Once Happi starts running wild, it'll be too late!
+41:186d	Hurry, Son-in-law!

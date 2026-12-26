@@ -1,0 +1,52 @@
+34:cb1	The party left the mountain path and went into the forest.
+34:cf4	Deep in the mountain forest.
+34:d52	Deep in the mountains, where no one has ever set foot.
+34:eff	It's quiet and gloomy in this forest.
+34:f33	It's dead silent all around.
+34:f67	It's quiet and gloomy in this forest.
+34:f87	It looks more and more like somethin's gonna jump out at us.
+34:fab	C-cut that out!
+34:fdb	There's not a sound anywhere.
+34:100f	We keep walkin' and walkin', and it's still nothin' but trees.
+34:1049	Nothin' around here but trees, packed in tight.
+34:1087	Hey!|I see flat ground over there!
+34:10b4	Th-that's my Ran-chan!
+34:10d8	We made it out alive!
+34:1100	I-I can't stop crying!
+34:1167	Now I can hear birds singin', too.
+34:119f	I see a clearing over there.
+34:13cc	If there was a shortcut, why didn't we take it in the first place?
+34:1408	What do you think training is?!
+34:143a	So this thick forest is the shortcut?
+34:1494	Pop, I'm amazed you know such a complicated way.
+34:14f4	Hey, you ain't said a word for a while now.
+34:1560	Hey, Pop.
+34:157a	Hmm.|I seem to have taken a wrong turn.
+34:15a1	POP!!!
+34:15c9	At any rate, we can only push on.
+34:15f3	Gimme a break.
+34:1629	Hmm, it's like the Sea of Trees at Mt. Fuji, where we once went to train.
+34:1663	That time you turned back at the entrance!
+34:16a1	That was because, you see, I suddenly got a stomachache...
+34:16d5	Suuure.
+34:16ff	At any rate, we can only push on.
+34:1752	I never thought we'd get out alive!!
+34:178c	We're aliiive!
+34:17a4	Genma is waving at the clearing.
+34:1803	This place gives me the creeps.
+34:187e	H-hey, Mr. Saotome.
+34:18a8	Aw, gimme a break!
+34:18dc	Which way's out?
+34:190a	This place really gives me the creeps...
+34:1934	Ah! Over there! Somethin' all floaty!!
+34:1966	EEEEEEEK!!
+34:1984	Just kiddin'. It's a joke, a joke.
+34:19a3	W H A M ! !
+34:19ce	...I told ya it was a joke.
+34:19fe	You and your lousy jokes!
+34:1a48	KYAAAAAH!
+34:1a77	W H A M ! !
+34:1aa4	Don't talk to me all of a sudden! You scared me!
+34:1ad6	That's no reason to go whackin' people!
+34:1b1b	C'mon, let's get through this forest.
+34:1b64	C'mon, let's get outta here.

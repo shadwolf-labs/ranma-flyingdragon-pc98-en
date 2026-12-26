@@ -1,0 +1,60 @@
+14:d2b	This is Ranma's room.
+14:d4c	Ranma's room.
+14:db1	Hey, Ranma! Get up! It's time for practice!
+14:df5	Zzzzzzz...
+14:e0b	Ranma still won't wake up.
+14:e41	Genma tossed some firecrackers into Ranma's mouth.
+14:e88	Pop-pop-pop-pop-bang!
+14:ea5	Bwah!
+14:ec6	Ranma jumped out of bed in shock.
+14:ef2	Hey! What's the big idea?!
+14:f20	Ranma leaped up and took a swing at Genma.
+14:f66	Wh-what are you doing?! Your own father goes to the trouble of waking you!
+14:faa	There's gotta be a better way to wake a guy up!
+14:fe3	Nonsense! It's your own fault for not getting up!
+14:101a	That's no excuse!
+14:1038	If you're up, then get ready.|It's time for morning practice.
+14:107a	I'll be in the dojo, so hurry up and come!
+14:10b3	H-hey! Get back here!
+14:10cd	Genma is gone.
+14:10f1	Damn it! I'm gonna pound Pop flat at practice!
+14:1135	Fnyuh?
+14:1143	Ranma woke up.
+14:1165	Ah, you're awake.
+14:1182	Whuh? Mornin' already...?
+14:11a4	Stop dozing. We're going to the dojo for morning practice.
+14:11db	Okay, okay. I'll get ready. You go on ahead.
+14:1213	Then I'll be waiting in the dojo. Don't be long.
+14:1275	Yaaaaawn... Man, I slept good.
+14:1373	You see a chest of drawers and a backpack.
+14:13ff	Water is dripping from Ranma's clothes.
+14:150a	That's the backpack I take on training trips.
+14:154c	Don't need it right now.
+14:1585	That's the chest with my spare clothes in it.
+14:15c1	Better leave it shut.
+14:15e2	Ranma opened a drawer of the chest.
+14:160f	Th-this is women's underwear!
+14:1641	Oh, right. It's the women's underwear Kasumi bought me, even though I never asked for it.
+14:16a7	What am I supposed to do with this stuff?
+14:16d7	A bra!
+14:16eb	Ranma put the bra in his pocket.
+14:1739	Hm? There's somethin' else in here!
+14:176d	I ain't got time for this.
+14:179d	Panties!
+14:17b1	Ranma put the panties in his pocket.
+14:17ff	Nothin' left but men's clothes...
+14:182e	I think Kasumi's got the wrong idea about me.
+14:1941	Just because my body turns into a girl's...
+14:1985	...I wonder, does this really take a load off your chest?
+14:19be	ACK!|What the heck am I thinkin'?!
+14:1a05	...Kasumi's got the wrong idea about me, all right.
+14:1a48	Ranma is holding the panties in both hands.
+14:1a7a	I can't let anybody see me like this!
+14:1ab9	I gotta give this to Akane's dad.
+14:1b0b	Talk partner no. =
+14:1b20	<F3>Programmer:<F2>|Uh-oh! You shouldn't be able to talk here...
+14:1c3e	Doesn't look like Happosai's in here.
+14:1da9	Nothin' I can do about it now.
+14:1e0b	Oh, I forgot to hand this over.|Oh well, I'll just dump it here.
+14:1e48	Ranma dumped the newspaper in the room.
+14:1ea1	I'm gonna find him and let him have it!

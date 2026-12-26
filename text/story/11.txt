@@ -1,0 +1,223 @@
+11:de3	Where are you off to, Ranma? You haven't even had breakfast.
+11:e35	If I run for it now, they'll only get the wrong idea.
+11:e7a	I'm beat. I ain't got the energy to move.
+11:eb9	Come and have breakfast, Ranma.
+11:ee1	Y-yeah, good idea.
+11:1062	Wh-what's the matter?
+11:1094	C'mon, say somethin'!
+11:10fc	Ahem!|Ah, Ranma.
+11:1127	What is it?
+11:113f	I hear that something... happened between you and Akane this morning?
+11:1179	Yeah, well, sort of...
+11:11a9	Then it's true! You forced your way into Akane's room first thing in the morning?!
+11:11fa	No, I mean...
+11:1230	Now, now, it's all right. I'm not blaming you for anything.
+11:1273	Huh?
+11:12a3	I always said Ranma ought to be more forward. Don't you agree, Akane?
+11:1302	The future of the Tendo Dojo is secure!|Waaaaaaah!
+11:1349	Is this true, Ranma?
+11:136c	Well, I wouldn't call it peepin'...
+11:1397	Was it really just an accident?
+11:13b7	Sure it was.
+11:13d8	Ah, I see, Ranma!|You mean you looked at her openly, like a man!
+11:1417	N-no... Uh, I mean...
+11:143b	To think you've grown so fond of Akane!|Thank you!
+11:14d6	Oh, Dad!
+11:1552	Dad!|Don't go deciding things for me!!
+11:15f6	Look, I do feel bad about it.
+11:1619	It's a little late for that.
+11:1639	Yes, yes, splendid. You're engaged, so where's the harm?
+11:167e	Dad!
+11:1696	But it really was an accident!
+11:16c6	Oh, sure...
+11:16e2	And in your room, I was only tryin' to grab the old freak.
+11:1747	The bath was an accident, too.|Besides...
+11:1777	Besides what?
+11:178a	I only saw ya for a second. That don't even count as lookin'.
+11:17bf	And I'm used to seein' a naked girl. I got my own body for that.
+11:17fb	My chest's bigger than yours, too.
+11:1828	<F3>What did you saaay?!<F2>
+11:1855	Whack!
+11:186d	Akane walloped Ranma with the table.
+11:18b3	[That one was your own fault, Ranma.]
+11:18df	I'm through with you, Ranma!
+11:1929	Breakfast at long last.|Let's eat.
+11:196c	Breakfast at long last.
+11:199b	Ahem.
+11:19e9	I'm going to have my breakfast.
+11:1a15	Let's eat.
+11:1a43	All I've had so far is my miso soup.
+11:1a8b	Well, now that the challenge match is over, let's have breakfast.
+11:1af0	Well, if Akane was just a little bit cuter...
+11:1b32	Is that the only way you know how to talk?!|Ranma, you jerk! You pervert!
+11:1b85	Ranma's a pervert...?
+11:1ba5	Oh, my, how dreadful.|I didn't know Ranma was a pervert.
+11:1be5	How terrible! To think that Ranma is a pervert...
+11:1c1e	[Ranma, a pervert...]
+11:1c3e	Knock it off, all of you!
+11:1c61	I can't stand a girl who won't listen to reason!
+11:1c88	You've got no right to talk to me like that.
+11:1cc0	Do you mean to say...|that Akane isn't good enough for you, Ranma?
+11:1cf9	It ain't a matter of good enough...
+11:1d29	I see. Then all is well.
+11:1d69	Then I leave Akane in your hands, Ranma.
+11:1d9e	Uh, well, y'see...
+11:1dbf	Don't think you can talk your way out of this!
+11:1df1	Why would I want anything to do with Akane, anyway...
+11:1e27	So Akane isn't good enough for you after all?
+11:1e9e	H-hi there...
+11:1eb9	How can you act as if nothing happened?
+11:1ee1	What's your problem?
+11:1ef6	Hmph!
+11:1f42	Hey, wait a sec.
+11:1f74	I said wait a sec!
+11:1fa5	Don't you "wait a sec" me!|You wrecked my room!
+11:1fda	That wasn't my fault.
+11:200a	It was the old freak who was goin' through your underwear.
+11:2034	And you were right in there with him.
+11:2073	I was just tryin' to catch that old freak Happosai!
+11:20b4	Hmph. I'll bet.
+11:20d9	Dad! What are you talking about!
+11:2101	I think you got the wrong idea here.
+11:2138	Dad! I don't care one bit about Ranma...
+11:2171	Take good care of Akane, Ranma.
+11:21a1	Waaaaaaah!
+11:21bf	Don't go deciding that for me!
+11:222d	It's your own fault for going through my underwear, Ranma.
+11:2263	I keep tellin' ya, I didn't!
+11:22ae	Why would I care about your underwear?
+11:22ea	What was thaaat?!|After you peeped at me naked!
+11:234e	You did see me naked in the bath! That much is true!
+11:23ab	That was an accident, pure and simple!
+11:23d9	Oh! What a lame excuse!
+11:23fd	Oh, yeah?!|If I'd known you were there, d'ya think I'd have just strolled right in?
+11:2463	You're saying you didn't peep?
+11:248b	Of course I didn't!
+11:24a7	Ah, I see, Ranma!|So you weren't peeping. You looked at her openly, like a man!
+11:2501	Uh, well, that's...
+11:2520	I see, I see. In that case, my mind is at ease.
+11:2555	At ease about WHAT?!
+11:25b9	I never touched Akane's underwear!
+11:25e9	I saw you with my own eyes.
+11:2621	Quit makin' stuff up! Everybody's gonna get the wrong idea!
+11:2666	Making stuff up?! Me?!
+11:2699	Humph!
+11:26c7	Oh, honestly!
+11:26f4	What a family...
+11:2718	You're part of it.
+11:272d	What did you say?!
+11:274b	Okay, chow time!
+11:276a	Nyaaaaaaaaah...
+11:2787	...nyah!
+11:27c4	Let's eat.
+11:282e	Ryoga!|What on earth is the matter?
+11:2865	Um, listen, Ryoga, it's all right now.
+11:28a5	Whew! Now I can finally eat in peace.
+11:28d8	This is no time for that! Ryoga's out cold!
+11:291c	He came at me first. It ain't my fault.
+11:2965	Ryoga, are you all right?
+11:2983	Ryoga is out cold.
+11:29a5	Ah, just leave him there.
+11:29d5	Dad!|Ranma's being horrible!
+11:2a36	I heard all about it, Ranma.
+11:2a59	Huh?! H-heard what?
+11:2a83	Well, well...
+11:2a9a	Wh-what?
+11:2ac0	So... how was it, Ranma?
+11:2ae7	Huh? How was what?
+11:2b10	You're quite the operator, Ranma.
+11:2b3e	Huh...?
+11:2b63	You're a really bad boy, aren't you?
+11:2b93	Who's a bad boy?!
+11:2bc2	So what went on in Akane's room?
+11:2bec	The underwear... I mean, that old freak Happosai...
+11:2c28	Akane's underwear?
+11:2c45	I'm tellin' ya, it was the old freak goin' through it!
+11:2c7c	Oh, so it's true!|You saw Akane naked...?
+11:2cb8	I wasn't peepin'!
+11:2cff	So you really did peep at Akane naked.
+11:2d43	W-well, yeah, I saw her, but...
+11:2d75	It's not like I wanted to see her.
+11:2da7	Then what was it?
+11:2dc7	An accident. Just an accident.
+11:2def	So you accidentally came by, Akane accidentally was there, and you took a peek.
+11:2e3b	<F3>Nooooo!<F2>|You make it sound like I enjoyed it!
+11:2e91	Oh, didn't you?
+11:2eab	Of course not!|Why would I go sneakin' around peepin' at her?
+11:2f27	You're young. I understand that you'd want a look.
+11:2f61	Well, don't understand!
+11:2f8e	Ewww. So you're just like the old man, Ranma.
+11:2fc6	Don't lump me in with that old freak!
+11:2ffa	I'd better watch out, too.
+11:3022	I was only tryin' to catch the old freak!
+11:307d	So it was just a lovers' quarrel after all?
+11:30b0	Nabiki!
+11:30ca	Now, now, it's good to see them so lively.|Isn't it, Kasumi?
+11:3114	Wh-what are you saying!
+11:313e	Yes, being lively is what counts.
+11:3160	Not you too, Kasumi!
+11:3184	Oh, I almost forgot. Shall we have breakfast, then?
+11:31c7	I want my breakfast already.
+11:3232	Let's eat!
+11:3269	At this rate, we'll never get to eat.
+11:32aa	Oh, give it a rest, will you?
+11:32df	Well, I'm eating.
+11:330b	Hmmmmm.
+11:3322	Hey, what's that look for?
+11:3366	Ranma, let's have breakfast.
+11:338d	Y-yes, ma'am.
+11:33af	Let's eat.
+11:33c8	Eat as much as you like.
+11:3445	Please be good to Akane.
+11:3464	You got it all wrong!
+11:348b	Oh, my. Akane's underwear?
+11:34ac	It wasn't me!
+11:34d7	You really mustn't peep, you know.
+11:3501	I wasn't peepin', honest.
+11:354f	But Ranma, I already bought you some underwear of your own.
+11:3583	I don't need any girls' underwear!
+11:35d1	Oh, my.
+11:35ec	Come, come, let's have breakfast.
+11:3625	Would you like to have breakfast with us, too, Ryoga?
+11:365d	Won't you join us, Ryoga?
+11:368b	Ranma, I do think one can be a little too forward.
+11:36c5	That's not what this is about...
+11:36f7	Oh, my. Ranma, how naughty.
+11:3720	It ain't like that!
+11:3750	[Let's eat!]
+11:377f	[Is breakfast ready yet?]
+11:37aa	[I'm hungry.]
+11:37d8	[Chow! Chow!]
+11:37fd	[Let's eat.]
+11:3824	[Hurry up with breakfast.]
+11:3852	[This time for sure: let's eat!]
+11:38a6	Ranma! You've insulted Akane one time too many! I won't stand for it!!
+11:38ea	What was that?!
+11:3900	Ryoga, it's all right now. Just forget about it.
+11:3941	You heard her.
+11:399a	Akane may forgive you, but I won't!
+11:39c8	Yeah? So what're ya gonna do about it?
+11:3a01	For Akane's sake, I can't let you live!
+11:3a3e	Oh, well. Looks like he really wants a fight.
+11:3a70	Here I come, Ranma!
+11:3af5	Ha ha ha! Did that teach you a lesson, Ranma?
+11:3b36	Ooooh...
+11:3b49	Now he's out of the way.
+11:3b6d	Akane, I, uh... Would you... with me...
+11:3b99	Ryoga seemed to have something to tell Akane, but the words stuck in his throat.
+11:3bfd	Ka-wham!
+11:3c0f	Ranma sprang up and knocked Ryoga flat.
+11:3c51	Hey, Ryoga! This fight ain't over yet!
+11:3c82	So you still haven't had enough.|I'll make you hurt even more! Let's fight!!
+11:3ce4	Ryoga is sprawled out, unconscious.
+11:3d21	Heh... All talk and no punch.
+11:3d47	Tch!|He sure made me work for it.
+11:3dc6	Hey, Ryoga!
+11:3dde	No good. He's out like a light.
+11:3e0f	A peaceful breakfast was about to begin.
+11:3e39	But just then...
+11:3e88	Ranma, prepare to die!
+11:3e9e	Suddenly, Ryoga appeared.
+11:3ed2	Where'd you come from?! What do ya want, Ryoga?
+11:3f03	Akane, leave this to me!
+11:3f35	Huh?

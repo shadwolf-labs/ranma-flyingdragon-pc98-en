@@ -1,0 +1,202 @@
+B2:d88	Arf arf arf!
+B2:d9d	Shirokuro is barking with all her might.
+B2:e76	Gosunkugi appeared.
+B2:e94	S-Saotome...
+B2:eb6	Hm? What are you so jumpy about, Gosunkugi?
+B2:ee8	I-it's nothing...
+B2:f0a	Somethin's fishy here. You're hidin' somethin' too, ain't you?
+B2:f52	Eek!
+B2:f63	Hey, what've you got there?!
+B2:f87	It's my little helper!
+B2:fa0	Helper?|Huh? What's this...?
+B2:fe2	Yaaaaaaaaah!!
+B2:1006	Ha ha ha ha!|You fell for it, Saotome.
+B2:1040	Aaaaaaaah!
+B2:105d	My mighty little helper.
+B2:107d	Aaaaagh...
+B2:1094	You can't stand cats, can you, Saotome?
+B2:10bc	Ranma fainted.
+B2:11ce	Shirokuro just stares blankly.
+B2:12e2	Arf arf arf!
+B2:12fd	Oh, so he's here!!
+B2:142d	What's goin' on?
+B2:145a	No time for that. I gotta do somethin'...
+B2:14a3	First I'd better talk it over with everybody.
+B2:14e2	I ain't leavin' till I find the old freak.
+B2:152f	I ain't leavin' till I beat the old freak.
+B2:1578	What the heck was that?
+B2:15ad	I still can't believe it.|I gotta make sure.
+B2:15f3	I'm gonna finish off that old freak.
+B2:1631	Ranma, do you know where that old man is headed?
+B2:16ab	Found the old freak!
+B2:1841	Oh, Ryoga!
+B2:1866	Isn't that nice, Shirokuro?
+B2:1891	I'm so glad for you, Ryoga.
+B2:18b3	Akane...
+B2:18e2	Something seems to be bothering Shirokuro...|Can you tell what it is, Ryoga?
+B2:1931	You're her owner. You can tell, right?
+B2:1968	Oh, that's terrible!
+B2:198e	It's all alone, and it might be hungry.
+B2:19d5	The poor thing.
+B2:19fd	Ryoga, aren't you the one who always gets lost?
+B2:1a36	Yeah, his sense of direction is the worst.
+B2:1aa8	That's right! That's the spirit!
+B2:1ad8	Come on, let's hurry and look for the puppy.
+B2:1b2e	This place is so empty, we'd see right away if it were here.
+B2:1bbd	It doesn't seem to be here.
+B2:1c1e	If you two are done planning your happy future, I'd like to go look for Mr. Saotome.
+B2:1c7a	And just so you know, it's not like I'm jealous or anything!
+B2:1cd5	I just want to find that puppy soon, that's all.
+B2:1d45	I don't see him.
+B2:1d95	That old man should be here.
+B2:1dcd	Be careful, Ranma!
+B2:1e05	Dad and Mr. Saotome are amazing!
+B2:1e37	But for that old man to be beaten so easily...
+B2:1ea5	Oh! The old man, too...
+B2:1ed5	He's used up all his battle aura.
+B2:1f0a	Where could he have gone after taking that much damage?
+B2:1f5b	If we don't catch that old man soon, there'll be a panic.
+B2:202d	What's the matter?
+B2:2050	So this is where you were!
+B2:207d	Aren't you glad we found your owner, Shirokuro?
+B2:20bb	I'm real glad for you.
+B2:20e4	Won't you help us out, for Shirokuro's sake?
+B2:2113	Tell us what Shirokuro's sayin'.
+B2:2155	But dogs have good noses, don't they?
+B2:21a1	One, two, three, four... So there were five puppies altogether.
+B2:21e5	And one of 'em got lost, huh?
+B2:221e	Aw, the poor thing.
+B2:224d	I'm too worried to leave this up to him.
+B2:229e	Ran-chan, let's find the puppy before we go after the old man.
+B2:22e4	Yeah, okay...
+B2:2315	Some owner he turned out to be.
+B2:233e	Ran-chan, you're so cool!
+B2:2376	Come on, let's go look.
+B2:23b6	It's not here.
+B2:23e0	Where could that puppy be?
+B2:23fd	Hmm...
+B2:2422	Damn that Pop. Always pullin' some dumb stunt.
+B2:2464	But what's he gonna do with a puppy?
+B2:24a5	Maybe he always wanted a dog.
+B2:24cf	Hmmm...
+B2:24e7	When I set up house with you, Ran-chan, I want a dog, too. Okay, honey?
+B2:252b	Ucchan!|This ain't the time to talk about that!
+B2:2585	Well, let's go look somewhere else.
+B2:25a4	Uh, yeah.
+B2:2612	If only we had some kind of clue.
+B2:2658	The old man's here.
+B2:2686	Go get him, Ran-chan!
+B2:26c0	They did it! That saves us the trouble.
+B2:2713	Oh! The old man, too...
+B2:2741	He's got no battle aura left.
+B2:277b	He's run off somewhere again.
+B2:27b1	I bet there'll be a big ruckus in the women's bath.
+B2:284e	Whimper...
+B2:288c	So that's what this was all about.
+B2:28af	Awooo!
+B2:28e6	Shirokuro is crying because she's worried about Ryoga.
+B2:292c	Shirokuro, I'll find that puppy for you!
+B2:2a26	Arf, arf arf!
+B2:2a50	Arf arf.
+B2:2aa4	Arf arf arf!
+B2:2b80	Hey, Ryoga, so this is where you were.
+B2:2ba3	What do you want, Ranma?!
+B2:2be2	Well, it's this dog here...
+B2:2c03	Awooooo!!
+B2:2c1f	Sh... Shirokuro!
+B2:2c68	Oh, Shirokuroooooo!
+B2:2c94	Awoooo...
+B2:2ce7	I haven't been home in ages, so it's been a long time since I last saw Shirokuro.
+B2:2d39	'Cause you've got no sense of direction.
+B2:2d58	Shut up!
+B2:2d7e	Still, Ranma... You're a better guy than I thought.
+B2:2dc8	And what did you think I was?
+B2:2dfe	I'm so glad I got to see Shirokuro.
+B2:2e4a	Shirokuro, what's the matter?
+B2:2e79	Arf arf arf, arf awooooo...
+B2:2ea7	With lots of gestures, Shirokuro began to explain things to Ryoga.
+B2:2eef	Uh-huh... You had puppies, and you were bringing them to show me...
+B2:2f32	Man, you sure understand dog talk.
+B2:2f69	Mind your own business...
+B2:2f8d	Arf arf awooo, arf arf arf arf!
+B2:2fc0	And on the way here, one of the puppies got separated from you...
+B2:302c	You lost one of the puppies?
+B2:3062	How did it happen, Shirokuro?!
+B2:3084	Arf arf, awoooo...
+B2:30ac	She says the scent just stops partway.
+B2:30ee	Awoo.
+B2:3133	L-lost...
+B2:315f	Shirokuro, where did you lose sight of the puppy?
+B2:318f	Arf arf.
+B2:31a0	Shirokuro barked in the direction of the residential street.
+B2:31e3	All right, I'm going to find that puppy!
+B2:3212	Hey, Ryoga...
+B2:3233	Ryoga ran off to who knows where.
+B2:3267	Hey! Where do you think you're goin'?!
+B2:328e	Ryoga!
+B2:32a4	Oh, boy.
+B2:32b4	Ryoga has vanished somewhere.
+B2:335f	I've finally got you cornered, you old freak.
+B2:33a1	What are you doin', you old freak?!
+B2:33d9	Get ready, you old freak!
+B2:3408	One pair, two pairs,|three pairs...
+B2:343a	Hey! Quit countin' underwear!
+B2:346a	What is it, Ranma? You can't have any of my pretties.
+B2:3495	I don't want 'em!
+B2:34ce	You want to fight me again? My, you're a stubborn one.
+B2:3508	I'll fight you as many times as it takes to beat you, you old freak.
+B2:3541	Old freak! Prepare to lose!
+B2:3565	Bring it on!
+B2:3576	And just then...
+B2:3597	Wait, Ranma!
+B2:35e8	P-Pop! Mr. Tendo! What's with those getups...?
+B2:3625	Kindly leave this to us.
+B2:3650	[Heh heh heh.]
+B2:3683	Happosai, foremost of all evildoers...
+B2:36ab	Your countless vile and wicked deeds can be forgiven no longer!
+B2:36e4	[Never again will we let you play the master with us!!]
+B2:3717	The time has come to settle the grudge of many long years!!
+B2:3744	With our own hands, we shall punish you!
+B2:3779	What the heck are you gonna do?
+B2:37a3	Hah!|This is what!
+B2:37f1	Take that!
+B2:3808	Soun threw a meat bun at Happosai.
+B2:3839	Yippee! A meat bun!
+B2:3857	Chomp!
+B2:3868	Happosai pounced on the meat bun.
+B2:3892	Now!
+B2:38c5	While Happosai was busy with the meat bun, Soun and Genma kicked him without mercy.
+B2:3918	Why, you two! What do you think you're doing?!
+B2:3941	[Enough talk!]
+B2:3956	Wham!
+B2:3967	Crack!
+B2:399c	Soun and Genma beat Happosai to a pulp.
+B2:39ce	Hmph...|So evil has perished...
+B2:3a37	Looks like the old freak's out cold.
+B2:3a97	Curse you!
+B2:3abb	Huh? The old freak, too...?
+B2:3adb	C-curses...
+B2:3aef	Happosai is back to his old size, too, and completely limp.
+B2:3b71	Master! Please forgive us!
+B2:3ba4	What? He's out cold?
+B2:3bc2	In that case, I shall finish him off!
+B2:3be8	Soun walked up to Happosai.
+B2:3c0e	Out of my way!
+B2:3c22	Happosai suddenly leaped to his feet.
+B2:3c4c	P-please forgive me!!!
+B2:3c6b	Happosai went zooming off somewhere.
+B2:3cbc	Hey! You old freak!
+B2:3d1d	No doubt the Master has gone to restore his strength.
+B2:3d6f	The Master regains his strength by touching the female body.
+B2:3da9	Which means he must be...
+B2:3dc5	Where...?
+B2:3de1	...in the women's bath!!
+B2:3dfb	What?! The women's bath?!
+B2:3e4f	Ranma, get there first and lie in wait for him.
+B2:3e7f	O-okay!
+B2:3ebd	Pop.
+B2:3ed0	[Th-the rest is up to you...]
+B2:3ef4	Then what'd you turn into a giant for?!
+B2:3f2d	[Th-the rest is up to you...]
+B2:3f5f	[I leave the rest to you...]
+B2:3f82	He got away 'cause of you, Pop!

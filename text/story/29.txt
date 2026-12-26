@@ -1,0 +1,119 @@
+29:d35	This is the inside of Ucchan's, the okonomiyaki restaurant.
+29:d66	Inside Ucchan's.
+29:e31	We're not open yet...
+29:e53	Yo, Ucchan!
+29:e71	Oh! If it isn't Ran-chan and Akane!
+29:ea4	Hello.
+29:ebc	Well, how nice of you to come!
+29:ef8	Ucchan!
+29:f10	Hey, Ran-chan.|I'm getting ready to open. I've got my hands full.
+29:f4b	Sorry to bother you when you're busy.
+29:f6d	Okay, we'll come back later.
+29:f8d	Sorry, but that'd be a help.
+29:faf	See you later, then.
+29:fe7	Welcome, Ran-chan!
+29:1078	Come on in, Ran-chan!
+29:10ba	If there's anything I can do for you, just say so.
+29:10ed	Yeah? Then how about givin' me somethin'?
+29:112e	You want some okonomiyaki, Ran-chan?
+29:115d	Ukyo held out an okonomiyaki, fresh off the grill.
+29:1194	Man, that looks good!
+29:11b0	Ranma ate the okonomiyaki.
+29:11d6	Ranma ate the okonomiyaki.
+29:11fc	Aah, that hit the spot!
+29:121a	Thank you kindly!
+29:1279	Ucchan, can I have some water?
+29:12a3	Water? Use as much as you like.
+29:12cf	Thanks!
+29:12e9	Ranma poured the water over her head.
+29:1308	Ranma poured the water over his head.
+29:1340	All right, now I'm a girl.
+29:135d	Ranma just got wet. Nothing else happened.
+29:1395	Oops, wrong one.
+29:13b6	Ucchan, can I have some hot water?
+29:13e2	Hang on a second.
+29:1403	Here's your hot water!
+29:1424	Ranma poured the hot water over her head.
+29:1445	Ranma poured the hot water over his head.
+29:1476	Ow, ow, ow! Hot!
+29:148a	Ranma just got wet. Nothing else happened.
+29:14c0	Oops, wrong one.
+29:14e5	All right, now I'm a guy.
+29:1511	Well, see ya.
+29:1527	Good luck hunting for the old man, Ran-chan!
+29:1590	Hey, Ucchan.
+29:1609	Hey, Ucchan.
+29:1627	Oh, Ran-chan!|I was just about to close up shop.
+29:1756	I'll ask Ucchan about the old freak.
+29:17a5	Wait just a little longer, Ran-chan.
+29:17e4	Ucchan's gettin' ready for work.
+29:1824	She looks busy gettin' ready.
+29:1850	Maybe I shouldn't bother her.
+29:1882	Looks like business is boomin'.
+29:1949	Ran-chan, why are you staring at Akane like that?
+29:1990	What are you looking around for?
+29:19e4	Huh? Where'd Ucchan go?
+29:1a42	The menu's up on the wall.
+29:1a85	Squid, octopus, pork...
+29:1ab5	Is reading that any fun?
+29:1af7	The counter's one big hot plate.
+29:1b29	Better watch where you put your elbows.
+29:1c49	Sorry to bother you when you're busy.
+29:1c79	Happosai's been stealing underwear, and now he's on the run.
+29:1cd9	Bye, then. We'll come back later.
+29:1d0e	So we're looking all over for him.
+29:1d72	Y-Yeah.
+29:1d99	Hello.
+29:1dba	You look busy.
+29:1ddb	I wonder where that old man is.
+29:1e10	Well, we'll come again.
+29:1e3b	What should we do?
+29:1e6e	She still looks busy.
+29:1e8f	Sure looks like it.
+29:1eb7	But you're almost finished, right?
+29:1ef0	We'll come back later.
+29:1f33	Are you ready?
+29:1f54	Oh, then I'll help too!
+29:1fb4	What brings you two here today?
+29:1fdd	We're chasin' the old freak.
+29:2017	Did old Happosai do something again?
+29:205e	Yeah, that sounds just like that nasty old man.
+29:209b	So we're goin' around lookin' for him.
+29:20d6	I can't forgive an enemy of women like that!
+29:2115	Ran-chan, once I close up shop, I'll help you catch that underwear thief.
+29:215d	That'd be a big help!
+29:217f	But only after I've finished today's work.
+29:21b4	That's fine by me.
+29:21eb	Then I'd better get my work done fast!
+29:221e	Come back when I'm about finished with work.
+29:22b2	The customers are starting to trickle in.
+29:22e0	Hey, that's great.
+29:2319	So, what happened with the old man?
+29:2353	Well, looks like he's been goin' to peep at the women's bath.
+29:238e	What an awful old man!
+29:23bd	Well, not yet.
+29:23dd	He's a stubborn old man, isn't he?
+29:2418	If you need anything, come here anytime.
+29:2475	Huh? Isn't Akane with you?
+29:24a3	Nah, she disappeared on me along the way.
+29:24dc	Really? Did you two have a fight?
+29:2506	It ain't exactly like that...
+29:2541	Maybe she went to Dr. Tofu's?
+29:256f	Hmm, ya think so?
+29:259b	She hasn't been here.
+29:25bc	Okay. I'll come back later, then.
+29:25e5	You do that. Once I'm done with work, I'll help you look.
+29:263e	The shop's still a little busy.
+29:2679	Won't you stay for some okonomiyaki?
+29:26a0	Nah, I'm already stuffed.
+29:26d8	Just a bit longer, and we'll go catch the old man together.
+29:2735	As soon as I'm done cleaning up, I'll come and help you two.
+29:2785	Thanks, Akane!
+29:27a3	Ukyo and Akane started cleaning up.
+29:27d2	H-Hey, I'll help too!
+29:27f1	You're my special someone, Ran-chan. You don't have to do a thing.
+29:282e	What's that supposed to mean?
+29:284a	Oh, never mind.
+29:2865	The shop was closed up in no time, and Ukyo joined the group.
+29:28a9	Well, let's get going!
+29:28bd	Ranma and the others went outside.

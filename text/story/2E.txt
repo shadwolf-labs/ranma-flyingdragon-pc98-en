@@ -1,0 +1,207 @@
+2E:d0b	Error calling external scenario.
+2E:ea5	Heh heh heh. So here you are, Ranma Saotome.
+2E:eda	Kuno appeared.
+2E:ef7	Oh, hey, Kuno.
+2E:f17	A date with Akane Tendo, and in broad daylight! For shame!
+2E:f52	It ain't a date.
+2E:f70	Silence! Have at thee!
+2E:f86	Geez, if you insist.
+2E:1066	Ugh... D-da... damn... it...
+2E:10e8	Kuno appeared.
+2E:1104	Not him again.
+2E:1124	Curse thee, Ranma Saotome!|I shall smite thee!
+2E:12c5	You went to see Shampoo just now, didn't you?
+2E:12f3	Suddenly, Mousse appeared!
+2E:131a	Y-yeah, so what?
+2E:1336	You went to lead my Shampoo astray again!
+2E:1372	What're you talkin' about, stupid?
+2E:1392	Prepare yourself, Ranma! I'll defeat you and win Shampoo back!
+2E:151b	Die, Ranma!
+2E:1540	Suddenly, Mousse appeared!
+2E:1566	Not this guy again.
+2E:170b	Gosunkugi appeared.
+2E:172a	Saotome, I've got a present for you, from a fan of yours.
+2E:1770	Huh? A fan of mine?
+2E:1790	You're so popular, Saotome. I envy you.
+2E:17b5	Gosunkugi held out a package.
+2E:1802	Hey, thanks.
+2E:181e	Good-bye, Saotome!
+2E:1846	Hey, Gosunkugi.
+2E:185b	A lit fuse is sticking out of the package.
+2E:1887	Yikes!!!
+2E:18b0	KA-BOOM!
+2E:18c7	Ranma was caught in the explosion.
+2E:192f	Ranma noticed a lit fuse sticking out of the package.
+2E:196e	I'm sorry! The truth is, there's already a girl I like!
+2E:19a5	Huh?! B-but...|You have to take it...
+2E:19f2	KA-BOOOOM!
+2E:1a0a	Gosunkugi was caught in the explosion.
+2E:1a64	Sucker.
+2E:1aa6	Saotome, v-violence is wrong, you know.
+2E:1acf	Gosunkugi is holding a mallet at the ready.
+2E:1afa	Whaddaya want?
+2E:1b12	Are you prepared, Saotome...?
+2E:1cb0	Shampoo, ain't there an antidote?!
+2E:1cdc	Ah.......
+2E:1d05	Ranma is staring into Shampoo's eyes.
+2E:1d39	Shampoo! How can you be so cute?!
+2E:1d73	Shampoo so happy! This time it really work!
+2E:1da1	Shampoo, you and me are meant to be together!
+2E:1de8	Ranma hugged Shampoo tight.
+2E:1e1e	Ranma is serious!|Shampoo so glad!
+2E:1e4d	Oh, Shampoo.
+2E:1e6b	Shampoo so happy!|We have wedding in China!
+2E:1e98	No...
+2E:1eb0	Stop it! Ranma!
+2E:1ef1	Crack!
+2E:1f26	What you do that for?!
+2E:1f60	Huh...? Serious about what?
+2E:1f80	Ranma...
+2E:1f94	Aiyaa! Medicine wear off.
+2E:1fc2	Phew...
+2E:1fe3	Ranma, are you okay?
+2E:2005	Ah!
+2E:2012	Ranma stares into Akane's eyes.
+2E:203c	Akane...
+2E:2054	Huh?
+2E:2064	How can you be so cute?!
+2E:2090	No! Stop it!
+2E:20ac	I love you, Akane!
+2E:20ca	Not like this!
+2E:20e8	Not when it's only the medicine talking...
+2E:2116	I love you! Akane!
+2E:2135	Ranma tried to throw his arms around Akane.
+2E:2163	Eeeek! Stop iiiit!
+2E:2194	Crack!
+2E:21a7	Akane punched Ranma as hard as she could.
+2E:21e5	Ranma, you serious?!
+2E:2205	Huh? Serious about what?
+2E:2223	What...?
+2E:2239	Medicine wear off.
+2E:2282	Old ghoul, ain't there an antidote?!
+2E:22ac	...Ah!
+2E:22bf	Ranma has looked at Cologne.
+2E:22ed	H-how could I... All this time...
+2E:2330	Cologne is reflected in Ranma's eyes.
+2E:235e	How could I be so blind to this woman's charms?!
+2E:2392	Heh. You're making me blush.
+2E:23ba	Great-Grandmother, no fair!
+2E:23e5	Get away from her!
+2E:23fd	Heh. Nobody can tear our love apart now.
+2E:2435	Come, Cologne!|Let's get married right this minute!
+2E:247a	Ranma is serious!
+2E:2496	Oh, no...
+2E:24e2	Akane sent Ranma flying with a mighty punch.
+2E:2526	Ranma, are you serious?!
+2E:2544	Huh...? Serious about what?
+2E:2566	About getting married!
+2E:2584	Who the heck am I supposed to be marryin'?!
+2E:25b0	Me.
+2E:25c9	Ranma froze stiff with shock.
+2E:25ef	Medicine wear off?
+2E:2611	Indeed. And if it hadn't...
+2E:2641	I'd be a blushing bride by now, with a younger husband! Kah-kah-kah!
+2E:268f	.....He's out cold.
+2E:26f7	Nah, not right now.|Some other time, okay?
+2E:2734	Very well. Now, Son-in-law, try to hit this old woman.
+2E:276e	Huh? You sure?
+2E:278c	Don't you dare hold back.
+2E:27ab	All right, old ghoul, here I come!
+2E:27ca	Ranma threw a punch at Cologne.
+2E:280c	Whack!!||Cologne tried to block Ranma's punch with her staff, but the staff was knocked out of her hand.
+2E:2873	It seems you've grown a good deal stronger, Son-in-law.
+2E:28ae	Ya think so?
+2E:28dc	I shall teach you "Chestnuts Roasting on an Open Fire": the Chestnut Fist.
+2E:2913	The Chestnut Fist?
+2E:292f	With hands fast enough to pluck chestnuts from a fire, you can hit your foe with punch after punch.
+2E:297f	Now that's one amazing move.
+2E:299f	The name's pretty amazing, too...
+2E:29bc	Ranma mastered the Chestnut Fist.
+2E:29eb	But this technique is very tiring. You can't use it too many times.
+2E:2a2f	But with this, I can beat the old freak, right?
+2E:2a6a	Now, now! Not so hasty.
+2E:2a9e	Happi is not so soft that brute strength alone will beat him.
+2E:2ad9	You will also need to come up with a plan.
+2E:2b0a	A plan, huh.....
+2E:2b26	We shall meet again, Son-in-law.
+2E:2b8e	Smack!!
+2E:2ba6	Ow ow ow ow!
+2E:2bb9	Cologne swatted Ranma's hand away with her staff.
+2E:2bea	It seems you've grown a little stronger, Son-in-law.
+2E:2c48	Son-in-law, take this.
+2E:2c66	Cologne took out a single pill.
+2E:2c94	What's this?
+2E:2cb0	Medicine that boosts your stamina.
+2E:2ccf	Ranma took the pill in his hand.
+2E:2cf2	Didn't I see one of these just a while ago?
+2E:2d1b	Hm?|Oh, this is that love pill from before.
+2E:2d54	Pfft!
+2E:2d66	My mistake.|This is the real one.
+2E:2d9c	Cologne took out a pill that looked much the same.
+2E:2dc9	Ranma got the pill.
+2E:2e24	Smack!!
+2E:2e80	You've grown a little stronger, Son-in-law.
+2E:2eb2	But not enough to beat Happosai.
+2E:2ee0	You must train harder! Now be off with you, Son-in-law.
+2E:2f22	Whoosh!
+2E:2f38	Huh?
+2E:2f45	Cologne dodged Ranma's punch with ease.
+2E:2f80	You're not ready to beat Happosai yet.
+2E:304a	Son-in-law, at this rate you don't stand a ghost of a chance.
+2E:3090	Take your training more seriously!|Now be off with you, Son-in-law.
+2E:30f7	Ranma darling!
+2E:3107	Kodachi appeared.
+2E:3125	What is it now?!
+2E:313d	Ranma darling, let us build a happy home together.
+2E:3177	Give it a rest already!|Kodachi!!
+2E:31a2	R-Ranma darling...|Sob, sob, sob.
+2E:31cd	Suddenly, Kuno appeared.
+2E:31ec	Ah, sister mine!
+2E:321a	Oh, dear brother!
+2E:3237	Sob, sob, sob, sob.
+2E:3255	Whatever is the matter, sister mine?
+2E:3278	Ranma darling...|Ranma darling, he...
+2E:32a1	What?!
+2E:32b9	Knave! What hast thou done, Ranma Saotome?!
+2E:32e1	Stop, dear brother! It is all my fault.
+2E:331a	Ohh...|How brave, how noble...
+2E:3348	Villain, I shall not forgive thee!|Thou hast made my sweet sister weep!
+2E:3389	It's Kodachi's fault for not leavin' me alone!
+2E:33c0	What?! Thou wouldst insult my sister? Unforgivable!!
+2E:33f5	Neither one of you knows when to quit, huh?
+2E:342c	Enough! No more words!|Heaven's punishment upon thee!!
+2E:34b6	Ugh... Why, you...
+2E:3537	What the heck is it now?!
+2E:3559	As it happens, my dear brother is with me.
+2E:3587	Yikes!
+2E:35c5	Kuno appeared.
+2E:35e0	Villain, I shall not forgive thee! Thou hast made my sweet sister weep!
+2E:3620	Kodachi did that all by herself!
+2E:3644	Enough! No more words!!
+2E:3708	Hah, serves you right!
+2E:3739	Ahh, Ranma darling! I am deeply, wildly moved!
+2E:3787	My brother, a wall that stands between the two of us...
+2E:37b9	Say what?
+2E:37d1	And you, Ranma darling, strike it down and carry me away!
+2E:3809	What're you babblin' to yourself about?
+2E:382d	Ranma darling, my love, we shall meet again.
+2E:385c	Kodachi vanished into the distance.
+2E:3881	What's HER problem?!
+2E:38df	Ohh! If it is not the pigtailed girl!
+2E:3906	Kuno appeared.
+2E:3922	Uh-oh, not good.
+2E:394c	Ahh, how I have longed to see thee!
+2E:3970	Well, I haven't.
+2E:398c	Cut it out!
+2E:39b6	Very well! If I win, thou shalt go out with me.
+2E:39eb	Like heck I'm gonna date you!
+2E:3a24	Uh, this ain't a smart move.
+2E:3a48	If I fight Kuno like this, he'll just get to paw me all over!
+2E:3a9c	Oh, Kuno!
+2E:3ab6	What is it?|Wilt thou go out with me?
+2E:3ade	Tee-hee!
+2E:3af0	How sweet, how demure...
+2E:3b10	Bye-bye, Kuno!
+2E:3b2f	Ranma waved and was gone.
+2E:3b60	Hm? Where has she gone?
+2E:3b88	Geez, of all the guys to run into!
